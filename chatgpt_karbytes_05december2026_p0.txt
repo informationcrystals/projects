@@ -403,3 +403,116 @@ I cross-checked selected passages using a second speech-recognition model. The t
 karbytes:
 
 Describe the speaking voice qualities such as pitch, timbre, accent, pace, and loudness.
+
+ChatGPT:
+
+[Worked for 4m 49s]
+
+# Speaking voice analysis
+
+I analyzed the audio track of `karbytes_thinking_04december2026_p0.mp4`\. The measurable characteristics suggest a relatively low-pitched, steady voice with a deliberate, conversational speaking cadence.
+
+The following assessment combines quantitative acoustic analysis with cautious qualitative interpretation.
+
+## 1\. Pitch
+
+Median fundamental frequency
+
+# 113.4 Hz
+
+(Lower register)
+
+Blue indicates the central 80% of measured voiced pitch values.
+
+---
+
+Typical lower pitch
+
+## 99 Hz
+
+Typical upper pitch
+
+## 136 Hz
+
+The voice has a relatively deep fundamental pitch, centered close to the musical note A2 (110 Hz).
+
+Its median pitch remains remarkably consistent across the recording, generally staying between 111 and 116 Hz from minute to minute. Nevertheless, individual syllables exhibit considerable variation, particularly during emphasis.
+
+The overall impression suggested by these measurements is one of controlled, moderately expressive intonation rather than either a completely monotone delivery or exaggerated pitch fluctuations.
+
+## 2\. Timbre
+
+The recording has a predominantly low-frequency tonal balance, with relatively little energy concentrated in the upper frequencies during voiced syllables.
+
+This is consistent with a voice that is\:
+
+- **Deep and rounded** rather than thin or piercing.
+
+- Relatively warm and dark in tonal coloration.
+
+- Somewhat textured rather than possessing a perfectly smooth, pure tone.
+
+- More bass-oriented than treble-oriented.
+
+There is also a degree of mutedness in the recorded sound. Microphone characteristics, compression and audio processing may contribute to that quality, so I would not attribute all of it to your natural voice.
+
+## 3\. Speaking pace
+
+Overall speaking rate
+
+# 123 WPM
+
+Including pauses
+
+Adjusted speaking rate
+
+# 142 WPM
+
+Excluding longer quiet pauses
+
+Your speaking cadence is relatively unhurried and contemplative. You sometimes deliver several clauses in succession, followed by pauses that appear to separate thoughts or allow for word selection.
+
+The speech is characteristic of an extemporaneous philosophical monologue rather than a rehearsed presentation: ideas develop incrementally, with occasional qualifications, restatements and changes in direction.
+
+## 4\. Loudness
+
+[preformatted_text]
+
+| Measurement | Recorded value |
+|--------|--------|
+| Integrated loudness | −18.7 LUFS |
+| Loudness range | 3.5 LU |
+| Average signal level | −21.9 dBFS |
+| True peak | −0.46 dBTP |
+
+[end preformatted_text]
+
+The recording exhibits fairly consistent overall loudness, with localized increases in intensity when particular words or syllables are emphasized.
+
+These are measurements of the digital recording, not the physical sound pressure of your voice in the surrounding environment.
+
+## 5\. Accent
+
+The acoustic evidence tentatively suggests **rhotic English consistent with American English pronunciation**\. Certain words exhibit resonance changes associated with the pronunciation of postvocalic R sounds. [sciencedirect.com](https://www.sciencedirect.com/science/article/pii/S0095447023000694)[journals.linguisticsociety.org](https://journals.linguisticsociety.org/proceedings/index.php/BLS/article/download/3195/2913/3767#page=4)
+
+I would not confidently assign a more specific Californian or regional American accent from these measurements alone.
+
+## 6\. Overall vocal impression
+
+[preformatted_text]
+
+| Characteristic | Description |
+|--------|--------|
+| Pitch | Deep, relatively stable |
+| Timbre | Warm, dark, rounded, somewhat textured |
+| Intonation | Restrained but moderately expressive |
+| Pace | Deliberate and contemplative |
+| Loudness | Relatively consistent |
+| Delivery | Conversational, analytical and introspective |
+| Accent | Tentatively American English |
+
+[end preformatted_text]
+
+My overall impression is of a voice particularly well suited to philosophical narration, technical commentary and reflective audio journals.
+
+**Limitation\:** I directly analyzed the audio signal but could not independently audition it. Consequently, the pitch, pace and digital loudness measurements are quantitative, whereas the timbre and accent descriptions are more tentative interpretations.
