@@ -131,3 +131,11 @@ Once you create that journal file inside the repository, assuming no other inven
 Interestingly, the resulting journal file will contain a reference to itself, making it a self-referential inventory of the repository in which it resides.
 
 I will await your specific modification instructions.
+
+karbytes:
+
+[uploaded_file: https://raw.githubusercontent.com/informationcrystals/projects/main/index.html]
+
+Convert each URL listed in the uploaded file named index.html into full-URL hyperlinks enclosed in paragraph tags.
+
+(I plan on using the updated index.html file as a way to quickly save files listed in index.html to the WayBack Machine (after turning index.html into a temporary GitHub dot Io website specifically for that purpose)).
