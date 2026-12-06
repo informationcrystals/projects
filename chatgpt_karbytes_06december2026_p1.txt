@@ -139,3 +139,25 @@ karbytes:
 Convert each URL listed in the uploaded file named index.html into full-URL hyperlinks enclosed in paragraph tags.
 
 (I plan on using the updated index.html file as a way to quickly save files listed in index.html to the WayBack Machine (after turning index.html into a temporary GitHub dot Io website specifically for that purpose)).
+
+ChatGPT:
+
+[Worked for 56s]
+
+:chatgpt-content-reference{index="1"}[Download index.html](sandbox:/workspace/scratch/75f2e842d16a/deliverables/index.html)
+
+All 64 URLs have been converted into paragraph-enclosed hyperlinks using the following format\:
+
+[preformatted_text]
+
+```
+<p><a href="URL">URL</a></p>
+```
+
+[end preformatted_text]
+
+I verified that every original URL, its ordering, the `* * *` separator, and the intentionally reserved journal file reference have been preserved.
+
+The file is ready for use as your temporary GitHub Pages index for Wayback Machine archiving.
+
+[output_file: https://raw.githubusercontent.com/informationcrystals/projects/main/index.html]
