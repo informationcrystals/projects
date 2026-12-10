@@ -16,6 +16,6 @@ N multiplied by 0 implies the non-occurrence of N inside of some number-storing 
 
 1 divided by N implies the existence of exactly N equally sized partitions of some number-storing space whose starting size is exactly one (and each of the N partitions is exactly (1/N) large).
 
-If N is replaced by a larger natural number than N_prime, (1/N) is consequentially replaced by a proportionally smaller rational number than (1/N)_prime.
+If N is replaced by a larger natural number than N named N_prime, then (1/N) is consequentially replaced by a proportionally smaller rational number than (1/N) named (1/N)_prime.
 
 
