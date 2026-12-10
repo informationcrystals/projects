@@ -20,4 +20,8 @@ If N is replaced by a larger natural number than N named N_prime, then (1/N) is 
 
 As successive N_prime values grow larger (but never reach infinity in size), corresponding (1/N)_prime values grow smaller (but never reach zero in size).
 
+Based on this logic, it seems "intuitive" that (1/infinity) = 0 and (1/0) = infinity. I'm not sure if that is correct.
+
+
+
 
