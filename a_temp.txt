@@ -13,3 +13,5 @@ N occurring zero times 0 multiplied by N (or simply zero).
 N divided by itself is 1 (implying that exactly one instance of N fits inside of N).
 
 N multiplied by 0 implies the non-occurrence of N inside of some number-storing space.
+
+1 divided by N implies the existence of exactly N equally sized partitions of some number-storing space whose starting size is exactly one.
