@@ -1103,3 +1103,13 @@ karbytes:
 Fantastic! What I would like you to do now is generate an updated version of the file named index.html in the aforementioned GitHub repository which I can download and manually upload to that GitHub repository (to replace the older version of that file).
 
 //-------------
+
+ChatGPT:
+
+[Worked for 1m 51s]
+
+Download index.html[index.html](sandbox:/workspace/scratch/b5b466246e05/projects_index_20261211_mn3_pjmb/index.html) to replace the version in `informationcrystals/projects`.
+
+I added 17 missing links to the permanent-files section in GitHub directory order and removed 8 links to deleted files. The updated index has one raw link for each of the **102 repository files**, plus the three existing GitHub Pages test links.
+
+[output_file: https://raw.githubusercontent.com/informationcrystals/projects/main/index.html]
