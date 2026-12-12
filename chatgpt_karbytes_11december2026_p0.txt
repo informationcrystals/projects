@@ -8650,6 +8650,8 @@ ChatGPT:
 
 **Source:** [karbytes_in_its_burrow_09december2026_p0.mp4](https://raw.githubusercontent.com/informationcrystals/projects/main/karbytes_in_its_burrow_09december2026_p0.mp4)
 
+[preformatted_text]
+
 | Property | Value |
 |---|---|
 | File size | 14,041,393 bytes |
@@ -8664,6 +8666,8 @@ ChatGPT:
 | Principal human subject | karbytes |
 | Principal speaker | karbytes |
 | Language | English |
+
+[end preformatted_text]
 
 I successfully downloaded the complete MP4 object file, decoded all 7,615 video frames in presentation order, and processed the complete audio track.
 
@@ -8696,16 +8700,27 @@ During this relatively stationary portion of the recording, karbytes delivers an
 The principal subjects of the monologue include:
 
 - The recent creation, publication, and subsequent deletion of several videos.
+
 - The establishment of increasingly selective quality standards for KARBYTES.
+
 - The conceptual distinction between the first three KARBYTES discs and subsequent discs.
+
 - The completion of KARBYTES Refinement.
+
 - The preliminary development of KARBYTES Coherence.
+
 - The anticipated transition from 2026 to 2027.
+
 - The temporary function of the Information Crystals GitHub account.
+
 - The anticipated creation of KARLINA_OBJECT_extension_pack_84.
+
 - The preservation or omission of Git commit histories.
+
 - The separation of brainstorming activity from permanent archival activity.
+
 - The computational and financial expense of having ChatGPT examine audiovisual files.
+
 - The intention to exercise greater selectivity when producing future KARBYTES videos.
 
 There is a particularly interesting relationship between the recording's subject matter and its existence as a digital object.
@@ -9059,22 +9074,39 @@ As the camera's exposure adjusts, additional objects become distinguishable.
 Among the visible objects are:
 
 - A partially open, white sliding closet door.
+
 - Clothing hangers.
+
 - A conventional white interior door.
+
 - A dark-colored office chair with armrests.
+
 - A gray cushion or similarly colored object resting on the chair.
+
 - A small illuminated object relatively close to the floor.
+
 - Wooden shelving.
+
 - Numerous books and rectangular storage objects.
+
 - A red-and-white object near floor level.
+
 - A large dark bicycle wheel.
+
 - Portions of what appear to be a blue bicycle frame.
+
 - A dark blue plastic storage container with a yellow upper surface or lid.
+
 - An orange-colored object.
+
 - Framed wall decorations.
+
 - Rows of light-colored binders.
+
 - Horizontally stacked books.
+
 - A relatively uniform row of dark red volumes with lighter markings along their spines.
+
 - Several more small amber decorative lights.
 
 The camera moves quite quickly across these objects.
@@ -9539,6 +9571,8 @@ I performed an autocorrelation-based fundamental-frequency analysis on the audio
 
 The following measurements are estimates of the recurring fundamental frequency of the predominantly voiced portions of the recording.
 
+[preformatted_text]
+
 | Measurement | Estimated frequency |
 |---|---:|
 | Lower 2nd percentile | 83 Hz |
@@ -9548,6 +9582,8 @@ The following measurements are estimates of the recurring fundamental frequency 
 | Upper quartile | 118 Hz |
 | Upper 90th percentile | 133 Hz |
 | Upper 98th percentile | 155 Hz |
+
+[end preformatted_text]
 
 The median fundamental frequency is approximately 104 Hz, which is close to the musical pitch G♯2 or A♭2.
 
@@ -9559,12 +9595,16 @@ There are occasional higher-pitched inflections and lower, slightly irregular ph
 
 The measured pitch varies throughout the recording.
 
+[preformatted_text]
+
 | Approximate interval | Estimated median pitch |
 |---|---:|
 | 01:10–01:20 | 118 Hz |
 | 01:50–02:00 | 96 Hz |
 | 03:00–03:10 | 93 Hz |
 | 04:00–04:10 | 121 Hz |
+
+[end preformatted_text]
 
 These estimates include the ordinary uncertainty associated with extracting vocal fundamental frequency from a recording containing environmental sounds.
 
@@ -9643,14 +9683,23 @@ Some words receive especially distinct articulation.
 These include:
 
 - KARBYTES.
+
 - Refinement.
+
 - Coherence.
+
 - Repository.
+
 - Encapsulating.
+
 - Commits.
+
 - Brainstorming.
+
 - Maximum effort level.
+
 - Fifty credits.
+
 - High quality.
 
 The pronunciation of KARBYTES sounds approximately like “car-bites.”
@@ -9671,6 +9720,8 @@ This is especially apparent during the explanations of computational cost.
 
 I measured the complete original stereo signal.
 
+[preformatted_text]
+
 | Acoustic measurement | Result |
 |---|---:|
 | Integrated loudness | −22.1 LUFS |
@@ -9679,6 +9730,8 @@ I measured the complete original stereo signal.
 | Overall RMS level | Approximately −26.6 dBFS |
 | Loudest measured 400-millisecond interval | Approximately −13.9 LUFS |
 | Approximate location of that loud interval | 03:42 |
+
+[end preformatted_text]
 
 The integrated loudness includes speech, environmental ambience, movement, handling sounds, and the interior rattling sound.
 
@@ -9727,10 +9780,15 @@ It is especially audible near the beginning and during the return to the interio
 It consists of multiple rapidly recurring short noises with a mixture of:
 
 - Metallic qualities.
+
 - Scraping qualities.
+
 - Small squeaks.
+
 - Hard clicking transients.
+
 - Irregular rhythmic groupings.
+
 - Relatively bright upper-frequency components.
 
 At certain moments, several individual sounds overlap sufficiently to produce an almost continuous textured rattle.
@@ -9750,9 +9808,13 @@ There are faint air-like sounds, intermittent low-frequency disturbances, and oc
 The chirps are particularly apparent around:
 
 - 00:32.
+
 - 00:36.
+
 - 00:42.
+
 - 00:44–00:46.
+
 - 00:52.
 
 Some of these sounds resemble distant birds.
@@ -9801,12 +9863,16 @@ I examined changes in the luminance component across the complete frame sequence
 
 ## A. Brightness
 
+[preformatted_text]
+
 | Measurement | Result |
 |---|---:|
 | Lowest frame-average luminance | 42.1 |
 | Time of lowest average luminance | 00:32.364 |
 | Highest frame-average luminance | 174.8 |
 | Time of highest average luminance | 00:32.832 |
+
+[end preformatted_text]
 
 These values are expressed in the recording's eight-bit luminance representation.
 
@@ -9822,11 +9888,15 @@ The sunlight sequence is therefore especially distinctive both perceptually and 
 
 Some of the largest measured differences between consecutive frames occur at the following times.
 
+[preformatted_text]
+
 | Time | Mean absolute luminance difference | Apparent event |
 |---|---:|---|
 | 00:14.978 | 53.2 | Transition into the close view of karbytes |
 | 00:19.826 | 49.3 | Transition back to the outward-facing view |
 | 02:03.838 | 57.5 | Abrupt lateral camera movement |
+
+[end preformatted_text]
 
 The early walking sequence exhibits considerably greater frame-to-frame variation than the comparatively stationary latter portion.
 
@@ -9843,16 +9913,27 @@ Even the apparently stationary portions contain some combination of slight camer
 The recording's principal visible colors include:
 
 - Warm amber and yellow-orange interior illumination.
+
 - Dark brown furniture and shelving.
+
 - White and cream-colored architectural surfaces.
+
 - Tan and orange-brown deck boards.
+
 - Gray-brown weathered fencing.
+
 - Reddish-brown tree bark.
+
 - Deep forest green foliage.
+
 - Lighter yellow-green foliage.
+
 - Bright green grass.
+
 - Pale blue sky.
+
 - Black clothing and sunglasses.
+
 - The conspicuous orange wrist accessory.
 
 There is a strong alternation between warm interior colors and relatively cooler exterior colors.
@@ -9866,11 +9947,17 @@ The resolution is sufficient to perceive the broad spatial arrangement of the re
 There are evident limitations when attempting to identify:
 
 - Individual book titles.
+
 - Small printed lettering.
+
 - Detailed facial features.
+
 - Specific species of plants.
+
 - Distant objects.
+
 - Fine surface textures.
+
 - The contents of the beverage cup.
 
 Rapid camera movements produce temporary losses of visual clarity.
@@ -9893,6 +9980,8 @@ The following information is recoverable from the available metadata and direct 
 
 ## A. General container information
 
+[preformatted_text]
+
 | Field | Value |
 |---|---|
 | Filename | karbytes_in_its_burrow_09december2026_p0.mp4 |
@@ -9913,7 +10002,11 @@ The following information is recoverable from the available metadata and direct 
 | Android version | 17 |
 | Android capture frame-rate metadata | 30.000000 fps |
 
+[end preformatted_text]
+
 ## B. Video stream
+
+[preformatted_text]
 
 | Field | Value |
 |---|---|
@@ -9947,7 +10040,11 @@ The following information is recoverable from the available metadata and direct 
 | Stream language | English |
 | Handler | VideoHandle |
 
+[end preformatted_text]
+
 ## C. Audio stream
+
+[preformatted_text]
 
 | Field | Value |
 |---|---|
@@ -9963,6 +10060,8 @@ The following information is recoverable from the available metadata and direct 
 | Calculated average audio bitrate | Approximately 262 kb/s |
 | Stream language | English |
 | Handler | SoundHandle |
+
+[end preformatted_text]
 
 An interesting property of this file is that its encoded audio stream occupies considerably more storage space than its encoded video stream.
 
@@ -9999,7 +10098,9 @@ The metadata itself does not conclusively establish whether its timestamp repres
 The file retains the following Android-related metadata keys:
 
 - `com.android.version`
+
 - `com.android.capture.fps`
+
 - `com.samsung.android.utc_offset`
 
 These are consistent with Android and Samsung-associated recording metadata.
@@ -10009,18 +10110,31 @@ The file also contains evidence of subsequent processing using FFmpeg-associated
 I did not recover reliable values for the following fields:
 
 - Exact recording-device model.
+
 - Device serial number.
+
 - GPS latitude.
+
 - GPS longitude.
+
 - GPS altitude.
+
 - Lens model.
+
 - Focal length.
+
 - Aperture.
+
 - ISO sensitivity.
+
 - Exposure duration.
+
 - Original camera resolution.
+
 - Original, pre-processing file size.
+
 - Photographer or copyright-owner EXIF field.
+
 - Standalone XMP metadata packet.
 
 The identification of the location as The Burrow comes from the spoken statement and your accompanying contextual information.
@@ -10029,9 +10143,13 @@ The identification of the location as The Burrow comes from the spoken statement
 
 The SHA-256 digest of the complete downloaded MP4 file is:
 
+[preformatted_text]
+
 ```text
 7ff0b3206c6f1efe1193ea679eb298e9f1ecdcc4530d53ba8186776fa43b0ffc
 ```
+
+[end preformatted_text]
 
 This fingerprint can be used to determine whether another copy of the file contains precisely the same sequence of bytes as the copy examined here.
 
