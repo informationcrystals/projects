@@ -22,7 +22,7 @@ karbytes:
 
 Just checking in...
 
-From my current vantage it is within five minutes of 8:10PM Pacific Standard Time on 21_DECEMBER_2026 and I am localized to The Burrow (which is in Castro Valley, California, United States of America, Planet Earth) in front of my Ubuntu operating system laptop computer.
+From my current vantage it is within five minutes of [HOUR_OF_DAY + ':' MINUTE_OF_HOUR + xor(AM,PM)] Pacific Standard Time on [DAY_OF_MONTH + '_' + MONTH_OF_YEAR + '_' + YEAR] and I am localized to The Burrow (which is in Castro Valley, California, United States of America, Planet Earth) in front of my Ubuntu operating system laptop computer.
 
 //-------------
 
