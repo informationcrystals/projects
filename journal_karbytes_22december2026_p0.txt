@@ -27,3 +27,21 @@ From my current vantage it is within five minutes of [HOUR_OF_DAY + ':' MINUTE_O
 //-------------
 
 [end preformatted_text]
+
+* * *
+
+PROMPT_0: "Localization of karbytes of KARBYTES ('hiatus mode' in The Burrow)"
+
+[preformatted_text]
+
+//-------------
+
+karbytes:
+
+Just checking in...
+
+From my current vantage it is within five minutes of [HOUR_OF_DAY + ':' MINUTE_OF_HOUR + xor(AM,PM)] Pacific Standard Time on [DAY_OF_MONTH + '_' + MONTH_OF_YEAR + '_' + YEAR] and I am localized to The Burrow (which is in Castro Valley, California, United States of America, Planet Earth) in my usual floor-bound, prone, and cocoon-encased position in front of my laptop computer.
+
+//-------------
+
+[end preformatted_text]
