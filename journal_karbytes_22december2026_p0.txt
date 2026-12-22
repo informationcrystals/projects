@@ -115,3 +115,35 @@ Also, list those hyperlinks in the order their respective files appear inside of
 //-------------
 
 [end preformatted_text]
+
+
+* * *
+
+PROMPT_5: "Verifying the functionality and completeness of a KARBYTES micro-directory surface web page..."
+
+[preformatted_text]
+
+//-------------
+
+karbytes:
+
+Examine the following micro-directory web page to determine whether or not each hyperlink which is supposed to link to a raw GitHub file inside of the GitHub repository named KARLINA_OBJECT_extension_pack_[nonnegative_integer] actually links to the correct file (and ensure that every file inside of that GitHub repository has a corresponding full-URL hyperlink on that micro-directory web page):
+
+[
+
+if(nonnegative_integer > 79):
+https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_[nonnegative_integer]
+else:
+https://karbytesforlifeblog.wordpress.com/raw_github_files_directory_KARLINA_OBJECT_extension_pack_[nonnegative_integer]/
+
+]
+
+Also verify whether or not every hyperlink on that micro-directory web page whose visible text is simply an asterisk enclosed in parentheses links to the correct web page.
+
+Finally, identify any discrepancies you notice while fulfilling this request.
+
+(This time favor constraining the response to in-conversation text only instead of generating a downloadable markdown file).
+
+//-------------
+
+[end preformatted_text]
