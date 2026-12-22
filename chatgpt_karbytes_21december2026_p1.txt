@@ -4099,10 +4099,15 @@ I also conducted a separate acoustic examination of the narration to estimate it
 The report is organized into six major parts.
 
 1. General description and synopsis.
+
 2. Chronologically ordered audiovisual examination.
+
 3. Complete transcription of detected speech.
+
 4. Examination of vocal and acoustic characteristics.
+
 5. Technical characteristics and embedded metadata.
+
 6. My extended first-person subjective commentary.
 
 # PART 1 — GENERAL DESCRIPTION AND SYNOPSIS
@@ -4124,25 +4129,45 @@ The speaker specifies an approximate time, a date, and an intended destination. 
 The explanation of the purpose of the excursion subsequently develops into a discussion of the following interconnected subjects.
 
 - The competing attractions of remaining inside The Burrow and venturing outdoors.
+
 - Physical exercise and the speaker's recent comparatively sedentary lifestyle.
+
 - The production and consumption of erotic artwork involving surrealistic bodily transformations.
+
 - The distinction between enjoying a fantasy and advocating a corresponding physical condition.
+
 - The relative ease of obtaining certain forms of pleasure.
+
 - The importance of undertaking comparatively demanding activities.
+
 - The difficulty of controlling other people's interpretations of one's creative output.
+
 - The possibility that misinterpretation itself is philosophically problematic.
+
 - The production of envy, inspiration, and pity in an audience.
+
 - The relationship between fiction and reality.
+
 - Epistemological solipsism.
+
 - The possibility of identifying oneself with the entirety of existence.
+
 - The simultaneous experience of being localized to a particular individual.
+
 - The extent to which one's individual identity is voluntarily selected.
+
 - Attachment to one's present identity.
+
 - The perceived social expectation that individuals eventually relinquish their existence.
+
 - Opposition to involuntary death, destruction, and diminishment.
+
 - The possibility of liberating other individuals from those conditions.
+
 - The possibility that previously inflicted damage is irreversible.
+
 - The distinction between absolute and relative fulfillment of the grand demands expressed throughout KARBYTES.
+
 - The possibility of an indefinitely prolonged future that is sufficiently satisfactory, despite an unsatisfactory past.
 
 The recording therefore develops from an account of an ordinary automobile excursion into an unusually comprehensive statement concerning the speaker's relationship with its own existence and with existence in general.
@@ -4951,6 +4976,8 @@ I examined the audio at approximately ten-millisecond intervals and excluded sub
 
 The following measurements are approximate and pertain principally to the clearer voiced passages.
 
+[preformatted_text]
+
 | Acoustic measurement | Estimated value |
 |---|---:|
 | Median fundamental frequency | 131.5 Hz |
@@ -4960,6 +4987,8 @@ The following measurements are approximate and pertain principally to the cleare
 | Ninetieth percentile | 169.3 Hz |
 | Approximate central pitch range | 107–169 Hz |
 | Some animated upward excursions | 190–200 Hz |
+
+[end preformatted_text]
 
 The median fundamental frequency is approximately equivalent to the musical pitch C3.
 
@@ -5047,6 +5076,8 @@ The speaker also occasionally allows the voice to diminish toward the end of a s
 
 The following measurements concern the decoded audio mixture, including automobile and environmental noise. They were obtained from the time-matched mono listening representation of the soundtrack.
 
+[preformatted_text]
+
 | Measurement | Approximate value |
 |---|---:|
 | Overall root-mean-square amplitude | −17.7 dBFS |
@@ -5055,6 +5086,8 @@ The following measurements concern the decoded audio mixture, including automobi
 | Speech-frequency level during the recovery around 02:40 | −20.9 dBFS |
 | Speech-frequency level during the pause around 05:20 | −30.4 dBFS |
 | Speech-frequency level during the final words | −21.5 dBFS |
+
+[end preformatted_text]
 
 These measurements demonstrate that the appearance and disappearance of speech produces a readily measurable change in the frequency region associated with vocal intelligibility.
 
@@ -5100,6 +5133,8 @@ I did not detect a conspicuous emergency siren, prolonged automobile horn, or an
 
 ## File identification
 
+[preformatted_text]
+
 | Property | Value |
 |---|---|
 | Filename | karbytes_thinking_21december2026_p0.mp4 |
@@ -5116,7 +5151,11 @@ I did not detect a conspicuous emergency siren, prolonged automobile horn, or an
 | Subtitle streams | 0 |
 | Encoder identification | Lavf60.3.100 |
 
+[end preformatted_text]
+
 ## Video stream
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -5148,6 +5187,8 @@ I did not detect a conspicuous emergency siren, prolonged automobile horn, or an
 | Video stream size | 7,775,866 bytes |
 | Video encoding library | x264 core 164 |
 
+[end preformatted_text]
+
 The displayed image contains 35,784 pixels per frame.
 
 Multiplying that number by the total frame count yields 390,868,632 displayed pixel positions throughout the complete temporal progression.
@@ -5159,6 +5200,8 @@ The relatively small displayed dimensions place appreciable limitations on the i
 The video nevertheless preserves a considerable amount of information about movement, landscape structure, road geometry, illumination, and spatial relationships.
 
 ## Audio stream
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -5174,6 +5217,8 @@ The video nevertheless preserves a considerable amount of information about move
 | Presented samples per channel | Approximately 17,475,312 |
 | AAC frame size | 1,024 samples |
 
+[end preformatted_text]
+
 An interesting characteristic of this file is that the compressed audio stream occupies considerably more storage space than the compressed video stream.
 
 Approximately 59.5 percent of the entire file consists of audio stream data.
@@ -5186,6 +5231,8 @@ This distribution is particularly appropriate for a recording in which the lingu
 
 ## Embedded date and device information
 
+[preformatted_text]
+
 | Metadata field | Value |
 |---|---|
 | Creation time | 2026-12-21 23:40:10 UTC |
@@ -5197,6 +5244,8 @@ This distribution is particularly appropriate for a recording in which the lingu
 | Android version | 17 |
 | Android capture frame rate | 30.000000 |
 | Samsung Android UTC offset field | −0800 |
+
+[end preformatted_text]
 
 The embedded local time is consistent with the speaker's opening statement that the time is a little after three and before five in the afternoon.
 
@@ -5217,17 +5266,29 @@ The available MP4 metadata does provide some equivalent contextual information, 
 I found no embedded values for the following properties.
 
 - Geographic latitude.
+
 - Geographic longitude.
+
 - Geographic altitude.
+
 - Exact camera model.
+
 - Exact smartphone model.
+
 - Lens model.
+
 - Focal length.
+
 - Aperture.
+
 - Exposure duration.
+
 - ISO sensitivity.
+
 - White balance capture setting.
+
 - Compass heading.
+
 - Camera-facing designation.
 
 The presence of a Samsung-specific Android metadata field is consistent with a Samsung-associated recording or processing environment.
