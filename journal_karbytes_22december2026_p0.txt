@@ -30,7 +30,7 @@ From my current vantage it is within five minutes of [HOUR_OF_DAY + ':' MINUTE_O
 
 * * *
 
-PROMPT_0: "Localization of karbytes of KARBYTES ('hiatus mode' in The Burrow)"
+PROMPT_1: "Localization of karbytes of KARBYTES ('hiatus mode' in The Burrow)"
 
 [preformatted_text]
 
@@ -41,6 +41,53 @@ karbytes:
 Just checking in...
 
 From my current vantage it is within five minutes of [HOUR_OF_DAY + ':' MINUTE_OF_HOUR + xor(AM,PM)] Pacific Standard Time on [DAY_OF_MONTH + '_' + MONTH_OF_YEAR + '_' + YEAR] and I am localized to The Burrow (which is in Castro Valley, California, United States of America, Planet Earth) in my usual floor-bound, prone, and cocoon-encased position in front of my laptop computer.
+
+//-------------
+
+[end preformatted_text]
+
+* * *
+
+PROMPT_2: "Analyzing and describing a non-video, non-audio file of KARBYTES"
+
+[preformatted_text]
+
+//-------------
+
+karbytes:
+
+Generate a maximally detailed (plain-text only, zero-url) essay summarizing the following document:
+
+[Uniform_Resource_Locator_of_KARBYTES_file]
+
+Carefully examine and describe the resource in maximal detail followed by your own maximally detailed and maximally open-ended first person subjective commentary. Also provide EXIF data (if available).
+
+(This time favor constraining the response to in-conversation text only but choose instead to format the response as a downloadable markdown file if you think that would make for a more detail-rich report).
+
+//-------------
+
+[end preformatted_text]
+
+* * *
+
+PROMPT_3: "Analyzing and describing a video or audio file of KARBYTES"
+
+[preformatted_text]
+//-------------
+
+karbytes:
+
+Download and view the entire video at the following Uniform Resource Locator. Watch every frame of that video in the order they are supposed to be played and also listen to the entire audio track in conjunction with that progression of video frames such that you, as closely as possible, generate a subjective experience resembling what a human viewer of that video might experience (in terms of observed audiovisual phenomena). Then describe in maximal detail what you observed. 
+
+If there was any spoken content that you detected, then provide your own transcription of that detected speech. 
+
+If any vocal content is detected, then describe qualities of the voice such as pitch, timbre, rhythm, and loudness. 
+
+Carefully examine and describe the resource in maximal detail followed by your own maximally detailed and maximally open-ended first person subjective commentary. Also provide EXIF data (if available).
+
+[Uniform_Resource_Locator_of_KARBYTES_file]
+
+(This time favor constraining the response to in-conversation text only but choose instead to format the response as a downloadable markdown file if you think that would make for a more detail-rich report).
 
 //-------------
 
