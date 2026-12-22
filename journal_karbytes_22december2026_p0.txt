@@ -118,7 +118,6 @@ Also, list those hyperlinks in the order their respective files appear inside of
 
 [end preformatted_text]
 
-
 * * *
 
 PROMPT_5: "Verifying the functionality and completeness of a KARBYTES micro-directory surface web page..."
@@ -150,6 +149,21 @@ Finally, identify any discrepancies you notice while fulfilling this request.
 
 [end preformatted_text]
 
+* * *
+
+PROMPT_7: "Extracting a plain-text transcript of a KARBYTES video file..."
+
+[preformatted_text]
+
+//-------------
+
+karbytes:
+
+Print just the plain-text transcribed words of karbytes from the video named [video_file_name].mp4. I will be copy-pasting those words into a plain-text file named [plaintext_journal_name].txt.
+
+//-------------
+
+[end preformatted_text]
 
 * * *
 
