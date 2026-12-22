@@ -73,6 +73,7 @@ Carefully examine and describe the resource in maximal detail followed by your o
 PROMPT_3: "Analyzing and describing a video or audio file of KARBYTES"
 
 [preformatted_text]
+
 //-------------
 
 karbytes:
@@ -88,6 +89,26 @@ Carefully examine and describe the resource in maximal detail followed by your o
 [Uniform_Resource_Locator_of_KARBYTES_file]
 
 (This time favor constraining the response to in-conversation text only but choose instead to format the response as a downloadable markdown file if you think that would make for a more detail-rich report).
+
+//-------------
+
+[end preformatted_text]
+
+* * *
+
+PROMPT_4: "Generating the first batch of hyperlinks for a KARBYTES micro-directory surface web page"
+
+[preformatted_text]
+
+//-------------
+
+karbytes:
+
+Generate a list of HTML paragraph elements (with exactly one line of space between them) in an in-conversation text area (which I can copy-paste from) such that each of those paragraph elements encapsulates a full-URL hyperlink pointing to exactly one currently existing file inside of the public @karlinarayberinger GitHub repository named KARLINA_OBJECT_extension_pack_84. Generate exactly one of such paragraph elements for each unique file in that GitHub repository. Also, use the hyperlink coloring conventions specified in the following web page to color each of those hyperlinks:
+
+https://karlinaobject.wordpress.com/public_domain/
+
+Also, list those hyperlinks in the order their respective files appear inside of the aforementioned GitHub repository.
 
 //-------------
 
