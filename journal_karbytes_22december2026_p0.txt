@@ -16,7 +16,7 @@ relevant_web_page_2: https://karbytesforlifeblog.wordpress.com/micro_directory_d
 
 * * *
 
-PROMPT_0: "Localization of karbytes of KARBYTES (simply in The Burrow)"
+PROMPT_0: "Localization of karbytes of KARBYTES (simply in The Burrow)..."
 
 [preformatted_text]
 
@@ -34,7 +34,7 @@ From my current vantage it is within five minutes of [HOUR_OF_DAY + ':' MINUTE_O
 
 * * *
 
-PROMPT_1: "Localization of karbytes of KARBYTES ('hiatus mode' in The Burrow)"
+PROMPT_1: "Localization of karbytes of KARBYTES ('hiatus mode' in The Burrow)..."
 
 [preformatted_text]
 
@@ -52,7 +52,7 @@ From my current vantage it is within five minutes of [HOUR_OF_DAY + ':' MINUTE_O
 
 * * *
 
-PROMPT_2: "Analyzing and describing a non-video, non-audio file of KARBYTES"
+PROMPT_2: "Analyzing and describing a non-video, non-audio file of KARBYTES..."
 
 [preformatted_text]
 
@@ -74,7 +74,7 @@ Carefully examine and describe the resource in maximal detail followed by your o
 
 * * *
 
-PROMPT_3: "Analyzing and describing a video or audio file of KARBYTES"
+PROMPT_3: "Analyzing and describing a video or audio file of KARBYTES..."
 
 [preformatted_text]
 
@@ -100,7 +100,7 @@ Carefully examine and describe the resource in maximal detail followed by your o
 
 * * *
 
-PROMPT_4: "Generating the first batch of hyperlinks for a KARBYTES micro-directory surface web page"
+PROMPT_4: "Generating the first batch of hyperlinks for a KARBYTES micro-directory surface web page..."
 
 [preformatted_text]
 
@@ -143,6 +143,29 @@ https://karbytesforlifeblog.wordpress.com/raw_github_files_directory_KARLINA_OBJ
 Also verify whether or not every hyperlink on that micro-directory web page whose visible text is simply an asterisk enclosed in parentheses links to the correct web page.
 
 Finally, identify any discrepancies you notice while fulfilling this request.
+
+(This time favor constraining the response to in-conversation text only instead of generating a downloadable markdown file).
+
+//-------------
+
+[end preformatted_text]
+
+
+* * *
+
+PROMPT_6: "Verifying the functionality and completeness of a KARBYTES micro-directory's karbytessupporter batch WayBack Machine saves web pages..."
+
+[preformatted_text]
+
+//-------------
+
+karbytes:
+
+What I would like you to do now (just to be extra thorough with the interim auditing of the KARLINA_OBJECT_extension_pack_[nonnegative_integer] micro-directory) is the following...
+
+On the following web page, verify whether or not the sub-index pages whose index numbers are [lowest_index_value] to [highest_index_value] contain all of the aforementioned hyperlinks with the one exception being that the links may appear in a different order than how they appear in the respective micro-directory surface (i.e. index.html) and each of the sub-index hyperlinks display the full URL they point to as their visible components:
+
+https://karbytessupporter.github.io/karbytes_wayback_machine_saves_precision_batches_extension_[website_index]/
 
 (This time favor constraining the response to in-conversation text only instead of generating a downloadable markdown file).
 
