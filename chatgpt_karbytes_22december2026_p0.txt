@@ -25630,6 +25630,8 @@ The game requires attention to both the presently approaching objects and the po
 
 The score progresses approximately as follows.
 
+[preformatted_text]
+
 | Displayed game time | Observed score |
 |---|---:|
 | 8 seconds | 0 |
@@ -25652,6 +25654,8 @@ The score progresses approximately as follows.
 | 56 seconds | 73 |
 | 58 seconds | 78 |
 | 59 seconds | 79 |
+
+[end preformatted_text]
 
 Every successful catch appears to trigger the characteristic electronic sound effect.
 
@@ -25990,12 +25994,16 @@ The median prominent frequency within the analyzed vocal region was approximatel
 
 Some individual observations included simultaneous or closely overlapping components near the following frequencies.
 
+[preformatted_text]
+
 | Recording position | Prominent frequency components |
 |---|---|
 | 00:04.0 | Approximately 264 Hz and 363 Hz |
 | 00:11.4 | Approximately 191 Hz |
 | 00:20.4 | Approximately 222 Hz and 355 Hz |
 | 00:24.6 | Approximately 252 Hz and 322 Hz |
+
+[end preformatted_text]
 
 These measurements concern prominent components of the combined audio spectrum. They should be distinguished from a professionally isolated measurement of the fundamental frequency of a single person's natural speaking voice.
 
@@ -26066,6 +26074,8 @@ Its relative prominence declines dramatically as the additional instrumental sou
 
 I measured the following approximate average digital signal levels using the root-mean-square amplitude of the combined audio.
 
+[preformatted_text]
+
 | Interval | Approximate RMS level |
 |---|---:|
 | 00:00–00:30 | −22.3 dBFS |
@@ -26073,6 +26083,8 @@ I measured the following approximate average digital signal levels using the roo
 | 00:47–01:32 | −9.8 dBFS |
 | 06:20–07:10 | −8.1 dBFS |
 | 08:12–08:20 | −14.5 dBFS |
+
+[end preformatted_text]
 
 These measurements illustrate how substantially the addition and removal of independently operating sound sources changes the aggregate auditory environment.
 
@@ -26095,6 +26107,8 @@ Its principal metadata concerns the digital video container, the video encoding,
 
 GENERAL FILE INFORMATION
 
+[preformatted_text]
+
 | Property | Observed value |
 |---|---|
 | Filename | obs_studio_recording_karbytes_13november2026_p0.mp4 |
@@ -26114,7 +26128,11 @@ GENERAL FILE INFORMATION
 | Subtitle tracks | 0 |
 | Container writing application | Lavf62.12.103 |
 
+[end preformatted_text]
+
 VIDEO STREAM
+
+[preformatted_text]
 
 | Property | Observed value |
 |---|---|
@@ -26144,6 +26162,8 @@ VIDEO STREAM
 | Video time base | 15,360 units per second |
 | Synchronization samples | 79 |
 
+[end preformatted_text]
+
 An interesting detail concerning the frame timing is that the first 16,716 frames possess the ordinary presentation duration of one thirtieth of a second.
 
 The next frame possesses a presentation duration of two thirtieths of a second.
@@ -26159,6 +26179,8 @@ My decoded-frame comparison identified 2,850 frames whose complete decoded pixel
 A substantially larger number of frames exhibited only tiny changes, such as movement of the pointer, alterations to text, changes in a timer, or fluctuations in an audio meter.
 
 AUDIO STREAM
+
+[preformatted_text]
 
 | Property | Observed value |
 |---|---|
@@ -26176,6 +26198,8 @@ AUDIO STREAM
 | Integrated loudness | Approximately −7.2 LUFS |
 | Loudness range | Approximately 6.1 LU |
 | Estimated true peak | Approximately +2.6 dBTP |
+
+[end preformatted_text]
 
 The soundtrack is unusually dense and digitally loud during much of the recording.
 
@@ -26202,6 +26226,8 @@ The sound track looping applications also display numerical timestamps represent
 
 Several of these can be converted into human-readable dates and times.
 
+[preformatted_text]
+
 | Observed application event | Reconstructed Pacific Standard Time |
 |---|---|
 | Original multiple-track looper page loaded | 13_NOVEMBER_2026, 7:13:35.128 PM |
@@ -26209,6 +26235,8 @@ Several of these can be converted into human-readable dates and times.
 | Original vocal playback initiated | 13_NOVEMBER_2026, 7:13:50.561 PM |
 | Later single-track looper page loaded | 13_NOVEMBER_2026, 11:12:53.679 PM |
 | July 2024 guitar playback initiated | 13_NOVEMBER_2026, 11:13:04.261 PM |
+
+[end preformatted_text]
 
 The later timestamps closely agree with the timing of the visible desktop clock.
 
@@ -28000,6 +28028,8 @@ At approximately 06:24, the displayed score is thirty-nine out of one hundred, w
 
 The following progression is visible.
 
+[preformatted_text]
+
 | Elapsed video time | Visible game score | Game timer |
 |---|---:|---:|
 | 06:25 | 40/100 | 35 seconds |
@@ -28008,6 +28038,8 @@ The following progression is visible.
 | 06:40 | 66/100 | 50 seconds |
 | 06:40.6 | 67/100 | 50 seconds |
 | 06:41.7 | 68/100 | 52 seconds |
+
+[end preformatted_text]
 
 The playing field is now populated by numerous red objects distributed throughout its height.
 
@@ -28343,6 +28375,8 @@ First presentation beginning at approximately 00:53.3
 
 F. Detailed timing of the principal recitation
 
+[preformatted_text]
+
 | First occurrence | Audible words |
 |---|---|
 | 00:53.3 | I |
@@ -28369,6 +28403,8 @@ F. Detailed timing of the principal recitation
 | 02:42–02:47 | Just to be free in a dream |
 | 02:47–02:52 | Where I [be] what I want |
 
+[end preformatted_text]
+
 These timestamps identify the approximate positions of the primary audible components. They do not imply that all other voices become silent during those intervals.
 
 
@@ -28379,6 +28415,8 @@ The repetitions are sufficiently similar at the waveform level to establish that
 There are variations in the mixture surrounding each occurrence.
 
 The following table gives the approximate identifiable beginnings of the three most prominent recurrent passages.
+
+[preformatted_text]
 
 | Occurrence | “Every day I wait…” | “Now we can record…” | “I… I… I…” |
 |---|---|---|---|
@@ -28394,6 +28432,8 @@ The following table gives the approximate identifiable beginnings of the three m
 | 10 | 07:33.5 | 06:17.9 | — |
 | 11 | — | 07:00.4 | — |
 | 12 | — | 07:36.8 | — |
+
+[end preformatted_text]
 
 There are also at least six readily identifiable occurrences of the passage containing “my world, I am God.”
 
@@ -28662,6 +28702,8 @@ The soundtrack is exceptionally loud in its latter portions.
 
 I measured the complete decoded audio track using EBU R128 loudness analysis.
 
+[preformatted_text]
+
 | Measurement | Result |
 |---|---:|
 | Integrated loudness | −6.3 LUFS |
@@ -28669,11 +28711,15 @@ I measured the complete decoded audio track using EBU R128 loudness analysis.
 | Overall decoded RMS level | Approximately −8.59 dBFS |
 | Estimated maximum true peak | +1.9 dBTP |
 
+[end preformatted_text]
+
 The positive true-peak estimate indicates that reconstructed peaks can exceed nominal digital full scale. It is consistent with limited available headroom and the possibility of overload during some types of playback.
 
 The measurements do not independently establish how much audible distortion originated in the original sources, subsequent mixing, or encoding.
 
 The progressive increase in loudness is particularly evident when comparing different portions of the recording.
+
+[preformatted_text]
 
 | Recording interval | Approximate median momentary loudness |
 |---|---:|
@@ -28685,6 +28731,8 @@ The progressive increase in loudness is particularly evident when comparing diff
 | 05:58–06:50 | −4.7 LUFS |
 | 06:50–07:57 | −5.7 LUFS |
 | Final approximately two seconds | −12.1 LUFS |
+
+[end preformatted_text]
 
 One particularly loud moment occurs around 06:48.8, reaching approximately −2.4 LUFS over a short measurement interval.
 
@@ -28802,6 +28850,8 @@ The file does contain substantial MP4 container, video encoding, audio encoding,
 
 General file properties
 
+[preformatted_text]
+
 | Property | Value |
 |---|---|
 | Filename | obs_studio_recording_karbytes_14november2026_p0.mp4 |
@@ -28819,8 +28869,12 @@ General file properties
 | Audio track count | 1 |
 | Embedded subtitle tracks | None detected |
 
+[end preformatted_text]
+
 
 Video stream
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -28851,6 +28905,8 @@ Video stream
 | Video timescale | 15,360 units per second |
 | Duration per frame | 512 timescale units |
 
+[end preformatted_text]
+
 The first frame begins at timestamp 0.
 
 The final frame begins at approximately 479.233333 seconds.
@@ -28866,6 +28922,8 @@ Some differences are extremely small and arise from interface animations, cursor
 
 Audio stream
 
+[preformatted_text]
+
 | Property | Value |
 |---|---|
 | Codec | AAC |
@@ -28878,6 +28936,8 @@ Audio stream
 | Samples per AAC frame | 1,024 |
 | Compression | Lossy |
 | Audio presentation duration | Approximately 479.253 seconds |
+
+[end preformatted_text]
 
 
 Metadata that was unavailable
@@ -33251,11 +33311,15 @@ The numerical timestamps are expressed in milliseconds since the beginning of Ja
 
 Converting the visible timestamps into Pacific local time produces the following approximate event chronology.
 
+[preformatted_text]
+
 | Event | 07_OCTOBER_2026, Pacific daylight time |
 |---|---|
 | First looper page loaded | 10:32:23.184 PM |
 | Additional sound-file selector activated | 10:32:27.471 PM |
 | First pair of sound tracks started | 10:32:30.340 PM |
+
+[end preformatted_text]
 
 At approximately 00:49.767, another browser tab containing the same application becomes visible.
 
@@ -33275,11 +33339,15 @@ By approximately 01:02, the elapsed duration has advanced to approximately 119 s
 
 The second looper's event log provides another set of timestamps.
 
+[preformatted_text]
+
 | Event | 07_OCTOBER_2026, Pacific daylight time |
 |---|---|
 | Second looper page loaded | 10:32:35.535 PM |
 | Additional sound-file selector activated | 10:32:46.063 PM |
 | Second pair of sound tracks started | 10:33:15.111 PM |
+
+[end preformatted_text]
 
 The second pair of recordings was therefore initiated approximately 44.771 seconds after the first pair.
 
@@ -33657,6 +33725,8 @@ The sound becomes a recurrent part of the composition for the remainder of the g
 
 The following is a selection of observed score milestones during the first round.
 
+[preformatted_text]
+
 | Recording position | Game score |
 |---|---:|
 | 03:20 | 0 |
@@ -33670,6 +33740,8 @@ The following is a selection of observed score milestones during the first round
 | 04:00 | 62 |
 | 04:05 | 69 |
 | 04:10 | 76 |
+
+[end preformatted_text]
 
 The brown basket moves in several characteristic ways.
 
@@ -33827,6 +33899,8 @@ The characteristic bright ringing effect cuts through the guitar and the differe
 
 The following score progression is visible.
 
+[preformatted_text]
+
 | Recording position | Game score |
 |---|---:|
 | 04:55 | 1 |
@@ -33839,6 +33913,8 @@ The following score progression is visible.
 | 05:30 | 57 |
 | 05:35 | 63 |
 | 05:40 | 68 |
+
+[end preformatted_text]
 
 There are numerous successful catches in rapid succession.
 
@@ -33891,6 +33967,8 @@ There are arrangements of falling apples in which the next several trajectories 
 
 The following score milestones are visible.
 
+[preformatted_text]
+
 | Recording position | Game score |
 |---|---:|
 | 05:50 | 0 |
@@ -33905,6 +33983,8 @@ The following score milestones are visible.
 | 06:35 | 47 |
 | 06:40 | 54 |
 | 06:45 | 62 |
+
+[end preformatted_text]
 
 The preexisting soundtrack remains remarkably active throughout.
 
@@ -33963,6 +34043,8 @@ This round eventually produces the highest score of the entire recording.
 
 The score progresses approximately as follows.
 
+[preformatted_text]
+
 | Recording position | Game score |
 |---|---:|
 | 06:55 | 0 |
@@ -33977,6 +34059,8 @@ The score progresses approximately as follows.
 | 07:40 | 63 |
 | 07:45 | 72 |
 | 07:47 | 76 |
+
+[end preformatted_text]
 
 One especially interesting arrangement occurs around 07:19–07:20.
 
@@ -34104,6 +34188,8 @@ The finite recording simply ceases to contain further information about an audio
 
 V. SUMMARY OF THE FOUR GAME SESSIONS
 
+[preformatted_text]
+
 | Game round | Final score | Missed apples | Successful catches |
 |---|---:|---:|---:|
 | First | 76 | 24 | 76% |
@@ -34111,6 +34197,8 @@ V. SUMMARY OF THE FOUR GAME SESSIONS
 | Third | 64 | 36 | 64% |
 | Fourth | 79 | 21 | 79% |
 | Combined | 292 | 108 | 73% |
+
+[end preformatted_text]
 
 There are four hundred falling apples distributed across four game sessions.
 
@@ -34132,6 +34220,8 @@ One especially satisfying result of my examination is the independent correspond
 
 I identified the characteristic high-frequency component of the successful-catch sound and counted its principal attacks across the four rounds.
 
+[preformatted_text]
+
 | Round | Visually reported score | Independently detected principal chime attacks |
 |---|---:|---:|
 | First | 76 | 76 |
@@ -34139,6 +34229,8 @@ I identified the characteristic high-frequency component of the successful-catch
 | Third | 64 | 64 |
 | Fourth | 79 | 79 |
 | Combined | 292 | 292 |
+
+[end preformatted_text]
 
 The agreement is exact across all four rounds.
 
@@ -34314,12 +34406,16 @@ The game sound effects are particularly effective at penetrating the rest of the
 
 Measurements of the entire mixed recording yielded the following approximate values.
 
+[preformatted_text]
+
 | Audio measurement | Value |
 |---|---:|
 | Integrated loudness | −18.1 LUFS |
 | Loudness range | 6.1 LU |
 | Estimated true peak | −2.7 dBTP |
 | Left/right channel correlation | Approximately 0.93 |
+
+[end preformatted_text]
 
 These values characterize the complete audio mixture.
 
@@ -34432,6 +34528,8 @@ The following information was recoverable.
 
 General file information
 
+[preformatted_text]
+
 | Property | Value |
 |---|---|
 | Filename | obs_studio_recording_karbytes_07october2026_p2.mp4 |
@@ -34450,8 +34548,12 @@ General file information
 | Number of audio tracks | 1 |
 | Subtitle tracks | 0 |
 
+[end preformatted_text]
+
 
 Video stream
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -34484,6 +34586,8 @@ Video stream
 | First frame presentation time | 0 seconds |
 | Last frame presentation time | Approximately 477.433 seconds |
 
+[end preformatted_text]
+
 The encoded video also contains information indicating a two-pass x264 encoding configuration with a nominal target near 333 kilobits per second.
 
 This suggests that the distributed file has undergone an encoding process which may differ from the original OBS capture configuration.
@@ -34492,6 +34596,8 @@ The software identifiers alone do not establish the complete processing history.
 
 
 Audio stream
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -34508,6 +34614,8 @@ Audio stream
 | Encoded AAC packets | 22,380 |
 | Samples per standard AAC packet | 1,024 |
 | Playable audio duration | Approximately 477.419 seconds |
+
+[end preformatted_text]
 
 The playable audio stream ends approximately forty-eight milliseconds before the end of the video stream.
 
@@ -36646,6 +36754,8 @@ Below the button are four bold statistical fields.
 
 Initially, the application displays the following.
 
+[preformatted_text]
+
 | Statistic | Initial value |
 |---|---:|
 | Total Attempts | 0 |
@@ -36653,7 +36763,11 @@ Initially, the application displays the following.
 | Failures | 0 |
 | Success Rate | 0% |
 
+[end preformatted_text]
+
 At approximately 120.1 seconds, the first result becomes visible.
+
+[preformatted_text]
 
 | Statistic | Updated value |
 |---|---:|
@@ -36661,6 +36775,8 @@ At approximately 120.1 seconds, the first result becomes visible.
 | Successes | 1 |
 | Failures | 0 |
 | Success Rate | 100.00% |
+
+[end preformatted_text]
 
 The operator scrolls downward slightly.
 
@@ -36760,12 +36876,16 @@ The first successful polling attempt remains recorded.
 
 The table contains the following information.
 
+[preformatted_text]
+
 | Field | Displayed information |
 |---|---|
 | ISO Timestamp | 2026-09-17T05:42:14.358Z |
 | Unix Epoch (ms) | 1789623734358 |
 | Status | Attempted |
 | Notes | Response type: basic |
+
+[end preformatted_text]
 
 The third tab continues displaying its loading indicator.
 
@@ -36877,6 +36997,8 @@ At approximately 206.43 seconds, the numerical information on the white web page
 
 The application now displays
 
+[preformatted_text]
+
 | Statistic | Updated value |
 |---|---:|
 | Total Attempts | 2 |
@@ -36884,11 +37006,15 @@ The application now displays
 | Failures | 1 |
 | Success Rate | 50.00% |
 
+[end preformatted_text]
+
 A second table row appears.
 
 The column widths adjust to accommodate a substantially longer Notes entry.
 
 That second entry contains the following information.
+
+[preformatted_text]
 
 | Field | Displayed information |
 |---|---|
@@ -36896,6 +37022,8 @@ That second entry contains the following information.
 | Unix Epoch (ms) | 1789623794376 |
 | Status | Failed |
 | Notes | TypeError: NetworkError when attempting to fetch resource. |
+
+[end preformatted_text]
 
 The failure message is displayed in ordinary dark lettering against a white background.
 
@@ -36950,12 +37078,16 @@ At approximately 244.73 seconds, the monitor changes again.
 
 It now reports
 
+[preformatted_text]
+
 | Statistic | Updated value |
 |---|---:|
 | Total Attempts | 3 |
 | Successes | 2 |
 | Failures | 1 |
 | Success Rate | 66.67% |
+
+[end preformatted_text]
 
 The arrangement of the browser content area means that the new third row is initially below the lower boundary of the visible image.
 
@@ -37016,11 +37148,15 @@ For a brief period, the entire set of three logged attempts is readable simultan
 
 The complete observed polling history is as follows.
 
+[preformatted_text]
+
 | Poll | UTC time on September 17, 2026 | Unix epoch milliseconds | Displayed status | Result |
 |---|---|---:|---|---|
 | 1 | 05:42:14.358 | 1789623734358 | Attempted | Basic response |
 | 2 | 05:43:14.376 | 1789623794376 | Failed | Network error |
 | 3 | 05:44:14.377 | 1789623854377 | Attempted | Basic response |
+
+[end preformatted_text]
 
 The time between the first two recorded polling timestamps is 60.018 seconds.
 
@@ -37032,11 +37168,15 @@ The application is therefore initiating or timestamping its polling attempts at 
 
 The visual arrival of the respective results is considerably less uniform.
 
+[preformatted_text]
+
 | Result | Approximate position in video | Apparent delay after its recorded polling time |
 |---|---|---:|
 | First success | 02:00.10 | Less than 1 second |
 | Failure | 03:26.43 | Approximately 27 seconds |
 | Second success | 04:04.73 | Approximately 5 seconds |
+
+[end preformatted_text]
 
 The delays are estimates reconstructed from the application timestamps and desktop clock.
 
@@ -37304,6 +37444,8 @@ The approximation becomes approximately 3.5555555555555554.
 
 The following table summarizes the progression.
 
+[preformatted_text]
+
 | Darts plotted | Red | Blue | Seconds remaining | Approximation of pi |
 |---:|---:|---:|---:|---:|
 | 0 | 0 | 0 | 3600 | 0 |
@@ -37318,6 +37460,8 @@ The following table summarizes the progression.
 | 9 | 8 | 1 | 3591 | 3.5555556 |
 | 10 | 8 | 2 | 3590 | 3.2 |
 | 11 | 9 | 2 | 3589 | 3.2727273 |
+
+[end preformatted_text]
 
 The last two approximations in this table are my calculations from the displayed remaining-time and red-pixel counters, together with the visible plotted points. The page has been scrolled sufficiently far upward by then that its full approximation field is outside the displayed region.
 
@@ -37604,11 +37748,15 @@ The arrangement of the smaller sounds repeatedly complicates those expectations.
 
 Measurements of periodic changes in the audio's middle-frequency energy reveal several relatively strong recurrence intervals.
 
+[preformatted_text]
+
 | Recording interval | Prominent approximate recurrence interval |
 |---|---:|
 | Opening 89 seconds | 0.88 seconds |
 | Approximately 02:10 through 03:57 | 0.90 seconds |
 | Approximately 03:57 through the ending | 0.97–0.99 seconds |
+
+[end preformatted_text]
 
 These measurements describe recurring patterns in the recorded sound energy. They do not establish an exact musical tempo or prove that a single rhythmic arrangement governs the entire soundtrack.
 
@@ -37644,6 +37792,8 @@ LOUDNESS
 
 The following measurements relate to the complete mixed soundtrack.
 
+[preformatted_text]
+
 | Measurement | Value |
 |---|---:|
 | Integrated loudness | −14.9 LUFS |
@@ -37652,6 +37802,8 @@ The following measurements relate to the complete mixed soundtrack.
 | Overall RMS level | −17.51 dBFS |
 | Left-channel RMS level | −17.29 dBFS |
 | Right-channel RMS level | −17.73 dBFS |
+
+[end preformatted_text]
 
 The soundtrack maintains a comparatively substantial and consistent presence.
 
@@ -37667,11 +37819,15 @@ BRIEF INTERRUPTIONS
 
 Three especially short regions of near-silence were detectable below a threshold of approximately negative 58 decibels relative to digital full scale.
 
+[preformatted_text]
+
 | Approximate beginning | Approximate ending | Duration |
 |---|---|---:|
 | 02:09.192 | 02:09.204 | 12 milliseconds |
 | 02:10.279 | 02:10.379 | 100 milliseconds |
 | 03:56.903 | 03:56.984 | 81 milliseconds |
+
+[end preformatted_text]
 
 The latter two are especially perceptible as very short cuts or discontinuities within an otherwise nearly continuous sound environment.
 
@@ -37761,6 +37917,8 @@ Both continue operating after the initiating human interaction has ceased.
 
 Their respective procedures can be summarized as follows.
 
+[preformatted_text]
+
 | Characteristic | Availability monitor | Pi approximation |
 |---|---|---|
 | Observed phenomenon | Response to a network request | Location of a randomly selected pixel |
@@ -37772,6 +37930,8 @@ Their respective procedures can be summarized as follows.
 | Visible mechanism for continued operation | Browser script | Browser script |
 | Time documentation | UTC and Unix epoch timestamps | Unix epoch timestamps and countdown |
 | Intended observation limit | Most recent 100 polls retained | 3,600 plotted darts |
+
+[end preformatted_text]
 
 The numerical relationship between the two experiments becomes especially striking when each experiment has accumulated exactly three observations.
 
@@ -43749,6 +43909,8 @@ The music does not exhibit the perfectly uniform temporal organization one might
 
 An examination of recurring energy patterns suggests the following approximate local pulse characteristics.
 
+[preformatted_text]
+
 | Portion of recording | Approximate recurring pulse interval | Equivalent tempo if counted as beats |
 |---|---:|---:|
 | 00:20–02:20 | 0.47–0.50 seconds | 120–128 BPM |
@@ -43756,6 +43918,8 @@ An examination of recurring energy patterns suggests the following approximate l
 | 04:00–05:20 | 0.39–0.46 seconds, variable | 130–154 BPM |
 | 05:20–05:40 | Approximately 0.45 seconds | Approximately 133 BPM |
 | 06:00–06:36 | 0.43–0.45 seconds | 133–140 BPM |
+
+[end preformatted_text]
 
 These are approximate interpretations of recurring signal patterns. They should not be understood as a definitive tempo map.
 
@@ -43944,6 +44108,8 @@ With it, the music acquires something almost impish.
 
 I performed quantitative measurements of the complete audio stream.
 
+[preformatted_text]
+
 | Measurement | Result |
 |---|---:|
 | Integrated loudness | −18.8 LUFS |
@@ -43953,6 +44119,8 @@ I performed quantitative measurements of the complete audio stream.
 | Time of maximum sample peak | Approximately 00:07.43 |
 | Strongest very short RMS interval | Approximately 05:20.97 |
 | Approximate RMS level during the final second | −26.77 dBFS |
+
+[end preformatted_text]
 
 The overall loudness remains relatively consistent through most of the recording.
 
@@ -44070,6 +44238,8 @@ I would not interpret them as evidence of a particular emotional state experienc
 
 ## 32. General file information
 
+[preformatted_text]
+
 | Property | Value |
 |---|---|
 | Filename | obs_studio_recording_14september2026_p0.mp4 |
@@ -44088,7 +44258,11 @@ I would not interpret them as evidence of a particular emotional state experienc
 | Number of audio streams | 1 |
 | Container writing application | Lavf63.1.101 |
 
+[end preformatted_text]
+
 ## 33. Video stream information
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -44117,6 +44291,8 @@ I would not interpret them as evidence of a particular emotional state experienc
 | Encoding library | x264 core 163 |
 | Encoding method indicated | Two-pass |
 
+[end preformatted_text]
+
 The total number of displayed pixel positions across all video frames is approximately 8.07 billion.
 
 The frame timestamps exhibit regular spacing consistent with a constant thirty-frame-per-second presentation.
@@ -44126,6 +44302,8 @@ My frame-difference examination identified approximately 544 instances in which 
 This is understandable given the substantial amount of relatively static computer-interface material contained in the recording.
 
 ## 34. Audio stream information
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -44140,6 +44318,8 @@ This is understandable given the substantial amount of relatively static compute
 | AAC frame count | 18,809 |
 | Audio handler | OBS Audio Handler |
 | Language designation | Undetermined |
+
+[end preformatted_text]
 
 The audio stream concludes approximately 41 milliseconds before the nominal end of the video stream.
 
@@ -44183,9 +44363,13 @@ Likewise, the outdoor recording displayed inside this recording may originally h
 
 The SHA-256 digest of the downloaded file is:
 
+[preformatted_text]
+
 ```text
 754d5328500aa2f9914d7b487d8ba6c47a3e3ad444daf8f4be7e93c2f61263be
 ```
+
+[end preformatted_text]
 
 This provides a means of determining whether a subsequently obtained copy is byte-for-byte identical to the resource I examined.
 
@@ -46715,6 +46899,8 @@ The small variations in these measurements are consistent with minor interruptio
 
 Several examples are particularly illustrative.
 
+[preformatted_text]
+
 | Musical event | Earlier occurrence | Later occurrence |
 |---|---:|---:|
 | Return of a short percussion sequence | 01:19.34 | 06:48.44 |
@@ -46723,6 +46909,8 @@ Several examples are particularly illustrative.
 | Distinctive rapid percussion flourish | Approximately 02:48 | Approximately 08:17 |
 | Low growling or warbling sound | Approximately 04:04.5 | Approximately 09:34.0 |
 | Comparatively exposed percussion sequence | Approximately 04:48 | Approximately 10:18 |
+
+[end preformatted_text]
 
 The corresponding guitar repetition occurs approximately fifteen to sixteen seconds earlier relative to these repeated percussion events.
 
@@ -46748,6 +46936,8 @@ I measured the recording using an EBU R128 loudness analysis.
 
 The principal results are as follows.
 
+[preformatted_text]
+
 | Measurement | Result |
 |---|---:|
 | Integrated loudness | Approximately −22.46 LUFS |
@@ -46760,7 +46950,11 @@ The principal results are as follows.
 | Time of highest short-term loudness | Approximately 10:16.3 |
 | Time of lowest sustained three-second loudness | Approximately 06:37.8 |
 
+[end preformatted_text]
+
 The following are approximate localized loudness measurements obtained from different regions of the recording.
+
+[preformatted_text]
 
 | Interval | Approximate average loudness |
 |---|---:|
@@ -46778,6 +46972,8 @@ The following are approximate localized loudness measurements obtained from diff
 | 09:18–10:00 | −21.8 LUFS |
 | 10:12–10:19 | −20.2 LUFS |
 | 10:32–10:53 | −22.4 LUFS |
+
+[end preformatted_text]
 
 The comparatively exposed guitar section is approximately eight to nine loudness units quieter than much of the preceding instrumental mixture.
 
@@ -46963,6 +47159,8 @@ The recording alone does not allow me to conclusively establish the identity of 
 
 ## 40. File identification
 
+[preformatted_text]
+
 | Property | Value |
 |---|---|
 | Filename | obs_studio_recording_18july2026_p3.mp4 |
@@ -46982,7 +47180,11 @@ The recording alone does not allow me to conclusively establish the identity of 
 | Embedded subtitle tracks | None detected |
 | Writing application | Lavf61.1.100 |
 
+[end preformatted_text]
+
 ## 41. Video track
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -47018,11 +47220,15 @@ The recording alone does not allow me to conclusively establish the identity of 
 | Final frame presentation time | 653.100 seconds |
 | End of final frame | Approximately 653.133 seconds |
 
+[end preformatted_text]
+
 All 19,594 frame timestamps followed the expected constant-rate progression.
 
 I found no missing presentation intervals in that sequence.
 
 ## 42. Audio track
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -47042,6 +47248,8 @@ I found no missing presentation intervals in that sequence.
 | Presented audio duration | Approximately 653.099 seconds |
 | Audio stream size | Approximately 3.37 MiB |
 | Default audio stream | Yes |
+
+[end preformatted_text]
 
 The presented audio ends approximately 35 milliseconds before the end of the final displayed video-frame interval.
 
@@ -48087,7 +48295,11 @@ At approximately ten seconds into the screen recording, one of those counters ch
 
 Shortly afterward, the application identifies the selected recording as:
 
+[preformatted_text]
+
     karbytes_guitar_13_may_2023.mp3
+
+[end preformatted_text]
 
 The elapsed playback counter is initially zero.
 
@@ -48097,7 +48309,11 @@ VLC enters the foreground at approximately twelve seconds.
 
 Its title identifies the playing file as:
 
+[preformatted_text]
+
     drums_karbytes_03july2026_p0.mp4
+
+[end preformatted_text]
 
 The displayed video is an extremely dark portrait-oriented rectangle surrounded by black horizontal space.
 
@@ -48171,7 +48387,11 @@ A photographically realistic outdoor environment appears.
 
 The displayed video is identifiable as:
 
+[preformatted_text]
+
     blackened_karbytes_19june2026_p0.mp4
+
+[end preformatted_text]
 
 It is a short outdoor recording approximately seven seconds in duration.
 
@@ -48289,7 +48509,11 @@ The view shifts again toward the laptop screen.
 
 A dark blue portion of its displayed webpage contains the heading:
 
+[preformatted_text]
+
     MDISC_KARBYTES2026_6
+
+[end preformatted_text]
 
 This is a particularly dense instance of visual self-reference.
 
@@ -48567,7 +48791,11 @@ A new archived recording begins loading.
 
 The newly introduced recording is identifiable as:
 
+[preformatted_text]
+
     obs_studio_recording_karbytes_02july2026_p0.mp4
+
+[end preformatted_text]
 
 Its total running time is approximately ten minutes and three seconds.
 
@@ -48577,7 +48805,11 @@ An earlier instance of OBS Studio is visible over VLC Media Player.
 
 The VLC title identifies another file.
 
+[preformatted_text]
+
     pig_gorl_02may2026_p0.mp4
+
+[end preformatted_text]
 
 Once again, the displayed video itself is extremely dark.
 
@@ -48855,7 +49087,11 @@ The application is identifiable as SOUND_TRACK_LOOP_COUNTER_THREE.
 
 One of its selected audio files is named:
 
+[preformatted_text]
+
     plaintive_droning_by_karbytes_17march2025_p0.mp3
+
+[end preformatted_text]
 
 The application displays approximately 143 completed loops and 3,154 elapsed seconds.
 
@@ -48961,6 +49197,8 @@ The independently progressing instrumental recordings continue underneath.
 
 The following table summarizes the score progression at selected moments.
 
+[preformatted_text]
+
 | Elapsed recording time | Approximate game score |
 |---|---:|
 | 05:39 | 0 |
@@ -48976,6 +49214,8 @@ The following table summarizes the score progression at selected moments.
 | 06:30 | 63 |
 | 06:35 | 69 |
 | 06:39 | 73 |
+
+[end preformatted_text]
 
 At approximately 06:03.83, there is another brief interruption affecting essentially the entire audio signal.
 
@@ -49121,6 +49361,8 @@ For that reason, I retain the shorter version in my auditory transcription.
 
 The following times indicate the approximate beginnings of the respective portions of the repeated recording.
 
+[preformatted_text]
+
 | Occurrence | “Blackened” | “Get more pogs for the machine” |
 |---:|---|---|
 | 1 | 00:32.67 | 00:34.40 |
@@ -49133,6 +49375,8 @@ The following times indicate the approximate beginnings of the respective portio
 | 8 | 04:56.08 | 04:57.81 |
 | 9 | 05:05.92 | 05:07.65 |
 | 10 | 05:07.37 | 05:09.10 |
+
+[end preformatted_text]
 
 The fourth occurrence is particularly obscured. Its identification benefits substantially from comparison with clearer instances of the same audio.
 
@@ -49340,6 +49584,8 @@ Several recurring intervals become apparent through acoustic comparison.
 
 The following estimates describe prominent accent relationships.
 
+[preformatted_text]
+
 | Recording interval | Approximate recurring interval | Equivalent pulse |
 |---|---:|---:|
 | Opening section | 0.88 seconds | 68 BPM |
@@ -49349,6 +49595,8 @@ The following estimates describe prominent accent relationships.
 | Around 03:48–04:04 | 0.75 seconds | 80 BPM |
 | Around 05:24–05:38 | 0.89 seconds | 67 BPM |
 | Concluding section | 0.76 seconds | 79 BPM |
+
+[end preformatted_text]
 
 Faster subdivisions frequently double these apparent pulse rates.
 
@@ -49528,11 +49776,15 @@ At others it contracts toward a comparatively narrow and centralized image.
 
 The recording contains three particularly apparent interruptions during which essentially the complete audio signal briefly disappears.
 
+[preformatted_text]
+
 | Beginning | Ending | Approximate duration |
 |---|---|---:|
 | 02:10.49 | 02:10.56 | 0.07 seconds |
 | 03:47.94 | 03:48.24 | 0.30 seconds |
 | 06:03.83 | 06:04.13 | 0.30 seconds |
+
+[end preformatted_text]
 
 These are distinguishable from the more extended passages in which the foreground percussion drops away while other musical sounds continue.
 
@@ -49574,6 +49826,8 @@ The following information pertains to the downloaded July 4 screen recording its
 
 ## General file information
 
+[preformatted_text]
+
 | Property | Value |
 |---|---|
 | Filename | obs_studio_recording_karbytes_04july2026_p1.mp4 |
@@ -49597,7 +49851,11 @@ The following information pertains to the downloaded July 4 screen recording its
 | Embedded photographic EXIF | None detected |
 | Embedded subtitles | None detected |
 
+[end preformatted_text]
+
 ## Video stream
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -49628,7 +49886,11 @@ The following information pertains to the downloaded July 4 screen recording its
 | Video encoder | Lavc61.3.100 libx264 |
 | Embedded language designation | Undetermined |
 
+[end preformatted_text]
+
 ## Audio stream
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -49650,6 +49912,8 @@ The following information pertains to the downloaded July 4 screen recording its
 | Maximum true peak | Approximately −4.0 dBTP |
 | Approximate stereo correlation | 0.84 |
 
+[end preformatted_text]
+
 The audio presentation ends approximately 18.7 milliseconds before the end of the video presentation.
 
 This difference is shorter than one ordinary video frame.
@@ -49658,7 +49922,11 @@ This difference is shorter than one ordinary video frame.
 
 The SHA-256 checksum of the exact downloaded file is:
 
+[preformatted_text]
+
     19a7fa6a82829a60ca6461423bded9fe29a5e01ff9476e26b390b42bf01319cb
+
+[end preformatted_text]
 
 This identifier may be useful for future comparisons with independently stored copies of the recording.
 
@@ -52119,6 +52387,8 @@ The recording nevertheless possesses a considerable quantity of what I would des
 
 ## File identification
 
+[preformatted_text]
+
 | Property | Value |
 |---|---|
 | Filename |  |
@@ -52137,7 +52407,11 @@ The recording nevertheless possesses a considerable quantity of what I would des
 | Embedded subtitle tracks | 0 |
 | Container encoding software | Lavf63.1.101 |
 
+[end preformatted_text]
+
 ## Video metadata
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -52169,7 +52443,11 @@ The recording nevertheless possesses a considerable quantity of what I would des
 | x264 version information | Core 163, revision 3060 |
 | Rotation | No rotation indicated |
 
+[end preformatted_text]
+
 ## Audio metadata
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -52187,6 +52465,8 @@ The recording nevertheless possesses a considerable quantity of what I would des
 | Loudness range | 5.07 LU |
 | Maximum true peak | Approximately −7.7 dBTP |
 | Interchannel correlation | Approximately 0.999 |
+
+[end preformatted_text]
 
 ## Conventional photographic EXIF information
 
@@ -53411,12 +53691,16 @@ A narrow horizontal timeline and navigation controls accompany that display.
 
 The four video resources are identifiable as follows.
 
+[preformatted_text]
+
 | Browser tab | Archived filename | Displayed duration |
 |---|---|---:|
 | First | pig_gorl_21may2026_p0.mp4 | 13 seconds |
 | Second | pig_gorl_21may2026_p1.mp4 | 20 seconds |
 | Third | pig_gorl_21may2026_p2.mp4 | 18 seconds |
 | Fourth | pig_gorl_21may2026_p3.mp4 | 12 seconds |
+
+[end preformatted_text]
 
 The original resources displayed within the archived pages belong to the informationcrystals account's projects repository.
 
@@ -53526,12 +53810,16 @@ In the encoded video, nominal black corresponds approximately to a luminance val
 
 Within the central area occupied by the embedded portrait videos, typical measured average luminance values are approximately the following.
 
+[preformatted_text]
+
 | Video | Typical average luminance | General appearance |
 |---|---:|---|
 | p0 | 20.1 | Nearly uniform purple-black |
 | p1 | 20.2 | Slightly variable purple-black |
 | p2 | 20.5 | Warm brown-black with a changing curved boundary |
 | p3 | 21.2 | Warm brown-black with more pronounced spatial variation |
+
+[end preformatted_text]
 
 The surrounding white browser background is approximately 235.
 
@@ -53657,11 +53945,15 @@ The activation of the sound-track looper is associated with:
 
 Converted to Pacific daylight time, these correspond approximately to the following events.
 
+[preformatted_text]
+
 | Event | Local time on May 21, 2026 |
 |---|---|
 | Web page loaded | 11:04:40.516 PM |
 | Additional sound-file menu added | 11:05:05.175 PM |
 | Sound-track looper started | 11:05:12.953 PM |
+
+[end preformatted_text]
 
 Approximately 32.437 seconds elapsed between the loading of the application and the activation of its sound-track looping function.
 
@@ -53673,12 +53965,16 @@ These inferred times agree closely with the visible desktop clock.
 
 The archived video addresses also contain timestamps corresponding to approximately the following Pacific daylight times.
 
+[preformatted_text]
+
 | Recording | Inferred archive capture time on May 21 |
 |---|---|
 | p0 | 11:07:37 PM |
 | p1 | 11:07:42 PM |
 | p2 | 11:08:02 PM |
 | p3 | 11:08:59 PM |
+
+[end preformatted_text]
 
 The date displayed by the Wayback Machine is May 22 because the corresponding UTC calendar date had already advanced into the following day.
 
@@ -54070,6 +54366,8 @@ The cursor then moves toward the next tab.
 
 The following sequence can be observed.
 
+[preformatted_text]
+
 | Elapsed time | Selected recording |
 |---|---|
 | 02:17.43 | p0 |
@@ -54090,6 +54388,8 @@ The following sequence can be observed.
 | 03:02.17 | p3 |
 | 03:05.97 | p0 |
 | 03:09.00 | p1 |
+
+[end preformatted_text]
 
 The median interval between these successive tab selections is approximately three seconds.
 
@@ -54574,6 +54874,8 @@ Higher-frequency harmonics are also audible and measurable.
 
 When examining the strongest pitched component between 140 and 770 hertz during sufficiently audible portions of the recording, I obtained the following approximate distribution.
 
+[preformatted_text]
+
 | Measurement | Frequency |
 |---|---:|
 | Fifth percentile | 245 Hz |
@@ -54584,6 +54886,8 @@ When examining the strongest pitched component between 140 and 770 hertz during 
 | Ninetieth percentile | 385 Hz |
 | Ninety-fifth percentile | 410 Hz |
 | Ninety-ninth percentile | 525 Hz |
+
+[end preformatted_text]
 
 These measurements concern dominant spectral components within a mixture of overlapping sounds.
 
@@ -54890,6 +55194,8 @@ The following technical properties were available through examination of the rec
 
 ## General file information
 
+[preformatted_text]
+
 | Property | Value |
 |---|---|
 | Filename | obs_studio_recording_21may2026_p0.mp4 |
@@ -54911,7 +55217,11 @@ The following technical properties were available through examination of the rec
 | Embedded creation date | Unavailable |
 | Embedded geographic coordinates | Unavailable |
 
+[end preformatted_text]
+
 ## Video stream
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -54944,7 +55254,11 @@ The following technical properties were available through examination of the rec
 | Video handler | OBS Video Handler |
 | Media time scale | 15,360 units per second |
 
+[end preformatted_text]
+
 ## Audio stream
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -54961,6 +55275,8 @@ The following technical properties were available through examination of the rec
 | Integrated loudness | −23.8 LUFS |
 | Loudness range | 4.0 LU |
 | Maximum true peak | Approximately −9.3 dBTP |
+
+[end preformatted_text]
 
 ## SHA-256 checksum
 
@@ -62100,6 +62416,8 @@ The document is saved.
 
 The following additions can be distinguished during the visible editing sequence.
 
+[preformatted_text]
+
 | Approximate recording time | Destination line | Referenced object |
 |---|---:|---|
 | 00:28.57 | 2149 | karbytes_thinking_11august2026_p16.mp4 |
@@ -62110,6 +62428,8 @@ The following additions can be distinguished during the visible editing sequence
 | 02:00.53 | 2159 | karbytes_thinking_12august2026_p1.mp4 |
 | 02:16.30 | 2161 | karbytes_thinking_12august2026_p2.mp4 |
 | 02:26.27 | 2163 | karbytes_thinking_12august2026_p3.mp4 |
+
+[end preformatted_text]
 
 The previously existing reference to the August 15 journal now occupies line 2165.
 
@@ -62322,6 +62642,8 @@ Each refers to an image associated with GitHub server difficulties on August 17,
 
 The following pairs of line numbers are displayed.
 
+[preformatted_text]
+
 | Filename | First occurrence | Second occurrence |
 |---|---:|---:|
 | github_servers_down_17august2026_p0.png | 1961 | 1971 |
@@ -62329,6 +62651,8 @@ The following pairs of line numbers are displayed.
 | github_servers_down_17august2026_p2.png | 1965 | 1975 |
 | github_servers_down_17august2026_p3.png | 1967 | 1977 |
 | github_servers_down_17august2026_p4.png | 1969 | 1979 |
+
+[end preformatted_text]
 
 The response indicates that each occurrence is presently labeled node[x].
 
@@ -62519,12 +62843,16 @@ The updated file information reads approximately:
 
 The before-and-after comparison is therefore:
 
+[preformatted_text]
+
 | Property | Earlier version | Updated version |
 |---|---:|---:|
 | Total lines | 2,049 | 2,171 |
 | GitHub content-line count | 1,139 | 1,201 |
 | Displayed file size | 135 KB | 143 KB |
 | Abbreviated commit identifier | f71bf25 | 0638c7e |
+
+[end preformatted_text]
 
 The updated document contains 122 additional lines and 62 additional content lines according to those displayed figures.
 
@@ -62672,6 +63000,8 @@ I cannot determine the exact number of active playback instances from the final 
 
 ## 4.5. Particularly conspicuous changes in the arrangement
 
+[preformatted_text]
+
 | Approximate time | Audible event |
 |---|---|
 | 00:00–00:08 | Dense mixture of vocalizations, strong rhythmic impacts, low resonances, and higher instrumental activity. |
@@ -62688,6 +63018,8 @@ I cannot determine the exact number of active playback instances from the final 
 | 04:04–04:09 | A thinner, more intimate passage containing breathy vocal sounds and sparse pitched accompaniment. |
 | 04:34.1 | A conspicuous ascending electronic notification-like sound. |
 | 04:49–04:53 | Continuing rhythmic and vocal activity followed by an abrupt ending. |
+
+[end preformatted_text]
 
 ---
 
@@ -62783,6 +63115,8 @@ There are gentle upward slides, small downward movements, moments of relative st
 
 During the comparatively isolated vocal passage beginning around 01:27.8, measurements identify prominent fundamental-frequency behavior in approximately the following ranges.
 
+[preformatted_text]
+
 | Time | Approximate prominent vocal frequency |
 |---|---:|
 | 01:27.85 | 300 Hz |
@@ -62794,6 +63128,8 @@ During the comparatively isolated vocal passage beginning around 01:27.8, measur
 | 01:30.50 | 315–320 Hz |
 | 01:30.80 | 275–290 Hz |
 | 01:31.30 | Approximately 400 Hz |
+
+[end preformatted_text]
 
 These are approximate measurements of selected portions where the vocal component is relatively exposed.
 
@@ -62950,6 +63286,8 @@ Their expressive effectiveness partly arises from the fact that several differen
 
 ## 6.1. File identification
 
+[preformatted_text]
+
 | Property | Value |
 |---|---|
 | Filename | obs_studio_recording_01september2026_p0.mp4 |
@@ -62969,7 +63307,11 @@ Their expressive effectiveness partly arises from the fact that several differen
 | Subtitle tracks | 0 |
 | Git blob identifier | 4c450f92b4e31ffedacf4ca9c53d16db82c3f356 |
 
+[end preformatted_text]
+
 ## 6.2. Video-stream metadata
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -62999,6 +63341,8 @@ Their expressive effectiveness partly arises from the fact that several differen
 | Video handler | OBS Video Handler |
 | Encoding library | x264 core 163 r3060 5db6aa6 |
 
+[end preformatted_text]
+
 The complete decoded video represents 5,896,941,960 pixel positions distributed across successive frames.
 
 Of the 8,794 adjacent frame comparisons, 1,312 contained exactly identical decoded pixel values.
@@ -63008,6 +63352,8 @@ Many additional frames differed only slightly because of mouse movement, blinkin
 The relatively low average video bitrate is understandable given the considerable proportion of the recording occupied by stationary graphical interfaces.
 
 ## 6.3. Audio-stream metadata
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -63025,11 +63371,15 @@ The relatively low average video bitrate is understandable given the considerabl
 | Encoded audio-stream size | 4,797,597 bytes |
 | Audio handler | OBS Audio Handler |
 
+[end preformatted_text]
+
 The playable audio ends approximately 46.7 milliseconds before the end of the video stream.
 
 This amounts to a little more than one video-frame interval.
 
 ## 6.4. Measured audio characteristics
+
+[preformatted_text]
 
 | Measurement | Result |
 |---|---:|
@@ -63042,6 +63392,8 @@ This amounts to a little more than one video-frame interval.
 | Left-channel RMS level | −21.85 dBFS |
 | Right-channel RMS level | −24.61 dBFS |
 | Left-right signal correlation | Approximately 0.711 |
+
+[end preformatted_text]
 
 The soundtrack has substantial headroom beneath the maximum representable digital signal level.
 
@@ -65417,6 +65769,8 @@ The Downloads directory is then selected.
 
 Six entries are visible.
 
+[preformatted_text]
+
 | Visible filename | Displayed size |
 |---|---:|
 | guitar_karbytes_multi_track_02may2026_p0.mp4 | 22.0 MB |
@@ -65425,6 +65779,8 @@ Six entries are visible.
 | guitar_karbytes_multi_track_02may2026_p1(2).mp4 | 22.5 MB |
 | karbytes_is_stuck.png | 455.6 kB |
 | pig_gorl_02may2026_p0.mp4 | 25.0 MB |
+
+[end preformatted_text]
 
 The image named karbytes_is_stuck.png is selected.
 
@@ -65518,11 +65874,15 @@ The page scrolls downward.
 
 At approximately 399 seconds into the video, the playback counters reveal the following information.
 
+[preformatted_text]
+
 | Sound file | Completed loops | Elapsed seconds |
 |---|---:|---:|
 | plaintive_droning_by_karbytes_17march2025_p0.mp3 | 18 | 402 |
 | asmr_pig_gorl_simpering_by_karbytes_27mar2025_p1.mp3 | 2 | 402 |
 | plaintive_droning_by_karbytes_17march2025_p0.mp3 | 18 | 402 |
+
+[end preformatted_text]
 
 The counters continue incrementing during the recording.
 
@@ -65532,6 +65892,8 @@ A lower green-text section contains a history of events represented as milliseco
 
 The following numerical values are legible.
 
+[preformatted_text]
+
 | Recorded browser event | Unix time in milliseconds |
 |---|---:|
 | Webpage loaded | 1777794393105 |
@@ -65539,7 +65901,11 @@ The following numerical values are legible.
 | Second additional sound-file menu added | 1777794405211 |
 | Sound-track looper started | 1777794412293 |
 
+[end preformatted_text]
+
 Converted into Pacific local time using the applicable daylight-saving offset, those values correspond to:
+
+[preformatted_text]
 
 | Event | 03_MAY_2026 local time |
 |---|---|
@@ -65547,6 +65913,8 @@ Converted into Pacific local time using the applicable daylight-saving offset, t
 | Additional menu added | 00:46:41.416 |
 | Additional menu added | 00:46:45.211 |
 | Playback started | 00:46:52.293 |
+
+[end preformatted_text]
 
 These values provide unusually useful internal evidence concerning the circumstances of the recording.
 
@@ -65870,6 +66238,8 @@ One of the most interesting aspects of this recording is that its musical archit
 
 The following are particularly significant intervals.
 
+[preformatted_text]
+
 | Approximate recurrence | Observed characteristic |
 |---|---|
 | 0.64–0.68 seconds | Frequent short-term recurrence within the lower rhythmic vocal material |
@@ -65880,6 +66250,8 @@ The following are particularly significant intervals.
 | 168–169 seconds | Return of recognizable longer vocal sequences |
 | 227–228 seconds | Reappearance of closely matching instrumental material |
 | 336–337 seconds | Further return of the longer vocal sequence |
+
+[end preformatted_text]
 
 The strongest easily interpretable short musical cycle is approximately 22 seconds.
 
@@ -66017,6 +66389,8 @@ The available technical metadata follows.
 
 ## General file information
 
+[preformatted_text]
+
 | Property | Value |
 |---|---|
 | Filename | obs_studio_recording_03may2026_p0.mp4 |
@@ -66036,7 +66410,11 @@ The available technical metadata follows.
 | Embedded subtitle tracks | 0 |
 | Git object identifier | 462f2ccc63d2edc81e37e49abfe55f27dea127c7 |
 
+[end preformatted_text]
+
 ## Video stream information
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -66067,7 +66445,11 @@ The available technical metadata follows.
 | Entropy coding | CABAC |
 | Video handler | OBS Video Handler |
 
+[end preformatted_text]
+
 ## Audio stream information
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -66087,7 +66469,11 @@ The available technical metadata follows.
 | True peak | −0.4 dBTP |
 | Left-right correlation | Approximately 0.999947 |
 
+[end preformatted_text]
+
 ## Creation and capture information
+
+[preformatted_text]
 
 | Property | Result |
 |---|---|
@@ -66106,6 +66492,8 @@ The available technical metadata follows.
 | Recording date supported by visible evidence | 03_MAY_2026 |
 | Estimated local starting time | Approximately 00:46:55 |
 | Estimated local concluding time | Approximately 00:54:04 |
+
+[end preformatted_text]
 
 The original video therefore contains considerable technical information despite lacking conventional photographic EXIF data.
 
@@ -66997,6 +67385,8 @@ The recording has a discernible large-scale musical structure, even though its i
 
 I would provisionally divide that structure into the following movements.
 
+[preformatted_text]
+
 | Recording time | Predominant character |
 |---|---|
 | 00:00–01:10 | Conversational speech, pig_gorl vocalizations, popular dance music, reversed metal, droning |
@@ -67009,6 +67399,8 @@ I would provisionally divide that structure into the following movements.
 | 14:14–17:31 | Renewed metal saturation, powerful additional percussion, increasingly aggressive vocals |
 | 17:31–18:49 | Symphonic and sustained tonal material, exceptionally deep growled vocals |
 | 18:49–20:10 | Melodic extreme metal, changing audiovisual source material, concluding desktop activity and abrupt cessation |
+
+[end preformatted_text]
 
 The most consequential transition in the entire composition occurs approximately halfway through the recording, at **10:14**.
 
@@ -68304,12 +68696,16 @@ The pitch descends toward the end.
 
 Using the cleaner corresponding recording for approximate pitch estimation, I obtained the following values.
 
+[preformatted_text]
+
 | Vocal passage | Approximate central voiced frequency |
 |---|---:|
 | Initial statement concerning the viewport | 149 Hz |
 | “Are you there?” | 143 Hz |
 | Explanation concerning reshooting | 130 Hz |
 | Broad ordinary speaking range in these passages | 110–175 Hz |
+
+[end preformatted_text]
 
 These are approximate acoustic estimates from voiced portions. They are subject to background noise, shifting resonance, and pitch-detection uncertainty.
 
@@ -68483,6 +68879,8 @@ Some of these identifications were immediately recognizable through sound and im
 
 I have avoided treating the complete contents of the selection menus as a record of what was heard.
 
+[preformatted_text]
+
 | Artist or source | Identified material |
 |---|---|
 | Madonna | Ray of Light |
@@ -68504,6 +68902,8 @@ I have avoided treating the complete contents of the selection menus as a record
 | karbytes and ChatGPT | March 16, 2025 Voice Mode interaction |
 | Additional ambient sources | Deep Summer Spacetime Continuum and customized myNoise material |
 
+[end preformatted_text]
+
 The range of material is considerable.
 
 The compilation brings together late-1990s popular electronic dance music, several varieties of underground extreme metal, sustained drone music, reversed recorded material, ambient sound generation, personal instrumental performances, theatrical vocal experimentation, and a conversation with an artificial intelligence system.
@@ -68520,6 +68920,8 @@ I would especially emphasize **live digital sound collage** as a useful descript
 
 I measured the following approximate properties of the complete audio track.
 
+[preformatted_text]
+
 | Property | Measurement |
 |---|---:|
 | Integrated loudness | −6.08 LUFS |
@@ -68528,6 +68930,8 @@ I measured the following approximate properties of the complete audio track.
 | Audio channels | 2 |
 | Sampling frequency | 48,000 Hz |
 | Average encoded audio bitrate | Approximately 24.3 kb/s |
+
+[end preformatted_text]
 
 The integrated loudness is exceptionally high.
 
@@ -68546,6 +68950,8 @@ Some of what sounds like an electronically dissolving or shimmering background m
 ## Approximate changes in loudness throughout the recording
 
 The following values are representative median momentary loudness measurements across selected intervals.
+
+[preformatted_text]
 
 | Interval | Approximate loudness |
 |---|---:|
@@ -68566,6 +68972,8 @@ The following values are representative median momentary loudness measurements a
 | 18:23–18:49 | −7.5 LUFS |
 | 19:33–19:57 | −13.0 LUFS |
 | 19:57–20:09 | −14.3 LUFS |
+
+[end preformatted_text]
 
 The change around 10:14 is therefore measurable as well as perceptually conspicuous.
 
@@ -68591,6 +68999,8 @@ The available information is as follows.
 
 ## File and container information
 
+[preformatted_text]
+
 | Field | Value |
 |---|---|
 | Filename | `obs_studio_recording_18may2026_p1.mp4` |
@@ -68607,7 +69017,11 @@ The available information is as follows.
 | Audio streams | 1 |
 | Git repository blob identifier | `62c1a9cc824a8ba15f12947f8a07159add967c7f` |
 
+[end preformatted_text]
+
 ## Video stream
+
+[preformatted_text]
 
 | Field | Value |
 |---|---|
@@ -68633,7 +69047,11 @@ The available information is as follows.
 | Encoding mode | Two-pass |
 | Encoding target bitrate | Approximately 131 kb/s |
 
+[end preformatted_text]
+
 ## Audio stream
+
+[preformatted_text]
 
 | Field | Value |
 |---|---|
@@ -68646,6 +69064,8 @@ The available information is as follows.
 | Encoded bitrate | Approximately 24.3 kb/s |
 | Compression | Lossy |
 
+[end preformatted_text]
+
 ## Recording time reconstruction
 
 Although the MP4's internal movie, track, and media creation and modification fields contain zero values, there is an unusually useful alternative source of chronological information within the video itself.
@@ -68653,6 +69073,8 @@ Although the MP4's internal movie, track, and media creation and modification fi
 The custom sound-track playback applications display millisecond-resolution Unix timestamps corresponding to the initiation of individual players.
 
 Several of these timestamps are mutually consistent.
+
+[preformatted_text]
 
 | Recording or event | Visible Unix timestamp | Corresponding Pacific daylight time |
 |---|---:|---|
@@ -68662,6 +69084,8 @@ Several of these timestamps are mutually consistent.
 | Glory Black | 1779111781185 | 06:43:01.185 |
 | Zephyrous | 1779112030049 | 06:47:10.049 |
 | Bloodstained Ground | 1779112748402 | 06:59:08.402 |
+
+[end preformatted_text]
 
 These values, combined with their positions along the OBS recording, indicate an approximate recording interval of:
 
@@ -69423,11 +69847,15 @@ The latter portion of the recording features a simple arcade-style game consisti
 
 These three principal visual experiences have markedly different characteristics.
 
+[preformatted_text]
+
 | Visual environment | Predominant activity |
 |---|---|
 | Geometric kaleidoscope | Continuous transformation, rotation, multiplication, and visual saturation |
 | Monte Carlo simulation | Gradual accumulation, observation, numerical updating, and probability |
 | Falling Apples Game Two | Anticipation, movement, intervention, collection, and scoring |
+
+[end preformatted_text]
 
 Throughout those transformations, the music provides a relatively continuous environment within which all three activities occur.
 
@@ -69715,11 +70143,15 @@ The third array, `soundTracks_2`, is especially relevant to the currently select
 
 The three visibly enabled entries correspond to the following material.
 
+[preformatted_text]
+
 | Sound source identified in the code | Duration indicated in the source |
 |---|---:|
 | Pyramid meditation music associated with King's Chamber frequencies, obtained from Magnetic Minds on June 16, 2024 | 1,200 seconds |
 | Solfeggio tones customized and obtained from myNoise on January 24, 2025 | 302 seconds |
 | `guitar_karbytes_29january2025.mp3` | 150 seconds |
+
+[end preformatted_text]
 
 Additional references in that array are commented out, including an Instagram-associated sound file, another myNoise-associated sound file, and an April 2025 guitar recording.
 
@@ -70041,6 +70473,8 @@ The central object remains approximately stationary in screen coordinates while 
 
 ### A closer chronological examination
 
+[preformatted_text]
+
 | Time | Principal visual appearance |
 |---|---|
 | 01:44 | A saturated, densely populated field of radiating colored polygons appears |
@@ -70060,6 +70494,8 @@ The central object remains approximately stationary in screen coordinates while 
 | 02:13 | OBS Studio reappears over the animation |
 | 02:17 | The unobstructed kaleidoscope returns |
 | 02:20 | The kaleidoscope tab closes |
+
+[end preformatted_text]
 
 The transformations occur considerably more rapidly than that table conveys.
 
@@ -70173,11 +70609,15 @@ There are several perceptible interruptions in the audio around this region.
 
 I measured three particularly distinct brief intervals of near silence.
 
+[preformatted_text]
+
 | Beginning | Approximate duration |
 |---|---:|
 | 02:15.590 | 72 milliseconds |
 | 02:16.270 | 76 milliseconds |
 | 02:17.382 | 69 milliseconds |
+
+[end preformatted_text]
 
 These are sufficiently short to sound like little discontinuities or digital hesitations.
 
@@ -70263,12 +70703,16 @@ Darts landing outside the circle are colored blue.
 
 The approximation is calculated using the area relationship between the circle and the square.
 
+[preformatted_text]
+
 \[
 \pi_{\text{approximation}}
 =
 4\left(\frac{\text{red pixel count}}
 {\text{red pixel count}+\text{blue pixel count}}\right)
 \]
+
+[end preformatted_text]
 
 The simulation is configured to run for 3,600 seconds.
 
@@ -70305,6 +70749,8 @@ Subsequent changes become progressively more varied.
 
 Some of the observed states are as follows.
 
+[preformatted_text]
+
 | Video time | Red | Blue | Approximation of pi |
 |---|---:|---:|---:|
 | 02:36.5 | 1 | 0 | 4 |
@@ -70323,6 +70769,8 @@ Some of the observed states are as follows.
 | 03:29 | 44 | 10 | 3.259259 |
 | 03:34 | 49 | 10 | 3.322034 |
 | 03:39.3 | 52 | 12 | 3.25 |
+
+[end preformatted_text]
 
 The visual environment remains extraordinarily stable for much of this interval.
 
@@ -70495,6 +70943,8 @@ The final few seconds of the game consist of the remaining objects descending th
 
 Some representative displayed scores are as follows.
 
+[preformatted_text]
+
 | Video time | Displayed game time | Score |
 |---|---:|---:|
 | 03:49 | 0 seconds | 0 |
@@ -70514,6 +70964,8 @@ Some representative displayed scores are as follows.
 | 04:43.4 | 54 seconds | 61 |
 | 04:47.1 | 58 seconds | 67 |
 | 04:48.9 | 59 seconds | 70 |
+
+[end preformatted_text]
 
 The final score is **70 out of 100**.
 
@@ -70829,6 +71281,8 @@ The underlying abridged May recording provides a recurring temporal structure.
 
 The July performance superimposes other sound sources and visual activities upon that structure.
 
+[preformatted_text]
+
 | July recording interval | Principal event |
 |---|---|
 | 00:00–01:59 | Layered instrumental environment with prominent drumming |
@@ -70839,6 +71293,8 @@ The July performance superimposes other sound sources and visual activities upon
 | 04:28.5–04:36.1 | Second dense metal-associated passage, accompanied by game sounds |
 | 04:36.1–04:40.0 | Exposed background sounds and bright game notifications |
 | 04:40.0–04:56.5 | Beginning of another playback, continuing until recording stops |
+
+[end preformatted_text]
 
 The composition has something resembling two large inhalations and exhalations.
 
@@ -70878,6 +71334,8 @@ Others possess a lower, more rounded, almost moaning or humming quality.
 
 These sounds exhibit the following characteristics.
 
+[preformatted_text]
+
 | Characteristic | Observation |
 |---|---|
 | Pitch | Relatively stable sustained pitches with undulations and apparent gliding |
@@ -70886,6 +71344,8 @@ These sounds exhibit the following characteristics.
 | Loudness | Generally subordinate to the foreground percussion |
 | Articulation | No consistently identifiable consonants, syllables, or words |
 | Spatial impression | Distant, diffuse, reverberating, sometimes apparently surrounding other sounds |
+
+[end preformatted_text]
 
 My strongest interpretation is that much of this voice-like quality arises from overlapping pitched instruments, electronic tones, and their resonances.
 
@@ -70896,6 +71356,8 @@ I cannot confidently identify a human vocal performance within this particular c
 # PART VIII — TECHNICAL METADATA AND EXIF INFORMATION
 
 ## 26. File identification
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -70916,7 +71378,11 @@ I cannot confidently identify a human vocal performance within this particular c
 | Compatible brands | isom, iso2, avc1, mp41 |
 | GitHub Git blob identifier | `77eb05e04aa9648375461cb5c3b7ca194fe2757b` |
 
+[end preformatted_text]
+
 ## 27. Video stream
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -70944,7 +71410,11 @@ I cannot confidently identify a human vocal performance within this particular c
 | Encoding library | x264 core 163 r3060 5db6aa6 |
 | Video handler | OBS Video Handler |
 
+[end preformatted_text]
+
 ## 28. Audio stream
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -70958,7 +71428,11 @@ I cannot confidently identify a human vocal performance within this particular c
 | Audio compression | Lossy |
 | Audio handler | OBS Audio Handler |
 
+[end preformatted_text]
+
 ## 29. Additional measured acoustic properties
+
+[preformatted_text]
 
 | Measurement | Observed value |
 |---|---:|
@@ -70969,6 +71443,8 @@ I cannot confidently identify a human vocal performance within this particular c
 | Maximum estimated true peak | Approximately −1.97 dBTP |
 | Approximate left/right channel correlation | 0.54 |
 | Difference in overall left/right energy | Approximately 0.08 dB |
+
+[end preformatted_text]
 
 The recording is comparatively loud and consistently populated with sound.
 
@@ -71004,11 +71480,15 @@ However, several unusually informative timestamps appear within the recorded scr
 
 ### Visible Unix timestamps
 
+[preformatted_text]
+
 | Event | Unix timestamp in milliseconds | Corresponding Pacific daylight time |
 |---|---:|---|
 | Sound-track looper page loaded | 1783039343957 | July 2, 2026, 17:42:23.957 |
 | Monte Carlo application initialized | 1783039423441 | July 2, 2026, 17:43:43.441 |
 | Monte Carlo simulation started | 1783039426141 | July 2, 2026, 17:43:46.141 |
+
+[end preformatted_text]
 
 By comparing each of those timestamps with its position in the video, I obtain three extremely similar estimates of the recording's start time.
 
@@ -71876,6 +72356,8 @@ The browser address contains the name `SOUND_TRACK_LOOP_COUNTER_THREE`.
 
 The recording reveals four particularly important audio filenames.
 
+[preformatted_text]
+
 | Approximate video time | Sound file | Completed loops displayed | Elapsed seconds displayed |
 |---|---|---:|---:|
 | 00:07.7 | `monkey_national_anthem_16_february_2023.mp3` | 27 | 1,229 |
@@ -71883,17 +72365,23 @@ The recording reveals four particularly important audio filenames.
 | 00:11.4 | `pig_gorl_31august2024_p2.mp3` | 74 | 1,260 |
 | 00:11.4 | `pig_gorl_29_may_2023.mp3` | 69 | 1,259 |
 
+[end preformatted_text]
+
 The latter two recordings are operating within the same visible instance of the application.
 
 The webpage also displays timestamps associated with the loading of the application, the addition of another audio-file selection menu, and the initiation of the sound-track looper.
 
 Converting the visible playback initiation timestamps into Pacific Standard Time produces the following approximate chronology.
 
+[preformatted_text]
+
 | Sound-track selection | Playback initiated on November 26, 2026 |
 |---|---|
 | Two simultaneous pig_gorl files | 09:27:01.277 AM |
 | November 2023 pig_gorl file | 09:27:15.470 AM |
 | monkey_national_anthem | 09:27:29.809 AM |
+
+[end preformatted_text]
 
 Consequently, these audio applications appear to have already been operating for approximately twenty to twenty-one minutes when this particular OBS recording begins.
 
@@ -72287,10 +72775,14 @@ The browser zoom setting is adjusted, including visible settings of 125 and 150 
 
 An explanation of the color-coding system appears.
 
+[preformatted_text]
+
 | Color | Visible hexadecimal value | Meaning assigned by the webpage |
 |---|---|---|
 | Mint green | `#22bf71` | A micro-directory assumed to be finalized |
 | Lavender | `#b36bff` | A micro-directory expected to receive subsequent updates |
+
+[end preformatted_text]
 
 What follows is approximately half a minute of particularly sustained scrolling.
 
@@ -72673,6 +73165,8 @@ The effect occasionally resembles an extremely enthusiastic, irregularly played 
 
 I tracked the changing score throughout the recording.
 
+[preformatted_text]
+
 | Video time | Score reached |
 |---|---:|
 | 03:46.80 | 0 |
@@ -72692,9 +73186,13 @@ I tracked the changing score throughout the recording.
 | 04:44.97 | 78 |
 | 04:45.97 | 79 |
 
+[end preformatted_text]
+
 The entire set of 100 apples enters the playing field between approximately 03:47.27 and 04:36.77.
 
 Tracking the individual descending objects and their relationship to the catcher produces the following reconstruction.
+
+[preformatted_text]
 
 | Apples in order of appearance | Number caught |
 |---|---:|
@@ -72709,6 +73207,8 @@ Tracking the individual descending objects and their relationship to the catcher
 | 81–90 | 10 |
 | 91–100 | 7 |
 | **Total** | **79** |
+
+[end preformatted_text]
 
 One particularly successful portion of the game occurs near its conclusion.
 
@@ -72860,10 +73360,14 @@ The following portions contain numerous highlighted definitions and explanatory 
 
 A coral-red highlighted paragraph explains changes in terminology.
 
+[preformatted_text]
+
 | Earlier term | Updated term |
 |---|---|
 | `NONGENERATIVE_VOID` | `EXCLUSIVE_VOID` |
 | `GENERATIVE_VOID` | `NONEXCLUSIVE_VOID` |
+
+[end preformatted_text]
 
 The accompanying discussion distinguishes between an absolute absence of existence and a conception of a void capable of coexisting with the existence of phenomena or noumena.
 
@@ -72887,25 +73391,37 @@ Shortly afterward, the document discusses a partial frame of reference localized
 
 A yellow-highlighted paragraph introduces the notation:
 
+[preformatted_text]
+
 \[
 R(t)
 \]
+
+[end preformatted_text]
 
 A frame of reference localized at a particular point in time is represented by this notation.
 
 The larger perception-memory structure is designated by:
 
+[preformatted_text]
+
 \[
 R
 \]
+
+[end preformatted_text]
 
 The text describes that larger structure as something that could be conceptually modeled through the summation of its individual temporally localized states.
 
 In simplified mathematical notation, the idea being expressed resembles:
 
+[preformatted_text]
+
 \[
 R \sim \sum_t R(t)
 \]
+
+[end preformatted_text]
 
 This is my compact representation of the concept presented on the webpage.
 
@@ -73069,17 +73585,25 @@ The evidence is consistent with the two applications employing the same or a clo
 
 The application presents the following numerical data.
 
+[preformatted_text]
+
 | Event | Unix epoch milliseconds | Pacific Standard Time |
 |---|---:|---|
 | Webpage opened | 1795715626599 | 09:53:46.599 AM |
 | Start button clicked | 1795715629247 | 09:53:49.247 AM |
 | Timed simulation finished | 1795715659710 | 09:54:19.710 AM |
 
+[end preformatted_text]
+
 The reported elapsed time between the initiation and completion of the timer is:
+
+[preformatted_text]
 
 \[
 1795715659710-1795715629247=30463
 \]
+
+[end preformatted_text]
 
 That is:
 
@@ -73275,6 +73799,8 @@ Consequently, I would leave the conventional spoken-word transcript empty.
 
 The following is an illustrative phonetic representation of some of the more distinguishable sounds. It is necessarily approximate and omits numerous overlapping repetitions.
 
+[preformatted_text]
+
 | Approximate time | Perceived vocal quality or articulation |
 |---|---|
 | 00:00–00:05 | *Mmm… ngh… mmm-hmm… uh…* |
@@ -73299,6 +73825,8 @@ The following is an illustrative phonetic representation of some of the more dis
 | 05:50–05:58 | Several conspicuous higher-pitched calls |
 | 06:19–06:23 | Further high-pitched, relatively abrupt vocal sounds |
 | 06:29–06:37 | Alternation of short nasal, squeaky, and throaty sounds |
+
+[end preformatted_text]
 
 The filenames displayed at the beginning provide substantial contextual evidence that the `pig_gorl` recordings account for at least some of these sounds.
 
@@ -73370,6 +73898,8 @@ That moment provides a particularly good demonstration of auditory masking and t
 
 ## File identification
 
+[preformatted_text]
+
 | Property | Value |
 |---|---|
 | Filename | `obs_studio_recording_karbytes_26november2026_p0.mp4` |
@@ -73386,7 +73916,11 @@ That moment provides a particularly good demonstration of auditory masking and t
 | Subtitle streams | 0 |
 | Container-writing application | Lavf62.12.103 |
 
+[end preformatted_text]
+
 ## Video stream
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -73415,11 +73949,15 @@ That moment provides a particularly good demonstration of auditory masking and t
 | Encoding library | x264 core 165 |
 | Video handler | OBS Video Handler |
 
+[end preformatted_text]
+
 Of the 11,929 decoded frames, 1,572 exhibited no measured change in their decoded luminance or chrominance planes relative to the immediately preceding frame.
 
 That is consistent with a screen recording containing intervals during which parts of the graphical environment remain stationary.
 
 ## Audio stream
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -73434,7 +73972,11 @@ That is consistent with a screen recording containing intervals during which par
 | Compression | Lossy |
 | Audio handler | OBS Audio Handler |
 
+[end preformatted_text]
+
 ## Additional acoustic measurements
+
+[preformatted_text]
 
 | Measurement | Result |
 |---|---:|
@@ -73445,6 +73987,8 @@ That is consistent with a screen recording containing intervals during which par
 | Principal game-notification frequency region | Approximately 3.125 kHz |
 | Longest conspicuous near-silent interval | Approximately 1.3 seconds |
 | Strong recurring vocal pattern | Approximately 46 seconds |
+
+[end preformatted_text]
 
 The integrated loudness is extraordinarily high in digital-audio terms.
 
@@ -73485,11 +74029,15 @@ The desktop clock and timestamps printed directly by the browser applications pr
 
 Using the countdown application's recorded Unix timestamp and the corresponding video position, I estimate the following local recording interval.
 
+[preformatted_text]
+
 | Event | Estimated Pacific Standard Time |
 |---|---|
 | Recording begins | 26 November 2026, approximately 09:47:52 AM |
 | Recording ends | 26 November 2026, approximately 09:54:30 AM |
 | GitHub upload commit | 26 November 2026, 09:59:54 AM |
+
+[end preformatted_text]
 
 The first two times are inferred from visible clock information.
 
@@ -76431,6 +76979,8 @@ I do not hear the entire recording as being constrained to one unwavering tempo.
 
 Measurements of recurring audio attacks revealed several locally dominant pulse intervals.
 
+[preformatted_text]
+
 | Approximate passage | Prominent recurring pulse |
 |---|---:|
 | 0:30–1:00 | 0.45 seconds |
@@ -76442,6 +76992,8 @@ Measurements of recurring audio attacks revealed several locally dominant pulse 
 | 5:00–5:26 | Approximately 0.48 seconds |
 | 6:05–6:39 | Approximately 0.45 seconds |
 | 6:39–7:01 | Approximately 0.42 seconds |
+
+[end preformatted_text]
 
 These correspond to perceived subdivisions ranging roughly between 115 and 143 beats per minute, depending on which rhythmic level one chooses to follow.
 
@@ -76537,10 +77089,14 @@ The application has a black background, thin luminous green rectangular borders,
 
 Two sound files are visibly identified.
 
+[preformatted_text]
+
 | Sound file | Displayed completed loops | Displayed elapsed seconds |
 |---|---:|---:|
 | `pig_boi_24_june_2023.mp3` | 216 | 9,695 |
 | `pig_gorl_named_jasmine_08_july_2023.mp3` | 313 | 9,716 |
+
+[end preformatted_text]
 
 The displayed values vary slightly as the recording progresses.
 
@@ -76652,6 +77208,8 @@ I did detect numerous vocal sounds which approach intelligible speech.
 
 The following is my approximate phonetic transcription of some of the most recognizable recurring gestures. The spellings represent perceived sounds, including their inflections, rather than assertions about the intended words.
 
+[preformatted_text]
+
 | Approximate time | Perceived vocalization |
 |---|---|
 | 0:00–0:02 | “Mm… hee-hee… mm?” |
@@ -76675,6 +77233,8 @@ The following is my approximate phonetic transcription of some of the most recog
 | 6:56.8 | “Woo-HOO!” |
 | 7:02–7:07 | “Hee… nee-hee… ee? Huh-huh!” |
 | 7:10–7:16 | A final sequence of short, speech-like squeaks and murmurs. |
+
+[end preformatted_text]
 
 The recurring sound I have represented as “Mun-DAH!” occasionally sounds remarkably like someone emphatically saying “Monday!”
 
@@ -76718,6 +77278,8 @@ The recurring “Woo-HOO!” vocalization occurs fourteen times.
 
 I located the following approximate positions by comparing the actual audio waveforms.
 
+[preformatted_text]
+
 | Occurrence | Time | Simultaneous visual environment |
 |---:|---:|---|
 | 1 | 0:11.1 | VLC displaying an earlier KARBYTES desktop recording |
@@ -76734,6 +77296,8 @@ I located the following approximate positions by comparing the actual audio wave
 | 12 | 5:55.0 | The luminous multicolored computer wallpaper |
 | 13 | 6:26.3 | Tor Browser's home interface |
 | 14 | 6:56.8 | The running Monte Carlo simulation |
+
+[end preformatted_text]
 
 Most of these events are separated by approximately 31.2 to 31.3 seconds.
 
@@ -77637,6 +78201,8 @@ The recording simply ceases to provide access to the ongoing environment.
 
 ## General file information
 
+[preformatted_text]
+
 | Property | Value |
 |---|---|
 | Filename | obs_studio_recording_karbytes_23september2026_p0.mp4 |
@@ -77652,7 +78218,11 @@ The recording simply ceases to provide access to the ongoing environment.
 | Video streams | 1 |
 | Audio streams | 1 |
 
+[end preformatted_text]
+
 ## Video stream
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -77679,6 +78249,8 @@ The recording simply ceases to provide access to the ongoing environment.
 | Encoding library | x264 core 163 r3060 5db6aa6 |
 | Encoding method | Two-pass |
 
+[end preformatted_text]
+
 The final video frame begins at approximately 436.200 seconds.
 
 Of the 13,087 decoded video frames, 12,440 had distinct decoded pixel contents. There were 639 instances of a frame being pixel-for-pixel identical to its immediately preceding frame.
@@ -77686,6 +78258,8 @@ Of the 13,087 decoded video frames, 12,440 had distinct decoded pixel contents. 
 This is consistent with a screen recording containing both moving and temporarily stationary material.
 
 ## Audio stream
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -77701,6 +78275,8 @@ This is consistent with a screen recording containing both moving and temporaril
 | Estimated maximum true peak | Approximately −4.73 dBTP |
 | Mean left-channel RMS level | Approximately −19.33 dBFS |
 | Mean right-channel RMS level | Approximately −20.59 dBFS |
+
+[end preformatted_text]
 
 The overall loudness is relatively consistent despite the substantial changes in musical density.
 
