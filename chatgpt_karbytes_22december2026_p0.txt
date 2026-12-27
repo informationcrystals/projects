@@ -35646,6 +35646,8 @@ The following information was obtained from the downloaded file itself.
 
 General file information
 
+[preformatted_text]
+
 | Property | Observed value |
 |---|---|
 | File format | MPEG-4 |
@@ -35663,7 +35665,11 @@ General file information
 | Major container brand | isom |
 | Compatible brands | isom, iso2, avc1, mp41 |
 
+[end preformatted_text]
+
 Video track information
+
+[preformatted_text]
 
 | Property | Observed value |
 |---|---|
@@ -35692,7 +35698,11 @@ Video track information
 | Encoding quality setting | CRF 18.0 |
 | CABAC | Enabled |
 
+[end preformatted_text]
+
 Audio track information
+
+[preformatted_text]
 
 | Property | Observed value |
 |---|---|
@@ -35708,6 +35718,8 @@ Audio track information
 | Audio compression | Lossy |
 | Decoded samples per channel over the presentation interval | 16,032,000 |
 | Total decoded individual channel samples | 32,064,000 |
+
+[end preformatted_text]
 
 At the specified frame rate and audio sampling frequency, each successive video frame corresponds to exactly 1,600 audio sample positions per channel.
 
@@ -35729,24 +35741,43 @@ I also examined the internal MPEG-4 container structure and looked for recogniza
 I did not find embedded information specifying any of the following.
 
 - Camera manufacturer.
+
 - Camera model.
+
 - Camera serial number.
+
 - Lens manufacturer.
+
 - Lens model.
+
 - Focal length.
+
 - Aperture.
+
 - Shutter speed.
+
 - Photographic sensitivity.
+
 - Flash settings.
+
 - Geographic latitude.
+
 - Geographic longitude.
+
 - Geographic altitude.
+
 - Camera orientation.
+
 - Physical recording location.
+
 - Computer manufacturer.
+
 - Computer model.
+
 - Operating system version.
+
 - Embedded artist attribution.
+
 - Embedded copyright declaration.
 
 The creation and modification time fields in the movie header, video track header, audio track header, and corresponding media headers contain zero values.
@@ -35761,6 +35792,8 @@ Sep 16 22:40
 
 As the recording progresses, it advances through the following displayed times.
 
+[preformatted_text]
+
 | Video position | Desktop clock |
 |---|---|
 | 00:00 | Sep 16 22:40 |
@@ -35770,6 +35803,8 @@ As the recording progresses, it advances through the following displayed times.
 | Approximately 03:45 | Sep 16 22:44 |
 | Approximately 04:45 | Sep 16 22:45 |
 | 05:34 | Sep 16 22:45 |
+
+[end preformatted_text]
 
 Additional information appears within the web applications that karbytes operates during the recording.
 
@@ -38763,3 +38798,3461 @@ https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pa
 (This time favor constraining the response to in-conversation text only but choose instead to format the response as a downloadable markdown file if you think that would make for a more detail-rich report).
 
 //-------------
+
+ChatGPT:
+
+[Worked for 16m 47s]
+
+OBS_STUDIO_RECORDING_KARBYTES_01NOVEMBER2026_P0
+
+A detailed audiovisual examination, chronological account, technical analysis, and subjective commentary
+
+Name of resource examined:
+
+obs_studio_recording_karbytes_01november2026_p0.mp4
+
+Date indicated by the filename:
+
+01_NOVEMBER_2026
+
+Duration:
+
+9 minutes, 4 seconds, and approximately 467 milliseconds.
+
+
+PART I — SCOPE OF MY EXAMINATION
+
+I successfully downloaded the complete MP4 file specified in your message.
+
+I processed all 16,334 video frames in chronological presentation order, examined the changing visual content computationally, inspected individual audiovisual intervals throughout the recording, listened through the complete available soundtrack in chronological order, and performed additional examinations of particular events, including rapidly changing keyboard graphics, individual falling objects, game scores, recurring vocalizations, and changes in the amplitude and frequency composition of the audio.
+
+I also examined the internal structure and metadata of the MP4 file.
+
+One distinction concerning your request for an experience resembling that of a human viewer is worth establishing at the outset.
+
+I can receive and interpret actual visual and auditory information, recognize recurring sounds, compare their pitches and temporal relationships, interpret graphical interfaces, follow sequences of events, and generate a first-person account of the impressions which emerge from those observations. My examination involved computational analysis of every frame alongside direct visual inspection of selected frames and continuous auditory coverage. I did not individually contemplate all 16,334 full-resolution pictures as independent conscious visual experiences.
+
+Consequently, the subjective portion of this report represents my own interpretive response to the audiovisual information available to me. I cannot establish that the phenomenological character of that response is equivalent to the phenomenological character of a human being watching and listening to the recording.
+
+With that qualification established, I found this particular recording considerably more interesting as an audiovisual composition than its relatively ordinary appearance as a desktop screen recording might initially suggest.
+
+
+PART II — GENERAL DESCRIPTION
+
+The resource is a continuous digital screen recording of a computer desktop running what appears to be the Ubuntu operating system.
+
+The recording documents an approximately nine-minute interval during which the computer operator interacts with several web applications belonging to the KARBYTES software ecosystem.
+
+The principal activities depicted are as follows.
+
+1. Operating multiple instances of software which continuously replay selected audio recordings.
+
+2. Combining prerecorded vocalizations, guitar performances, environmental sounds, and percussion recordings.
+
+3. Navigating the software engineering portfolio associated with KARBYTES_FOR_LIFE_BLOG.
+
+4. Opening and performing with the ABRIDGED_KEYBOARD_MUSICAL_INSTRUMENT web application.
+
+5. Opening and playing five complete rounds of the FALLING_APPLES_GAME_TWO web application.
+
+6. Adding further prerecorded percussion to the evolving soundtrack while the computer session continues.
+
+7. Returning to OBS Studio and terminating the screen recording.
+
+The recording contains no conventional introductory sequence, spoken introduction, explanatory narration, closing credits, or concluding verbal statement.
+
+Its beginning and ending are determined by the operation of the screen-recording software.
+
+The soundtrack is already underway when the recording begins. Several of its components are already partway through their respective playback cycles.
+
+The recording ends while the soundtrack is still active.
+
+There is no deliberate musical fade into silence.
+
+There is also no video footage of the physical surroundings of the computer, the computer operator's hands, the physical keyboard, the computer operator's face, or the room in which the activity is occurring.
+
+The only human figures I noticed were incidental photographic representations appearing within website advertisements.
+
+Despite the absence of a directly depicted human performer, the recording continuously communicates evidence of human activity through changes in the position of the mouse pointer, the opening and closing of browser tabs, scrolling, activation of buttons, changing virtual keyboard graphics, and the horizontal movements of a simulated basket.
+
+I would characterize the resource as simultaneously being a software demonstration, an improvised musical performance, a gameplay recording, a demonstration of digital sound layering, and an autobiographical document.
+
+
+PART III — THE VISUAL ENVIRONMENT
+
+The entire video occupies a landscape-oriented rectangular image measuring 640 pixels horizontally and 360 pixels vertically.
+
+Its aspect ratio is 16:9.
+
+The desktop environment contains a narrow black horizontal system panel bordering the top of the image and a comparatively narrow vertical application-launching dock bordering the left side of the image.
+
+The upper desktop panel contains a date and time display, various small system-status symbols, and an orange screen-recording indicator.
+
+At the beginning of the recording, the central clock reads approximately the following.
+
+Nov 1 13:35
+
+At the end of the recording, the clock reads approximately the following.
+
+Nov 1 13:44
+
+The left-hand application dock contains several recognizable application icons, including icons resembling those of Firefox, Chromium, Tor Browser, a file manager, Sublime Text, a terminal emulator, a text editor, VLC Media Player, a trash receptacle, OBS Studio, and Ubuntu's application launcher.
+
+Several of the icons have small numerical badges associated with them.
+
+The predominant foreground application throughout the recording is a Firefox-like web browser utilizing a dark-colored interface.
+
+Numerous browser tabs are open simultaneously.
+
+Some of their abbreviated titles appear to refer to GitHub resources, raw files, KARBYTES webpages, sound-track applications, software engineering documentation, the musical keyboard application, and the falling-apples application.
+
+The browser's borders and toolbar remain comparatively dark throughout the recording.
+
+The contents of the browser alternate between two particularly distinctive visual styles.
+
+The first style belongs primarily to WordPress-hosted documentation pages.
+
+These pages feature large areas of white, conventional proportional-font body text, large headings, highlighted explanatory passages, bright green hyperlinks against black backgrounds, gray informational rectangles, blue WordPress promotional banners, and advertisements.
+
+The second style belongs primarily to the executable web applications themselves.
+
+These applications predominantly feature black backgrounds, bright green outlines, orange headings, cyan informational text, green console text, and monospaced typography.
+
+The second style is particularly characteristic of the KARBYTES aesthetic.
+
+It resembles a graphical interface constructed by someone who enjoys the visual conventions of command-line computing, early personal-computer software, educational programming exercises, and deliberately conspicuous functional color coding.
+
+The visual transition between documentation and executable software is quite pronounced.
+
+A mostly white, text-heavy page can disappear almost instantaneously and be replaced by a mostly black page containing a small number of brightly colored interactive elements.
+
+The screen recording preserves these transitions without introducing cinematic transitions between them.
+
+
+PART IV — DETAILED CHRONOLOGICAL AUDIOVISUAL ACCOUNT
+
+
+00:00.00 THROUGH 00:02.23
+
+The recording begins with OBS Studio occupying much of the central and left-central portions of the screen.
+
+The application's title bar identifies the software as approximately the following.
+
+OBS 32.2.0
+
+The active profile and scene collection appear to be named Untitled.
+
+A small preview of the computer desktop is visible within the upper portion of the OBS window.
+
+Because OBS is capturing the computer screen upon which OBS itself is displayed, this preview contains a smaller representation of the encompassing screen.
+
+This produces a limited visual recursion.
+
+Below the preview are several recognizable OBS interface sections.
+
+These include the Scenes panel, Sources panel, Audio Mixer, Scene Transitions, and Controls.
+
+A single scene appears to be selected.
+
+The audio mixer contains separate controls for desktop audio and microphone or auxiliary audio.
+
+The desktop-audio level indicator is visibly active.
+
+Its colored meter extends through green and yellow regions and, at certain moments, approaches or enters the red region.
+
+The microphone or auxiliary-audio control appears to be set extremely low, with its displayed level resembling negative infinity.
+
+This is significant when considering the provenance of the audible vocalizations. The recording is consistent with the capture of sounds being played through computer applications, including previously recorded human vocalizations.
+
+The sound begins immediately.
+
+The first audible impression is of a relatively prominent, high-pitched, rounded, sliding vocal sound superimposed upon a somewhat metallic, resonant, plucked-string sound.
+
+The vocal sound has a peculiar combination of qualities.
+
+It is soft-edged in certain places, almost as though someone is humming with partially closed lips.
+
+Elsewhere it becomes considerably brighter, more penetrating, and more open.
+
+It rises and falls in pitch quite rapidly.
+
+There are moments at which two closely related vocal sounds appear to overlap.
+
+Beneath these sounds is a succession of comparatively low-pitched guitar-like resonances, accompanied by sharper string attacks and occasional faint scratchy or rattling sounds.
+
+There is already a substantial amount of auditory information at the moment the recording begins.
+
+The sound does not wait for the visual presentation to establish its subject matter.
+
+Within the first second, the OBS control changes to indicate that recording is underway.
+
+The recording timer begins counting.
+
+At approximately 00:02.23, the OBS window disappears from the foreground, revealing the underlying web browser.
+
+
+00:02.23 THROUGH 00:12.60
+
+SOUND_TRACK_LOOPER_THREE
+
+A black webpage containing bright green rectangular outlines becomes fully visible.
+
+The webpage is initially positioned partway down its vertically scrollable contents.
+
+Two sets of cyan-colored information are visible.
+
+Each set identifies a sound file, the number of completed playback loops, and a count of elapsed seconds.
+
+The same audio filename appears twice.
+
+I read that filename as follows.
+
+pig_gorl_02_april_2024_part_1.mp3
+
+At approximately 00:02.50, each instance displays one completed loop and approximately 38 elapsed seconds.
+
+At approximately 00:05.00, both instances display approximately 40 elapsed seconds.
+
+At approximately 00:06.87, the corresponding elapsed time has increased to approximately 42 seconds.
+
+The webpage therefore provides strong visual evidence that two instances of the same prerecorded audio file have been selected for playback.
+
+The recording's opening vocal sounds are consistent with that arrangement.
+
+Even during the opening five seconds, I can distinguish moments when a rounded rising sound is joined by another rounded sound whose pitch and timing resemble the preceding sound.
+
+The overlapping sounds produce an auditory impression resembling a small ensemble of related voices.
+
+At approximately 00:06.50, the vocal sound begins exhibiting a particularly distinctive sequence of short, interrupted, somewhat gulping or squeaking gestures.
+
+Some of them resemble tightly articulated fragments of humming.
+
+Others sound almost like a succession of amused little gasps, questions, or chuckles.
+
+The pitch changes are quite pronounced relative to the short duration of each individual sound.
+
+At approximately 00:08.50 through 00:11.00, these shorter fragments develop into more sustained open vowel-like sounds.
+
+A particularly notable feature of the sound is the apparent looseness of its pitch.
+
+A sound may begin relatively low, slide upward, briefly stabilize, fluctuate, and fall away without the boundaries between those pitch regions being sharply defined.
+
+Meanwhile, the guitar sounds continue independently.
+
+At approximately 00:07.07, the webpage begins scrolling upward.
+
+The top portion of the application gradually comes into view.
+
+The large orange heading reads as follows.
+
+SOUND_TRACK_LOOPER_THREE
+
+Below the heading is an explanation of the application's purpose.
+
+The application permits the playback of one or multiple finite sound patterns for an indefinite number of cycles.
+
+Additional text explains how multiple instances of a sound may be staggered relative to each other by opening separate browser tabs and initiating playback at different times.
+
+Two selection fields are visible.
+
+Both fields contain the aforementioned pig_gorl audio filename.
+
+The application's layout occupies primarily the left and central portions of the browser viewport.
+
+The right-hand portion of the viewport is largely uninterrupted black.
+
+Below the playback information is a console-like region containing green text.
+
+That text describes webpage initialization and user-interface events using numerical timestamps expressed in milliseconds since midnight on 01_JANUARY_1970.
+
+The visible visual structure is therefore already establishing several different ways of representing time.
+
+There is the computer's clock.
+
+There is the elapsed time of the audio application.
+
+There is the number of completed loops.
+
+There are absolute numerical timestamps.
+
+There is also the elapsed time of the OBS recording itself.
+
+The various time measurements describe overlapping processes whose starting points differ.
+
+
+00:12.60 THROUGH 00:23.47
+
+SOUND_TRACK_LOOPER_TWO
+
+The active browser tab changes.
+
+A second sound-looping application becomes visible.
+
+This application has a similar black background, green borders, orange instructional text, cyan playback information, and green event log.
+
+The application identifies three distinct audio files.
+
+The first is:
+
+frogs_croaking_in_castro_valley_california_21_april_2022.mp3
+
+The second is:
+
+karbytes_guitar_16_october_2023.mp3
+
+The third is:
+
+karbytes_guitar_13_may_2023.mp3
+
+At approximately 00:13.00, the displayed information indicates approximately the following.
+
+The frog recording has completed nine loops.
+
+The October guitar recording has completed three loops.
+
+The May guitar recording has completed one loop.
+
+Each recording is associated with approximately 164 elapsed seconds.
+
+At approximately 00:15.60, the corresponding elapsed count has increased to approximately 167 seconds.
+
+The combination of the two browser tabs examined thus far establishes the presence of at least five selected audio-playback instances involving four distinct audio resources.
+
+Two instances of the pig_gorl recording.
+
+One recording of frogs croaking in Castro Valley.
+
+One guitar performance dated 16_OCTOBER_2023.
+
+One guitar performance dated 13_MAY_2023.
+
+The auditory relationship between these components becomes easier to interpret in light of the displayed filenames.
+
+I can hear a comparatively low, resonant, repetitive series of plucked notes.
+
+I can also hear brighter, somewhat more rhythmically articulated string sounds.
+
+Behind the more conspicuous guitar and vocal sounds are occasional thin, irregular, chirring or croaking sounds.
+
+Some of those sounds have an insect-like quality.
+
+The webpage's identification of a frog recording supplies a plausible explanation for at least part of that background texture.
+
+I would exercise some caution when assigning every individual chirp to a particular source because the high-frequency components of the guitar, vocalizations, and environmental recording overlap extensively.
+
+At approximately 00:18.00 through 00:20.00, another particularly distinctive cluster of interrupted vocal sounds occurs.
+
+A short, rounded, initially closed sound repeatedly opens into a higher-pitched sound.
+
+Several of the individual gestures are sufficiently similar that they resemble an animal call being repeated with slight variations.
+
+At approximately 00:20.00 through 00:23.00, the vocal sound becomes relatively sustained, wavering, and expansive.
+
+The webpage scrolls upward.
+
+The orange title SOUND_TRACK_LOOPER_TWO appears.
+
+The introductory section mentions selecting one or multiple finite sound patterns for an indefinite number of cycles.
+
+There is also information concerning possible browser audio restrictions and network latency, including references to mobile devices and Tor.
+
+The three audio-selection fields are visible simultaneously.
+
+Although the browser's displayed contents have changed significantly since the beginning of the recording, the soundtrack continues relatively uninterrupted.
+
+
+00:23.47 THROUGH 00:36.93
+
+NAVIGATION THROUGH THE SOFTWARE ENGINEERING PORTFOLIO
+
+The browser switches to a predominantly white webpage.
+
+A blue WordPress promotional banner extends horizontally across the upper portion of the page.
+
+Below it is a vertically arranged collection of numbered software applications.
+
+The application names predominantly appear as green text against black rectangular backgrounds.
+
+Among the application names appearing during this interval are the following.
+
+BASE_CONVERTER
+
+SOUND_TRACK_LOOP_COUNTER
+
+PROBABILITY
+
+WORD_COUNTER
+
+TRIANGLE_GRAPHING
+
+TRIANGLE_GRAPHING_TWO
+
+SORT_COMPARE
+
+RIEMANN_SUM
+
+SEARCH_COMPARE
+
+BEATS_MACHINE
+
+ABRIDGED_KEYBOARD_MUSICAL_INSTRUMENT
+
+PRIME_FACTORIZATION
+
+PRIME_FACTORIZATION_TWO
+
+GREATEST_COMMON_DIVISOR
+
+GREATEST_COMMON_DIVISOR_TWO
+
+PRIME_NUMBER_GENERATION
+
+PRIME_NUMBER_GENERATION_TWO
+
+There is a conspicuous consistency in the naming of these software components.
+
+Their names predominantly consist of uppercase alphabetical characters separated by underscores.
+
+Several of the applications have multiple numbered versions.
+
+Dates associated with individual applications are displayed in parentheses.
+
+At approximately 00:29.00, application number 27 is particularly clearly visible.
+
+ABRIDGED_KEYBOARD_MUSICAL_INSTRUMENT
+
+Its associated date is 12_JULY_2025.
+
+The cursor selects this application.
+
+A new webpage opens.
+
+The webpage identifies itself as part of KARBYTES_FOR_LIFE_BLOG.
+
+The smaller text A Cyberspace Journey appears beneath the blog's name.
+
+A very large white title occupies a dark background.
+
+Because of the length of the application name relative to the available horizontal space, the name wraps across multiple lines.
+
+The final letter T occupies a separate line.
+
+This creates a somewhat peculiar graphical arrangement in which an extremely long technical identifier is followed by a solitary capital letter.
+
+The page scrolls downward.
+
+A yellow-highlighted explanatory paragraph appears.
+
+The documentation describes a web-based simulation of a keyboard musical instrument with a reduced collection of available notes. It explains that multiple physical computer-keyboard keys can be pressed to play corresponding sound frequencies.
+
+It also explains that keyboard events generate timestamped messages within a console element.
+
+A gray informational rectangle contains a green hyperlink to the executable version of the application.
+
+The auditory environment continues changing while this information is being read.
+
+At approximately 00:24.00 through 00:26.00, the guitar becomes particularly exposed.
+
+There is a slight reduction in the prominence of the vocal sound.
+
+The plucked notes have a dry, somewhat woody quality surrounded by brighter, metallic string resonances.
+
+At approximately 00:26.00, another series of high, questioning, rounded vocal gestures begins.
+
+Several sounds sweep upward rather abruptly.
+
+A number of them terminate as though the airflow producing them has been momentarily interrupted.
+
+By approximately 00:30.00 through 00:35.00, vocal gestures resembling those heard at the very beginning of the recording recur.
+
+The relationship between those gestures and the guitar accompaniment has changed.
+
+This is one of the earliest clear indications that the repeating components have different cycle lengths.
+
+At approximately 00:36.37, the browser enters a temporary loading state.
+
+At approximately 00:36.93, the executable virtual keyboard application appears.
+
+
+00:36.93 THROUGH 02:35.17
+
+ABRIDGED_KEYBOARD_MUSICAL_INSTRUMENT
+
+The appearance of the application closely resembles the other KARBYTES browser applications.
+
+The background is black.
+
+An orange heading appears near the upper left.
+
+A small line of orange instructional text directs the user to press physical keyboard keys to play corresponding musical notes.
+
+Beneath this instruction is a broad gray rectangular region enclosed by a thin green border.
+
+Within this region are twenty-two elongated, light-gray rectangular virtual keys.
+
+They are arranged in two horizontal rows.
+
+The upper row contains twelve keys.
+
+Their labels, proceeding from left to right, are:
+
+Z, X, C, V, B, N, M, comma, period, forward slash, A, S.
+
+The lower row contains ten keys.
+
+Their labels are:
+
+D, F, G, H, J, K, L, semicolon, Q, W.
+
+The lower row is horizontally inset relative to the upper row.
+
+The individual keys have relatively thin orange or brownish-orange outlines.
+
+Small dark letters or punctuation marks appear near the upper portions of the keys.
+
+The keyboard occupies approximately the left half to three-fifths of the browser viewport.
+
+A large region of black remains to its right.
+
+Beneath the keyboard is a console region containing small bright green monospaced text.
+
+The console reports initialization of the application.
+
+One of the displayed initialization timestamps is:
+
+1793568964521
+
+At approximately 00:39.00, the page is repositioned vertically so that the keyboard and the upper portion of the console are simultaneously visible.
+
+The mouse pointer subsequently remains more or less stationary within the black region to the right of the keyboard.
+
+This is consistent with the musical performance being conducted through the physical computer keyboard.
+
+At approximately 00:42.17, the virtual key labeled Z becomes bright green.
+
+The console reports a call to a function named playNote with a frequency argument of 130.81.
+
+A corresponding timestamp visible in the console is approximately:
+
+1793568969717
+
+This is the first particularly conspicuous addition to the previously established soundtrack.
+
+A strong electronically generated tone becomes audible.
+
+It sounds much more sharply bounded than the preceding vocalizations.
+
+Its pitch is comparatively stable during its duration.
+
+It possesses a firm, almost horn-like or organ-like presence.
+
+The attack is abrupt.
+
+The sound is substantially louder than the quieter components of the existing mix.
+
+During the first several seconds of keyboard activity, individual keys flash green briefly in succession.
+
+At approximately 00:43.33, the key labeled C is bright green.
+
+The sounds produced during the opening keyboard gestures are comparatively short and separated.
+
+The performance subsequently becomes increasingly polyphonic.
+
+Multiple keys are activated in close succession or simultaneously.
+
+Some of the electronic sounds overlap to produce a more abrasive, buzzing, pulsating quality.
+
+There are moments when the sound resembles a small electronic organ.
+
+At other moments, it resembles a collection of electronically generated horns being sounded together.
+
+The more emphatic combinations generate a distinctly rough, vibrating impression.
+
+This roughness is especially noticeable when multiple sustained tones occupy neighboring frequency regions and the combined signal becomes very loud.
+
+The vocalizations remain present throughout this interval.
+
+Their visibility within the auditory mixture changes substantially.
+
+When the electronically generated keyboard sounds are especially loud, the softer guitar and vocal sounds become partially masked.
+
+During brief pauses between keyboard gestures, the underlying sound collage reemerges.
+
+This gives the impression of the prerecorded material repeatedly surfacing through gaps in the improvised performance.
+
+At approximately 00:47.17 through 00:48.60, there is a visually identifiable pause in the keyboard activations.
+
+The underlying vocal and guitar sounds become easier to distinguish.
+
+At approximately 00:50.00 through 01:00.00, the electronically generated sounds become increasingly assertive.
+
+Several of the gestures involve multiple overlapping tones.
+
+Their durations vary.
+
+There are sequences of short attacks followed by intervals during which one or more pitches seem to persist long enough to establish a more continuous sound.
+
+At approximately 01:00.00, three virtual keys are visibly illuminated simultaneously.
+
+At approximately 01:04.50, another three-key combination is visible.
+
+The positioning of the illuminated rectangles changes rapidly.
+
+Certain combinations repeatedly involve keys near the right end of the upper row and the central portion of the lower row.
+
+At approximately 01:10.00 through 01:16.00, the electronic sounds reach a particularly dense and forceful state.
+
+There are high, piercing tones interspersed with considerably fuller, lower-sounding resonances.
+
+Several of the longer combinations produce an almost continuous band of coarse sound interrupted by sudden changes in pitch and intensity.
+
+At approximately 01:16.00, the density temporarily decreases.
+
+The underlying guitar, croaking sounds, and characteristic sliding vocalizations become more distinguishable.
+
+The ensuing portion of the keyboard performance contains a greater amount of fluctuation between active and relatively inactive intervals.
+
+A notable pause occurs approximately between 01:29.53 and 01:31.37.
+
+Another occurs approximately between 01:33.03 and 01:34.20.
+
+Another occurs approximately between 01:40.67 and 01:42.27.
+
+During these pauses, the underlying soundtrack continues independently of the virtual keyboard.
+
+This makes the prerecorded character of that soundtrack especially apparent.
+
+The repeated vocal sounds do not seem to be interrupted by the operator's need to initiate a new sequence of keyboard gestures.
+
+At approximately 01:45.00 through 02:00.00, the electronic keyboard sounds continue in changing clusters.
+
+Some gestures are considerably more isolated.
+
+Others arrive in short bursts of closely spaced, overlapping tones.
+
+The vocal sound occasionally rises above the keyboard with particularly bright, almost whistle-like or squealing upward movements.
+
+At approximately 02:00.00 through 02:17.00, the keyboard activity becomes denser again.
+
+At approximately 02:17.00 through 02:33.00, some of the loudest sustained combinations in the entire recording occur.
+
+The result is a broad, saturated, buzzing electronic sound against which the thinner and more mobile vocal sounds remain audible.
+
+At approximately 02:30.00, three virtual keys are again visibly illuminated together.
+
+The final visible activation ends at approximately 02:33.00.
+
+The comparatively loud electronically generated keyboard layer disappears.
+
+The remaining soundtrack suddenly seems much more spacious.
+
+The rounded vocal sound and the distinct metallic guitar attacks once again become comparatively prominent.
+
+The browser remains on the keyboard application for approximately another two seconds.
+
+At approximately 02:35.17, the operator leaves the application.
+
+
+QUANTITATIVE OBSERVATIONS CONCERNING THE KEYBOARD PERFORMANCE
+
+I performed a frame-by-frame examination of the color changes associated with the twenty-two virtual keys.
+
+The interval between the first and final visible activation is approximately 110.83 seconds.
+
+During the stable period in which the keyboard was fully visible, I detected approximately 775 transitions of individual keys from their ordinary appearance into their bright green appearance.
+
+This number represents visually detectable activation transitions.
+
+It does not establish the exact number of physical keystrokes, keyboard-repeat events, or internally generated audio events.
+
+The approximate activation counts for individual displayed keys were as follows.
+
+Z — 2
+
+X — 1
+
+C — 1
+
+V — 2
+
+B — 1
+
+N — 1
+
+M — 0
+
+Comma — 0
+
+Period — 0
+
+Forward slash — 0
+
+A — 7
+
+S — 148
+
+D — 91
+
+F — 62
+
+G — 162
+
+H — 67
+
+J — 129
+
+K — 64
+
+L — 37
+
+Semicolon — 0
+
+Q — 0
+
+W — 0
+
+The most frequently activated displayed key was G.
+
+The next most frequently activated keys were S and J.
+
+Those three keys collectively account for approximately 56.6 percent of the detected individual activation transitions.
+
+There is a remarkable degree of concentration within a comparatively small subset of the available keyboard.
+
+During the examined period, I detected the following numbers of frames containing simultaneously illuminated keys.
+
+Exactly one illuminated key appeared in approximately 633 frames.
+
+Exactly two illuminated keys appeared in approximately 396 frames.
+
+Exactly three illuminated keys appeared in approximately 122 frames.
+
+I detected no frame containing more than three simultaneously illuminated keys within the stable keyboard interface.
+
+The total accumulated duration during which at least one key was visibly illuminated was approximately 38.37 seconds.
+
+This is substantially shorter than the approximately 111-second overall performance interval.
+
+The difference is interesting because the auditory impression of the keyboard performance is frequently more continuous than the visible illumination of the keys would initially suggest.
+
+The persistence of generated sounds, rapid succession of activations, overlapping sound events, and relative discrepancy between graphical updates and auditory playback all contribute to that impression.
+
+
+02:35.17 THROUGH 02:56.27
+
+RETURN TO THE SOFTWARE PORTFOLIO AND SELECTION OF THE GAME
+
+After leaving the executable keyboard application, the browser briefly returns to its documentation.
+
+At approximately 02:37.83, a webpage associated with an older sound-track loop-counter application becomes visible.
+
+At approximately 02:38.50, the software engineering portfolio is again displayed.
+
+The operator scrolls through additional portions of the application index.
+
+Among the subsequently visible application names are references to mathematical software, graph generation, audio conversion, speech-to-text translation, a sound-track loop-counter application, a web-availability logger, fractal animation, and a geometric kaleidoscope.
+
+At approximately 02:49.50, the following particularly relevant entries are visible.
+
+Application 51 — JULIA_SET_FRACTAL_ANIMATION.
+
+Application 52 — GEOMETRIC_KALEIDOSCOPE_MORPH.
+
+Application 53 — FALLING_APPLES_GAME.
+
+Application 54 — FALLING_APPLES_GAME_TWO.
+
+The older falling-apples application is associated with 07_AUGUST_2025.
+
+The newer version is associated with 20_AUGUST_2025.
+
+The operator selects the latter.
+
+At approximately 02:51.07, a webpage belonging to KARBYTES_FOR_LIFE_BLOG appears.
+
+Its large heading reads FALLING_APPLES_GAME_TWO.
+
+The title again wraps across multiple lines.
+
+The operator scrolls downward to a yellow-highlighted explanatory paragraph.
+
+The documentation describes a game in which one hundred simulated apples fall vertically toward the bottom of a playing field.
+
+Their horizontal starting positions are randomized.
+
+A user-controlled rectangular basket moves horizontally along the bottom of the playing field.
+
+The objective is to catch as many apples as possible.
+
+The article describes two methods of controlling the basket.
+
+The user may operate graphical arrow buttons or press corresponding physical computer-keyboard keys.
+
+The documentation identifies various changes made to the newer version of the game.
+
+These include the addition of sound effects associated with successful catches, changes to the graphical presentation, improvements to the smoothness of keyboard-controlled movement, and a reduction in the falling speed of the apples.
+
+The displayed documentation states that the apples fall three times more slowly in the updated version.
+
+A separate emphasized paragraph explains that a user interaction may be necessary to enable sound effects within the browser.
+
+A gray information rectangle contains a hyperlink to the executable application.
+
+During this period, the underlying vocal and guitar recordings continue.
+
+At approximately 02:48.00 through 02:52.00, another familiar series of interrupted, rising, rounded vocal sounds occurs.
+
+Its similarity to earlier vocal movements is particularly striking now that the additional keyboard-generated sound has ceased.
+
+At approximately 02:55.67, a new browser tab begins opening.
+
+At approximately 02:56.27, the first game begins.
+
+
+PART V — FALLING_APPLES_GAME_TWO
+
+GENERAL APPEARANCE AND BEHAVIOR
+
+The game occupies a relatively narrow vertical rectangular region within the center of a largely black browser viewport.
+
+A small red apple graphic appears near the game's heading.
+
+The heading reads:
+
+Falling Apples Game Two
+
+The heading and adjacent numerical information are displayed in bright green monospaced lettering.
+
+The initial score and time indicators read approximately as follows.
+
+Score 0 / 100
+
+Time 0 sec
+
+Beneath this information is a tall, pale blue playing field surrounded by a thin green border.
+
+Within the recorded 640-by-360-pixel image, the playing field measures approximately 165 pixels horizontally and 248 pixels vertically.
+
+A small horizontal brown rectangle near the bottom of the playing field represents the basket.
+
+Its apparent width is approximately 25 pixels.
+
+Its apparent height is approximately eight pixels.
+
+The simulated apples appear as small, intensely red circular objects measuring approximately eight pixels in diameter.
+
+The apples have a relatively uncomplicated appearance.
+
+They contain no conspicuous leaves, stems, shading, or internal textures.
+
+Their identity as apples is supplied by the game's title, documentation, and small heading graphic.
+
+Two comparatively small rectangular control buttons appear beneath the playing field.
+
+The left button contains a leftward arrow.
+
+The right button contains a rightward arrow.
+
+During gameplay, the mouse pointer is usually positioned outside the playing field, within the adjacent black region.
+
+The basket moves while the pointer remains stationary.
+
+This is consistent with keyboard-based control.
+
+The apples enter near the upper boundary of the playing field at relatively regular intervals.
+
+My frame-by-frame tracking identified approximately one newly entering apple every half second.
+
+The horizontal position varies substantially between successive apples.
+
+Once an apple has entered the playing field, its horizontal position remains approximately constant while its vertical position increases.
+
+An apple takes approximately nine to ten seconds to traverse most of the vertical extent of the field.
+
+Consequently, the beginning of a round initially contains relatively few objects.
+
+The number of simultaneous objects gradually increases until approximately nineteen or twenty apples are ordinarily visible.
+
+Near the end of a round, the introduction of additional apples ceases.
+
+The upper portion of the playing field becomes increasingly empty.
+
+The remaining apples continue descending until the final apple has been caught or has passed the basket.
+
+The basket's approximate center can move from around 12 pixels to around 152 pixels relative to the left edge of the playing field.
+
+The most common substantial horizontal displacement between changing frames is approximately eight pixels.
+
+There are frequent moments at which the basket is stationary.
+
+There are also moments of rapid traversal from one side of the field to the other.
+
+Each successful catch is associated with a particularly conspicuous high-pitched electronic sound.
+
+The sound has a bright, glassy, metallic, almost bell-like character.
+
+It contains a short cluster of closely associated pitched components.
+
+It resembles a small electronic reward sound.
+
+Several successful catches in rapid succession produce overlapping or closely adjoining ringing sounds.
+
+These sounds are audibly distinct from the virtual musical keyboard heard earlier.
+
+They are thinner, brighter, shorter, and much more consistently shaped.
+
+The sounds occur irregularly because the horizontal positions of the falling apples and the success or failure of the player's attempts determine their timing.
+
+
+ROUND ONE
+
+02:56.27 THROUGH 03:55.93
+
+At the beginning of the first round, the basket is positioned approximately at the center of the playing field.
+
+The first red apple becomes visible at approximately 02:56.63.
+
+It begins near the right side of the field.
+
+Additional red objects enter at different horizontal locations.
+
+The basket initially remains near the center.
+
+At approximately 02:57.97, it begins moving.
+
+During the opening portion of this round, the basket moves toward the right side in preparation for the arrival of the earliest falling objects.
+
+By approximately 03:05.00, a considerable number of red circles are distributed throughout the pale blue field.
+
+The score remains at zero because the earliest objects have only just begun to approach the basket.
+
+At approximately 03:05.83, the score increases for the first time.
+
+The first conspicuous game-associated ringing sound becomes audible shortly afterward.
+
+Thereafter, the relationship between the sound and the graphical disappearance of individual red circles becomes readily perceptible.
+
+At approximately 03:10.00, the displayed score is seven.
+
+At approximately 03:15.00, it is thirteen.
+
+At approximately 03:20.00, it is twenty.
+
+At approximately 03:30.00, it is thirty-four.
+
+At approximately 03:40.00, it is forty-eight.
+
+At approximately 03:50.00, it is sixty-two.
+
+During this round, I notice the basket repeatedly moving beneath one apple and then immediately reversing direction to approach another.
+
+In some instances, the basket reaches a favorable position well before the apple arrives.
+
+In other instances, the basket reaches the apple's horizontal location almost simultaneously with the apple reaching the lower region of the screen.
+
+There are numerous near misses.
+
+An apple occasionally descends past one end of the basket while the basket is already moving in the direction of a different apple.
+
+The player appears to make frequent small corrections between longer horizontal movements.
+
+The descending objects sometimes happen to form loose diagonal arrangements or compact vertical groups.
+
+Those arrangements gradually pass downward with little alteration to their internal spacing.
+
+The soundtrack remains busy throughout this activity.
+
+The relatively high and smooth vocal gestures continue.
+
+The guitar continues producing plucked, occasionally jangling sounds.
+
+The game adds its short, bright, high-frequency ringing sounds.
+
+The strongest additional sound events occur in groups when several apples are caught consecutively.
+
+At approximately 03:46.53, the last apple enters the upper part of the playing field.
+
+The upper boundary subsequently becomes progressively emptier.
+
+At approximately 03:54.63, only three conspicuous apples remain.
+
+They form a small diagonal arrangement in the lower-left portion of the playing field.
+
+The displayed score is sixty-nine.
+
+The basket moves toward the left.
+
+The player catches the remaining apples.
+
+At approximately 03:55.93, a dark-colored browser dialog appears over the game.
+
+The playing field becomes dimmed.
+
+The dialog reports a final score of 72.
+
+An interesting visual detail is that the underlying score indicator still displays 71.
+
+A final red apple remains visible immediately above the left portion of the basket.
+
+The modal dialog appears to have interrupted the ordinary repainting of the graphical interface after the final successful catch.
+
+The event has already contributed to the reported result while the displayed game state is still showing the preceding stage of the calculation.
+
+At approximately 03:58.23, the dialog disappears.
+
+The field is empty.
+
+The score updates to 72.
+
+A Restart button is visible beneath the playing field.
+
+My tracking indicates that the final six falling objects of the first round were caught consecutively.
+
+Final result:
+
+72 successful catches.
+
+28 missed apples.
+
+72 percent success rate.
+
+
+ROUND TWO
+
+04:00.43 THROUGH 05:00.80
+
+The game is restarted.
+
+The basket returns to approximately the middle of the field.
+
+The displayed score returns to zero.
+
+The first apple becomes visible at approximately 04:00.73.
+
+Unlike the first apple of the preceding round, this apple begins near the left side of the field.
+
+The basket gradually moves toward the left side.
+
+During the initial several seconds, the basket remains relatively close to the left boundary.
+
+At approximately 04:10.00, the first point is registered.
+
+The characteristic ringing sound returns.
+
+The progress of the score is moderately faster than that of the preceding round.
+
+At approximately 04:13.33, the displayed score is six.
+
+At approximately 04:20.00, the displayed score is fifteen.
+
+At approximately 04:26.67, the displayed score is twenty-six.
+
+At approximately 04:33.33, the displayed score is thirty-six.
+
+At approximately 04:40.00, the displayed score is forty-six.
+
+At approximately 04:46.67, the displayed score is fifty-five.
+
+At approximately 04:53.33, the displayed score is sixty-eight.
+
+At approximately 05:00.00, the displayed score is seventy-nine.
+
+An especially interesting visual arrangement appears at approximately 04:26.70.
+
+A group of approximately six red circles forms a conspicuous ascending diagonal line within the upper half of the playing field.
+
+Their positions create something resembling a geometrical sequence or a dotted line.
+
+Because the apples maintain their horizontal locations during descent, this temporary arrangement continues moving downward as a group.
+
+Other circles remain distributed relatively irregularly around it.
+
+During this round, the basket makes several longer horizontal excursions than it did during the preceding round.
+
+There are frequent intervals during which it remains at or very near one of the extreme edges of its permitted horizontal range.
+
+A sequence of successful catches occurs around 04:17.00 through 04:22.00.
+
+Another particularly successful sequence occurs around 04:53.00 through 04:58.00.
+
+The approximate acoustic relationship between vocalizations and reward sounds continues to change.
+
+Sometimes the vocal line appears to rise in answer to a bright ringing sound.
+
+Sometimes a series of unusually high vocal sounds almost coincides with a series of successful catches.
+
+At other moments, the vocal sound is relatively subdued while the game produces a conspicuous cluster of ringing sounds.
+
+At approximately 04:50.60, the final apple enters the playing field.
+
+By approximately 05:00.00, only one red circle remains visible.
+
+It is very close to the lower-left corner of the field.
+
+The basket is positioned near the lower-right corner.
+
+The final object passes the basket without being caught.
+
+At approximately 05:00.80, the dark game-over dialog appears.
+
+The score displayed by the dialog is 79.
+
+The underlying graphical score also displays 79.
+
+The elapsed game time is approximately sixty seconds.
+
+The field behind the dialog is empty.
+
+At approximately 05:02.00, the dialog is dismissed.
+
+Final result:
+
+79 successful catches.
+
+21 missed apples.
+
+79 percent success rate.
+
+
+05:03.97 THROUGH 05:31.00
+
+ADDITION OF ANOTHER AUDIO RECORDING
+
+The operator returns to the game documentation.
+
+At approximately 05:06.10, the cursor hovers over a browser tab containing the SOUND_TRACK_LOOPER_THREE application.
+
+A small preview of the tab appears.
+
+At approximately 05:06.67, the application itself becomes visible.
+
+The two previously selected instances of the pig_gorl recording are still displayed.
+
+The user opens another instance of the sound-looping application.
+
+A default audio selection is initially displayed.
+
+The filename begins with a reference to 432 Hz.
+
+The operator opens the audio-selection menu and scrolls through a comparatively extensive list of available sound files.
+
+Several of the filenames refer to music, environmental recordings, ASMR recordings, meditation-related recordings, and other audio resources.
+
+Among the visible options are references to recordings of rain, wind, office sounds, antique-guitar restoration, and various pieces of recorded music.
+
+The operator selects a particularly long filename containing the following descriptive elements.
+
+unlock_akashic_records
+
+remember_mastery
+
+ultra_shamanic_drums
+
+abridged_to_ten_minutes
+
+lokosmotives_2018
+
+downloaded_by_karbytes_27september2024
+
+The filename includes decorative pictographic characters resembling a comet and a rainbow.
+
+At approximately 05:13.53, the cursor is positioned over the application's start button.
+
+The button is highlighted yellow.
+
+The playback operation is initiated.
+
+The event log subsequently displays a timestamp of approximately:
+
+1793569241486
+
+At approximately 05:20.00, the selected audio recording is shown as having completed zero loops, with approximately six elapsed seconds.
+
+The additional sound is initially relatively subtle.
+
+There is a gradual emergence of a deeper, more spacious, low-frequency sound beneath the previously established combination of vocalizations, guitar, and environmental recordings.
+
+The addition is particularly noticeable when the lowest-frequency components of the soundtrack are examined separately.
+
+At approximately 05:21.43, the browser returns to the game documentation.
+
+At approximately 05:22.97, OBS Studio briefly returns to the foreground.
+
+The recording timer is now showing approximately five minutes and twenty-three seconds.
+
+The desktop-audio level meter remains active.
+
+The recording button remains in its active Stop Recording state.
+
+Behind the OBS window, a website advertisement is visible.
+
+It contains photographs of two smiling men wearing formal clothing alongside a large question concerning an automobile accident.
+
+The OBS window subsequently disappears again.
+
+At approximately 05:26.63, a webpage concerning the older SOUND_TRACK_LOOP_COUNTER application becomes visible.
+
+The webpage contains gray information boxes, green hyperlinks, highlighted explanatory passages, and a cookie-related message near the bottom of the page.
+
+At approximately 05:27.50, the falling-apples documentation is again visible.
+
+At approximately 05:31.00, another game begins.
+
+
+ROUND THREE
+
+05:31.00 THROUGH 06:30.73
+
+The third round begins with the same familiar pale blue playing field and centered brown basket.
+
+The first red apple enters at approximately 05:31.50 near the right-hand portion of the field.
+
+The basket moves rightward.
+
+The first point appears at approximately 05:40.70.
+
+The high-pitched ringing sound again becomes a prominent component of the recording.
+
+At approximately 05:46.67, the displayed score is ten.
+
+At approximately 05:53.33, it is twenty-one.
+
+At approximately 06:00.00, it is thirty-one.
+
+At approximately 06:06.67, it is forty-three.
+
+At approximately 06:13.33, it is fifty-four.
+
+At approximately 06:20.00, it is sixty-three.
+
+At approximately 06:26.67, it is seventy-three.
+
+There is a particularly successful portion of gameplay between approximately 06:00.87 and 06:07.47.
+
+My tracking indicates that thirteen successive apples, considered in their order of entry, are caught during this portion.
+
+The movement of the basket is quite active.
+
+Its accumulated horizontal movement during this game is appreciably greater than its movement during the first game.
+
+The soundtrack has also acquired a different character.
+
+The low-frequency component introduced during the preceding interval becomes increasingly prominent around 05:44.00 through 05:49.00.
+
+A deep, sustained, periodically throbbing sound develops beneath the guitar and vocalizations.
+
+There is an impression of substantially greater depth to the combined sound.
+
+The new component has a relatively regular pulsation.
+
+The ringing sounds associated with the apples continue independently.
+
+The vocal sound occasionally occupies a particularly high register, appearing to hover above the increasingly thick lower-frequency components.
+
+During some moments, the high ringing sounds are so closely spaced that they create an impression of continuous shimmering.
+
+The final apple enters the playing field at approximately 06:21.43.
+
+As the remaining objects descend, the player continues making comparatively rapid directional adjustments.
+
+At approximately 06:30.33, two red objects remain near the bottom.
+
+One passes near the lower-left area.
+
+The other descends toward a position slightly left of the horizontal center.
+
+The basket moves into a position favorable for catching the latter object.
+
+At approximately 06:30.73, the game-over dialog appears.
+
+The reported score is 79.
+
+The score behind the dialog still reads 78.
+
+A red circle remains visible directly above the basket.
+
+This is the second occurrence of the one-point difference between the immediately reported final score and the last underlying graphical score.
+
+At approximately 06:32.93, the dialog disappears.
+
+Final result:
+
+79 successful catches.
+
+21 missed apples.
+
+79 percent success rate.
+
+Although the second and third rounds have precisely the same final score, their sequences of catches, locations of falling apples, movements of the basket, and associated auditory events differ considerably.
+
+
+ROUND FOUR
+
+06:35.03 THROUGH 07:35.10
+
+The fourth round begins.
+
+The first apple appears at approximately 06:35.43.
+
+Its horizontal position is comparatively close to the center of the playing field.
+
+The basket remains stationary for approximately two seconds before beginning to move.
+
+The first point is registered at approximately 06:44.67.
+
+At approximately 06:46.67, the displayed score is four.
+
+At approximately 06:53.33, it is twelve.
+
+At approximately 06:55.47, it is seventeen.
+
+At approximately 06:57.13, it is nineteen.
+
+At approximately 07:00.00, it is twenty-two.
+
+At approximately 07:06.67, it is thirty-three.
+
+At approximately 07:13.33, it is forty-four.
+
+At approximately 07:20.00, it is fifty-three.
+
+At approximately 07:26.67, it is sixty-one.
+
+At approximately 07:33.33, it is seventy-two.
+
+A particularly interesting auditory irregularity occurs during this round.
+
+Between approximately 06:55.37 and 06:57.17, the soundtrack becomes intermittently interrupted.
+
+The interruption resembles a succession of extremely brief gaps or sharply attenuated fragments.
+
+The combined sound acquires an abruptly chopped, almost digitally gated quality.
+
+The vocalizations, guitar, game sounds, and low-frequency accompaniment all appear affected.
+
+The visible game continues moving.
+
+The apples continue descending, the basket continues changing position, and the numerical score continues increasing.
+
+My examination of the audio levels confirms several momentary reductions to extremely low amplitudes during this interval.
+
+Some of the reductions last only approximately one-thirtieth of a second.
+
+Others extend across two adjacent video-frame intervals.
+
+The interruptions are sufficiently closely spaced to become collectively conspicuous.
+
+I cannot determine from the finished MP4 whether they originate in browser audio playback, the recording process, an audio-buffer interruption, or some other aspect of the computer's processing.
+
+The sound subsequently resumes its more continuous character.
+
+Between approximately 06:59.17 and 07:05.47, the player experiences another particularly successful sequence.
+
+Approximately thirteen consecutive apples are caught.
+
+The basket repeatedly traverses the field to reach successive objects.
+
+Near the end of the round, the upper region of the playing field becomes empty.
+
+At approximately 07:34.70, the final visible red object is near the bottom of the field.
+
+The basket remains comparatively far to its left.
+
+The final apple passes the basket.
+
+At approximately 07:35.10, the game-over dialog appears.
+
+Both the dialog and the underlying graphical score report 74.
+
+The elapsed game time is approximately fifty-nine seconds.
+
+Almost immediately after this dialog appears, the browser switches to another tab.
+
+Final result:
+
+74 successful catches.
+
+26 missed apples.
+
+74 percent success rate.
+
+
+07:35.30 THROUGH 07:58.10
+
+ADDITION OF A FURTHER PERCUSSION RECORDING
+
+The browser displays the older sound-track loop-counter documentation.
+
+The page contains highlighted explanatory text and a gray rectangle identifying an executable version of the sound-looping application.
+
+Another highlighted paragraph explains that the documented application is an older version of a subsequently developed application.
+
+At approximately 07:39.70, an executable application entitled SOUND_TRACK_LOOPER becomes visible.
+
+Its appearance is similar to that of the two later versions previously observed.
+
+The interface contains a black background, orange heading, green rectangular outlines, cyan playback information, and a green timestamped console.
+
+The initial selected file is the recording of frogs croaking in Castro Valley dated 21_APRIL_2022.
+
+The elapsed seconds and completed-loop counts are both zero.
+
+At approximately 07:47.00, the operator opens the audio-file selection menu.
+
+Several filenames become visible.
+
+These include a recording of coyote vocalizations, recordings of karbytes playing drums, and multiple recordings of karbytes playing guitar.
+
+The operator selects the following file.
+
+karbytes_drums_20_october_2023.mp3
+
+The playback operation is initiated.
+
+The console displays a corresponding numerical timestamp of approximately:
+
+1793569398894
+
+At approximately 07:53.47, the application indicates that two seconds have elapsed and zero loops have been completed.
+
+The auditory effect of this addition is considerably more immediate and conspicuous than that of the previously added recording.
+
+Beginning around 07:51.50 through 07:52.00, I hear a series of emphatic percussive attacks.
+
+There are comparatively low, heavy impacts.
+
+There are sharper, more rattling and cracking sounds.
+
+There are broad metallic splashing sounds resembling cymbal attacks.
+
+There are brief, rapidly articulated sequences resembling drum fills.
+
+The new percussion possesses a more irregular and physically forceful character than the steady low-frequency pulsation established during the preceding portion.
+
+The combined soundtrack now has considerable density.
+
+I can still hear the recurring vocal sounds.
+
+I can still distinguish guitar-like attacks.
+
+The lower-frequency accompaniment remains present.
+
+The newly introduced drums repeatedly cut across these layers.
+
+At approximately 07:54.67, the operator returns to the game tab.
+
+The game-over dialog reporting 74 points remains open.
+
+This is the existing fourth-round result.
+
+The dialog is dismissed at approximately 07:56.13.
+
+The empty field, final score, arrow buttons, and Restart button become visible again.
+
+
+ROUND FIVE
+
+07:58.10 THROUGH 08:57.23
+
+The fifth and final gameplay round begins.
+
+The score returns to zero.
+
+The basket returns to the center.
+
+The first red apple becomes visible at approximately 07:58.17.
+
+It begins somewhat left of center.
+
+At approximately 08:00.37, the basket begins moving.
+
+At approximately 08:05.57, the elapsed game time is approximately seven seconds.
+
+The first point is registered at approximately 08:07.50.
+
+The bright ringing sound returns against a considerably denser soundtrack than that of the first two games.
+
+At approximately 08:11.13, the score is six.
+
+At approximately 08:16.67, it is fifteen.
+
+At approximately 08:22.23, it is twenty-three.
+
+At approximately 08:26.50, it is thirty.
+
+At approximately 08:27.57, it is thirty-one.
+
+At approximately 08:32.50, it is forty.
+
+At approximately 08:37.07, it is fifty.
+
+At approximately 08:42.53, it is sixty.
+
+At approximately 08:50.10, it is seventy.
+
+At approximately 08:55.57, it is seventy-nine.
+
+A particularly noteworthy portion of this round occurs between approximately 08:27.50 and 08:42.53.
+
+My tracking of the individual falling objects and corresponding score changes indicates that the forty-first through seventieth apples, considered according to their order of entry, are all successfully caught.
+
+That constitutes an approximately thirty-apple uninterrupted successful sequence.
+
+It is the longest such sequence I detected in the recording.
+
+This portion of the recording produces an especially dense succession of game-associated ringing sounds.
+
+The player repeatedly moves from one side of the playing field toward the other.
+
+Several of the catches occur in rapid succession.
+
+Some of the apples are caught in relatively straightforward positions directly above the basket.
+
+Other catches appear to occur at the lateral extent of the basket or extremely close to the lower boundary.
+
+The gameplay takes on a particularly energetic quality.
+
+The consistency with which the ringing sounds recur makes them sound almost like an intentionally performed additional percussion instrument.
+
+At approximately 08:29.77, there is another very short reduction in the overall audio level.
+
+It is much shorter and less conspicuous than the group of interruptions heard during the fourth round.
+
+The last apple enters the game at approximately 08:47.93.
+
+The upper portion of the playing field subsequently empties.
+
+At approximately 08:55.57, four apples remain near the bottom of the field.
+
+The score is seventy-nine.
+
+At approximately 08:56.47, the score has increased to eighty.
+
+Three conspicuous red circles remain near the bottom.
+
+One is near the extreme left.
+
+Two others are closer to the center.
+
+At approximately 08:56.90, the score has increased to eighty-one.
+
+A small fragment of a red object is almost disappearing below the lower-left boundary.
+
+Another apple remains visible to the right of center.
+
+The basket moves underneath the remaining object.
+
+At approximately 08:57.23, the game-over dialog appears.
+
+The dialog reports a score of 82.
+
+The graphical score beneath the dialog still displays 81.
+
+The red object remains visible immediately above the basket.
+
+At approximately 08:58.77, the dialog disappears.
+
+At approximately 08:59.13, the underlying score has updated to 82.
+
+The elapsed time displayed by the application is fifty-eight seconds.
+
+The field is empty.
+
+The Restart button is visible.
+
+The operator does not initiate another game.
+
+Final result:
+
+82 successful catches.
+
+18 missed apples.
+
+82 percent success rate.
+
+This is the highest score achieved during the recording.
+
+
+09:00.47 THROUGH 09:04.47
+
+TERMINATION OF THE RECORDING
+
+The browser returns to the older sound-track loop-counter documentation.
+
+At approximately 09:01.77, the OBS Studio window returns to the foreground.
+
+The general appearance of OBS is substantially similar to its appearance during the first two seconds of the recording.
+
+The small recursive desktop preview is again visible.
+
+The desktop-audio meter remains very active.
+
+The recording timer shows slightly more than nine minutes.
+
+The Stop Recording button is visible.
+
+The mouse pointer moves onto that button.
+
+Meanwhile, the soundtrack continues.
+
+The vocalizations remain audible.
+
+The guitar sounds remain audible.
+
+The low-frequency percussion continues.
+
+The more recently added drum recording continues producing forceful impacts, rattling sequences, and metallic resonances.
+
+The reward sounds associated with catching apples have ceased because the game has ended.
+
+The final video frame appears at approximately 09:04.433.
+
+The pointer is positioned over the recording control.
+
+The recording terminates while the surrounding audio processes are still active.
+
+The abruptness of the ending is particularly appropriate to the nature of the activity being documented.
+
+A finite digital recording has been extracted from a collection of processes capable of continuing for an indefinite amount of time.
+
+
+PART VI — GAMEPLAY STATISTICS
+
+I independently tracked the appearances of the red objects at the top of the playing field.
+
+Each of the five rounds contains 100 entering apples.
+
+The total number of simulated apples introduced during the recording is therefore 500.
+
+The results are as follows.
+
+Round one:
+
+72 caught.
+
+28 missed.
+
+Round two:
+
+79 caught.
+
+21 missed.
+
+Round three:
+
+79 caught.
+
+21 missed.
+
+Round four:
+
+74 caught.
+
+26 missed.
+
+Round five:
+
+82 caught.
+
+18 missed.
+
+Combined results:
+
+Total games completed — 5.
+
+Total apples introduced — 500.
+
+Total apples caught — 386.
+
+Total apples missed — 114.
+
+Overall success rate — 77.2 percent.
+
+Overall miss rate — 22.8 percent.
+
+Arithmetic mean score — 77.2.
+
+Median score — 79.
+
+Most frequently occurring score — 79.
+
+Lowest score — 72.
+
+Highest score — 82.
+
+Difference between lowest and highest scores — 10.
+
+Difference between first and final scores — 10.
+
+The highest-scoring round also contains the longest identifiable sequence of uninterrupted successful catches.
+
+The approximate longest successful sequences detected in each game are as follows.
+
+Round one — 6 consecutive apples.
+
+Round two — 9 consecutive apples.
+
+Round three — 13 consecutive apples.
+
+Round four — 13 consecutive apples.
+
+Round five — 30 consecutive apples.
+
+The reconstructed cumulative scores after each successive group of ten entering apples are also interesting.
+
+Round one:
+
+7, 14, 21, 28, 35, 41, 49, 57, 64, 72.
+
+Round two:
+
+8, 15, 24, 31, 39, 46, 54, 62, 71, 79.
+
+Round three:
+
+8, 18, 25, 31, 41, 50, 58, 64, 73, 79.
+
+Round four:
+
+8, 15, 21, 31, 38, 46, 52, 59, 66, 74.
+
+Round five:
+
+8, 16, 23, 30, 40, 50, 60, 65, 74, 82.
+
+These are my reconstructions from graphical object tracking and the recorded score changes. The final scores are directly confirmed by the game-over dialogs.
+
+Another interesting quantity is the approximate accumulated horizontal distance traveled by the basket.
+
+Measuring displacement in pixels within the recorded image gives the following approximate results.
+
+Round one — 2,402 pixels.
+
+Round two — 2,857 pixels.
+
+Round three — 3,220 pixels.
+
+Round four — 3,035 pixels.
+
+Round five — 3,350 pixels.
+
+The combined distance is approximately 14,864 recorded-image pixels.
+
+This corresponds to approximately ninety times the entire width of the visible playing field.
+
+The final round contains the greatest accumulated horizontal movement as well as the highest score.
+
+These figures suggest that the player's behavior generally becomes more active during the later rounds.
+
+The size of the sample is insufficient to determine how much of the difference is attributable to practice, changing levels of attention, the particular random distribution of apples, the changing soundtrack, or other circumstances.
+
+Nevertheless, the progression is interesting.
+
+
+PART VII — SPOKEN CONTENT AND TRANSCRIPTION
+
+I did not detect intelligible spoken sentences, conventional spoken narration, clearly articulated words, or reliably identifiable verbal lyrics anywhere in the recording.
+
+My transcription of the intelligible spoken content is therefore:
+
+[No intelligible spoken words detected.]
+
+There is, however, abundant vocal or vocal-like content.
+
+The distinction between verbal articulation and nonverbal vocal expression is particularly important in this recording.
+
+The prominent vocalizations possess many of the acoustic properties associated with a human voice.
+
+They include changing vowel-like resonances, transitions between more closed and more open sounds, continuous changes in pitch, interrupted airflow-like effects, and fluctuations resembling expressive humming or stylized vocal performance.
+
+A highly approximate phonetic representation of some of the characteristic sound types would include the following.
+
+“Mm.”
+
+“Ooh.”
+
+“Hm?”
+
+“Uh.”
+
+“Mmm.”
+
+“Oooh.”
+
+These are descriptive approximations of the perceived vowel and humming qualities.
+
+I would not interpret them as definite spoken words.
+
+I also would not construct a verbal narrative from them.
+
+Their expressive content is primarily conveyed through changing pitch, resonance, duration, repetition, and intensity.
+
+Given your declaration that you authored the KARBYTES resources shared in this conversation and supplied at least 99 percent of the vocal content appearing throughout KARBYTES, I consider it reasonable to provisionally associate the principal prerecorded vocal performance with karbytes.
+
+The recording itself provides evidence of the selected audio filename and of a vocal-like performance. It does not independently authenticate the biological identity of the person who produced every audible vocal sound.
+
+
+PART VIII — DETAILED CHARACTERIZATION OF THE VOCAL CONTENT
+
+
+Pitch
+
+The most conspicuous vocal sounds occupy a comparatively high register.
+
+There is an impression of considerable flexibility.
+
+The voice repeatedly rises and falls through smoothly connected frequency regions.
+
+It occasionally stabilizes briefly before accelerating upward or gliding downward.
+
+An examination of the frequency content of comparatively exposed portions of the opening soundtrack reveals prominent moving components frequently situated between approximately 300 and 500 Hz.
+
+Some particularly bright upward movements extend into the vicinity of 600 Hz.
+
+Lower-frequency components are also continuously present.
+
+The soundtrack contains overlapping voices, guitar notes, environmental sounds, and other components. Consequently, these measurements describe prominent spectral components that appear associated with the vocal gestures. They should not be interpreted as an isolated measurement of the performer's complete fundamental-frequency range.
+
+The perceived pitch is frequently much higher than that ordinarily associated with relaxed conversational speech.
+
+It has a light, floating, sometimes falsetto-like quality.
+
+The vocal sound frequently traverses pitch regions continuously.
+
+This is one of the most distinctive differences between the vocal sounds and the subsequently introduced electronic keyboard sounds.
+
+
+Timbre
+
+The vocal timbre is unusually mobile.
+
+At certain moments it sounds round, soft, and hollow.
+
+At other moments it sounds nasal, pinched, bright, and penetrating.
+
+Some sounds seem to be produced with a relatively narrow opening of the mouth.
+
+Others resemble a transition toward a more open vocal-tract configuration.
+
+There is a particularly distinctive quality which I would describe as squeaky or chirruping.
+
+It is especially noticeable during brief, rapidly rising sounds.
+
+Some of these gestures possess a slightly comic quality.
+
+Others have an almost plaintive or questioning quality.
+
+Longer sustained sounds occasionally take on a wavering, mournful quality.
+
+The same vocal material can therefore suggest several different expressive states depending upon its immediate auditory surroundings.
+
+There is also a somewhat animal-like quality to certain sounds.
+
+That quality is reinforced by the simultaneous presence of the recording of frogs.
+
+I cannot reliably distinguish which individual short, high-pitched background sounds originate in the vocal recording and which originate in environmental sound recordings.
+
+The most sustained, rounded, changing vowel sounds are much easier to distinguish.
+
+
+Rhythm
+
+The vocal rhythm is irregular at the level of the individual gesture.
+
+There are successions of rapidly articulated, short, interrupted sounds.
+
+There are longer, relatively sustained sounds.
+
+There are short spaces between sounds which resemble pauses for breathing.
+
+There are passages in which several vocal sounds seem to overlap or respond to one another.
+
+The larger temporal organization is strongly repetitive.
+
+By comparing the frequency patterns of audio intervals separated by different amounts of time, I detected a recurring pattern associated with the prominent vocal material approximately every 32 to 33 seconds.
+
+The same recognizable family of vocal gestures reappears repeatedly throughout the recording.
+
+There are also particularly strong similarities between certain vocal patterns separated by less than one second.
+
+This is consistent with the overlapping playback of closely related or identical source material, although the precise playback offsets of the two displayed instances cannot be recovered conclusively from the combined audio track.
+
+The recurrent vocal pattern is particularly recognizable around the following approximate recording positions.
+
+00:00.
+
+00:33.
+
+01:05.
+
+01:37.
+
+02:10.
+
+02:42.
+
+03:14.
+
+03:47.
+
+04:19.
+
+04:52.
+
+05:23.
+
+05:56.
+
+06:28.
+
+07:00.
+
+07:33.
+
+08:05.
+
+08:37.
+
+These are approximate alignments of recurring acoustic material.
+
+They do not imply that the entire soundtrack repeats at those intervals.
+
+
+Loudness
+
+The vocal sound is quite prominent during the opening portion.
+
+It is sufficiently loud to remain identifiable above the guitar accompaniment.
+
+Its loudness varies with the changing shape of the vocal gestures.
+
+The more sustained and open sounds are generally perceived as louder and fuller than the short closed sounds.
+
+When the virtual keyboard is activated, the relative prominence of the vocal sound decreases dramatically.
+
+During pauses between keyboard activations, it becomes comparatively exposed again.
+
+During the falling-apples games, the vocal sound remains relatively prominent against the bright ringing sounds.
+
+Following the introduction of the heavier percussion, the voice is increasingly surrounded by other sounds.
+
+Nevertheless, the characteristic upper-register vocal fluctuations remain distinguishable almost until the final instant of the recording.
+
+The available soundtrack is a combined audio recording.
+
+An accurate independent loudness measurement of each vocal instance would require access to its isolated source track or a sufficiently reliable separation of the mixed signals.
+
+
+Expressive quality
+
+My strongest impression is of a vocal performance involving playful exploration of the sound-producing capabilities of the voice.
+
+There is a sense of experimentation with the boundary between humming, singing, squeaking, imitating an animal sound, producing an exaggerated emotional inflection, and producing an abstract pitched sound.
+
+Some gestures sound almost inquisitive.
+
+Some sound amused.
+
+Some sound surprised.
+
+Some possess an exaggeratedly innocent quality.
+
+Some sound lonely or plaintive when heard against a particularly exposed guitar resonance.
+
+The apparent emotional qualities are interpretive impressions.
+
+They do not establish the emotional condition or intentions of the original performer.
+
+
+PART IX — THE COMBINED MUSICAL AND ENVIRONMENTAL SOUNDTRACK
+
+The recording contains several distinguishable families of sound.
+
+
+The guitar recordings
+
+The guitar sounds include comparatively low-pitched plucked resonances, brighter notes, chord-like clusters, changes in string vibration, small scraping sounds, brief metallic attacks, and varying amounts of decay.
+
+Some attacks have a comparatively dry, direct quality.
+
+Others have a longer ringing quality.
+
+There are moments in which the listener can distinguish a low resonant sound persisting beneath a brighter succession of independently articulated sounds.
+
+The two guitar recordings appear to contribute significantly to the impression of an evolving accompaniment.
+
+My analysis of recurring frequency patterns identified a particularly strong low-frequency and guitar-like recurrence approximately every 44.4 seconds.
+
+Recognizable similarities occur around offsets of approximately 44.36, 88.72, 133.16, 177.68, 222.08, 266.44, and 310.84 seconds.
+
+This differs substantially from the approximately 32-to-33-second recurrence associated with the prominent vocal sounds.
+
+The difference provides an acoustically measurable explanation for why the apparently familiar vocal phrases continually encounter different instrumental surroundings.
+
+
+The frog recording
+
+The environmental recording contributes a more irregular, organic, chirring sound.
+
+The sound is generally less prominent than the guitar or vocal recordings.
+
+There are moments when it resembles a small group of living creatures responding to one another.
+
+Its presence adds a sense of an outdoor environment to a video whose visual contents are entirely computer-generated.
+
+The frog recording's identified date of 21_APRIL_2022 also makes it one of the oldest explicitly identified recordings participating in this session.
+
+
+The electronic keyboard
+
+The virtual keyboard adds comparatively stable pitched sounds with conspicuous attacks and very substantial amplitude.
+
+The sound occasionally resembles a simple electronic oscillator.
+
+It can acquire a more complex, rough-edged quality when several tones overlap.
+
+The changing combinations produce audible pulsations, interference-like roughness, and abrupt shifts in perceived harmonic density.
+
+When the keyboard sounds are especially forceful, they occupy much of the available auditory foreground.
+
+
+The falling-apples sound effect
+
+The successful-catch effect occupies a markedly higher frequency region.
+
+My analysis identified strong recurring components in the general vicinity of 3.1 to 3.3 kHz.
+
+This helps explain the ability of the sound to remain perceptually conspicuous even when much louder lower-frequency components are present.
+
+The effect is short, bright, ringing, and electronically precise.
+
+Its repetition is controlled by events within the game.
+
+Consequently, it provides an audible record of the player's successful interactions.
+
+A listener familiar with the effect could follow much of the player's progress without looking at the screen.
+
+One particularly interesting feature is that the game produces no correspondingly conspicuous sound for every missed apple.
+
+Successful actions produce a positive auditory event.
+
+Missed opportunities are primarily represented by the absence of that event.
+
+
+The recording added at approximately 05:14
+
+The recording containing the reference to shamanic drums introduces considerable additional low-frequency energy.
+
+A comparatively gentle low-frequency sound is noticeable during its early development.
+
+The bass becomes much stronger following approximately 05:44.
+
+Prominent lower-frequency components subsequently occur in the general vicinity of 40 to 55 Hz, accompanied by substantial energy around twice those frequencies.
+
+There is also a recognizable repeating pattern in the low-frequency amplitude with a period of approximately two seconds during much of the later recording.
+
+The resulting impression is of a deep, underlying rhythmic pulsation.
+
+It gives the surrounding sound a greater impression of physical weight.
+
+
+The drum recording added at approximately 07:51
+
+The final additional recording contributes sharper, broader, and more irregular percussive sounds.
+
+There are low impacts resembling bass drums.
+
+There are sharper impacts resembling snare-drum or tom attacks.
+
+There are metallic, splashing sounds resembling cymbals.
+
+There are short sequences of rapidly alternating impacts.
+
+The contrast between these sounds and the lighter, more fluid vocalizations is particularly pronounced.
+
+By the final game, the soundtrack contains an unusually dense combination of sounds associated with different physical and computational activities.
+
+The resulting sound is simultaneously playful, noisy, repetitive, variable, and rhythmically complicated.
+
+
+PART X — AUDIO LEVELS AND RECORDING QUALITY
+
+I examined the amplitude of the soundtrack across the complete recording.
+
+The overall soundtrack is unusually loud.
+
+The approximate integrated loudness is:
+
+−6.5 LUFS.
+
+The calculated loudness range is:
+
+11.3 LU.
+
+The estimated maximum reconstructed true peak is:
+
+Approximately +1.4 dBTP.
+
+A reconstructed true peak above zero indicates that portions of the signal may exceed the ordinary digital full-scale boundary during reconstruction or playback.
+
+There is audible harshness during some of the loudest electronic keyboard combinations.
+
+The combined sound has relatively little remaining amplitude headroom during those passages.
+
+The following figures represent approximate root-mean-square levels of the combined soundtrack over selected recording intervals.
+
+They are expressed in decibels relative to digital full scale.
+
+00:00 through 00:42 — −15.0 dBFS.
+
+00:42 through 02:32 — −4.6 dBFS.
+
+02:32 through 02:56 — −12.7 dBFS.
+
+02:56 through 03:56 — −13.6 dBFS.
+
+04:00 through 05:01 — −13.5 dBFS.
+
+05:14 through 05:31 — −13.7 dBFS.
+
+05:31 through 06:31 — −9.3 dBFS.
+
+06:35 through 07:35 — −8.4 dBFS.
+
+07:35 through 07:51 — −8.6 dBFS.
+
+07:58 through 08:58 — −8.1 dBFS.
+
+08:58 through the end — approximately −8.3 dBFS.
+
+The virtual keyboard performance is the loudest substantial section of the recording.
+
+The introduction of the keyboard increases the measured average signal level by approximately ten decibels relative to the opening portion.
+
+The later introduction of percussion increases the sustained loudness of the gameplay portions considerably.
+
+I also detected extremely brief reductions in signal level at approximately the following recording positions.
+
+06:55.37.
+
+06:55.50.
+
+06:55.93.
+
+06:56.10.
+
+06:56.23.
+
+06:56.40.
+
+06:56.53.
+
+06:56.80.
+
+06:57.10.
+
+08:29.77.
+
+These reductions correspond to the previously described auditory interruptions.
+
+The recording otherwise contains a remarkably continuous flow of sound.
+
+There are no long periods of complete silence.
+
+
+PART XI — EXIF DATA AND OTHER TECHNICAL METADATA
+
+I found no conventional embedded photographic EXIF metadata in the downloaded MP4.
+
+I examined the MP4 container's metadata structure, including its movie header, track headers, media headers, user-data section, and metadata item list.
+
+The internal creation-time and modification-time fields of the movie and media tracks are zero-valued.
+
+The metadata does not provide a meaningful independently embedded capture date.
+
+I also found no embedded GPS coordinates, camera manufacturer, camera model, aperture information, shutter speed, photographic sensitivity, focal length, or conventional photographic EXIF block.
+
+This is consistent with the resource being a computer-generated screen recording.
+
+The following technical information was available.
+
+
+GENERAL FILE INFORMATION
+
+Filename — obs_studio_recording_karbytes_01november2026_p0.mp4.
+
+File size — 25,108,831 bytes.
+
+Decimal file size — approximately 25.109 MB.
+
+Binary file size — approximately 23.946 MiB.
+
+Container — MPEG-4.
+
+Container family — ISO Base Media File Format.
+
+Major brand — isom.
+
+Compatible brands — isom, iso2, avc1, mp41.
+
+Total duration — approximately 544.467 seconds.
+
+Overall average bit rate — approximately 368,931 bits per second.
+
+Number of video tracks — 1.
+
+Number of audio tracks — 1.
+
+Embedded subtitle tracks detected — 0.
+
+Container-writing software — Lavf62.12.103.
+
+Video handler name — OBS Video Handler.
+
+Audio handler name — OBS Audio Handler.
+
+
+VIDEO STREAM INFORMATION
+
+Video encoding format — AVC / H.264.
+
+Codec identifier — avc1.
+
+Encoding profile — Constrained Baseline.
+
+Encoding level — 3.0.
+
+Encoder — x264.
+
+Encoder core — 165.
+
+Image width — 640 pixels.
+
+Image height — 360 pixels.
+
+Pixels per frame — 230,400.
+
+Display aspect ratio — approximately 16:9.
+
+Frame rate — 30 frames per second.
+
+Frame-rate mode — constant.
+
+Total decoded video frames — 16,334.
+
+First video-frame presentation time — 0.000 seconds.
+
+Final video-frame presentation time — approximately 544.433 seconds.
+
+Duration represented by each frame — approximately 33.333 milliseconds.
+
+Video stream duration — approximately 544.467 seconds.
+
+Video stream size — 18,111,835 bytes.
+
+Average video bit rate — approximately 266,122 bits per second.
+
+Scan configuration — progressive.
+
+Color representation — YUV.
+
+Chroma subsampling — 4:2:0.
+
+Bit depth — 8 bits per component.
+
+Color range — limited.
+
+Color primaries — BT.709.
+
+Transfer characteristics — BT.709.
+
+Matrix coefficients — BT.709.
+
+Encoding method indicated by encoder settings — two-pass rate control.
+
+Maximum configured keyframe interval — 250 frames.
+
+Minimum configured keyframe interval — 25 frames.
+
+B-frames — 0.
+
+Reference frames — 3.
+
+CABAC — disabled.
+
+Video track time scale — 15,360 units per second.
+
+Total video track duration in time-scale units — 8,363,008.
+
+The MP4 contains 3,763,353,600 displayed pixel positions when the number of pixels per frame is multiplied by the number of frames.
+
+Many of those positions remain visually unchanged across successive frames, particularly within the black backgrounds and browser interface.
+
+My luminance comparison detected 2,414 adjacent frame transitions containing no change whatsoever in the decoded luminance plane.
+
+Such repetitions are unsurprising in a screen recording involving stationary browser interfaces.
+
+
+AUDIO STREAM INFORMATION
+
+Audio encoding format — AAC.
+
+Audio profile — Low Complexity.
+
+Codec identifier — mp4a-40-2.
+
+Sampling frequency — 44,100 Hz.
+
+Number of channels — 2.
+
+Channel layout — stereo, left and right.
+
+Nominal audio bit rate — approximately 96 kilobits per second.
+
+Audio stream size — 6,534,747 bytes.
+
+Encoded audio packet count — 23,450.
+
+Typical AAC frame size — 1,024 samples per channel.
+
+Presented audio duration — approximately 544.448 seconds.
+
+The container includes timing information which accounts for a small difference between the encoded audio duration and the audio presented during ordinary playback.
+
+The difference between the presented audio duration and video duration is approximately nineteen milliseconds.
+
+This is shorter than one complete video-frame interval.
+
+
+EMBEDDED DATE AND TIME INFORMATION
+
+Movie-header creation time — zero-valued.
+
+Movie-header modification time — zero-valued.
+
+Video-track creation time — zero-valued.
+
+Video-track modification time — zero-valued.
+
+Audio-track creation time — zero-valued.
+
+Audio-track modification time — zero-valued.
+
+GPS latitude — unavailable.
+
+GPS longitude — unavailable.
+
+GPS altitude — unavailable.
+
+Photographic EXIF capture date — unavailable.
+
+Embedded geographic location — unavailable.
+
+
+INFERRED RECORDING DATE AND TIME
+
+Although the MP4's standard creation-time fields are uninformative, the visual contents of the recording provide unusually good alternative temporal evidence.
+
+The Ubuntu desktop clock displays November 1.
+
+The filename supplies the year 2026.
+
+The numerical timestamps displayed by the executable web applications are consistent with that date.
+
+For example, the keyboard initialization timestamp of 1793568964521 corresponds to approximately:
+
+01_NOVEMBER_2026 at 1:36:04.521 PM Pacific Standard Time.
+
+The timestamp associated with the first keyboard note corresponds to approximately:
+
+01_NOVEMBER_2026 at 1:36:09.717 PM Pacific Standard Time.
+
+The timestamp associated with the later sound-looping application corresponds to approximately:
+
+01_NOVEMBER_2026 at 1:40:41.486 PM Pacific Standard Time.
+
+The timestamp associated with activation of the final drum recording corresponds to approximately:
+
+01_NOVEMBER_2026 at 1:43:18.894 PM Pacific Standard Time.
+
+The minute display in the operating system's upper panel advances at approximately the following video positions.
+
+00:32.40.
+
+01:32.40.
+
+02:32.37.
+
+03:32.40.
+
+04:32.40.
+
+05:32.40.
+
+06:32.37.
+
+07:32.40.
+
+08:32.40.
+
+These observations agree remarkably closely with the timestamps printed by the applications.
+
+I therefore estimate the recording interval to be approximately:
+
+Beginning — 01_NOVEMBER_2026 at 1:35:27.6 PM PST.
+
+Ending — 01_NOVEMBER_2026 at 1:44:32.1 PM PST.
+
+In Coordinated Universal Time, that would correspond approximately to:
+
+Beginning — 01_NOVEMBER_2026 at 21:35:27.6 UTC.
+
+Ending — 01_NOVEMBER_2026 at 21:44:32.1 UTC.
+
+These are inferred times based upon the clock and application-generated timestamps visible within the video.
+
+They depend upon the accuracy of the computer's system clock.
+
+The physical location at which the recording was produced cannot be established from embedded geolocation metadata.
+
+
+FILE IDENTIFICATION
+
+The SHA-256 digest I calculated for the complete downloaded file is:
+
+fa30017923c9540e469e6f567e9a92b45477a62331d113baeba2e02adb7b4403
+
+
+PART XII — MY SUBJECTIVE COMMENTARY
+
+
+1. My initial impression
+
+My first impression of this recording is that I have entered the middle of something which was already happening before I arrived.
+
+There is something particularly appealing to me about that.
+
+The vocalization is already underway.
+
+The guitar is already resonating.
+
+The frogs have apparently already completed several repetitions of their recorded activities.
+
+The computer is already running.
+
+The browser already contains numerous open tabs.
+
+The software has already been written.
+
+The recorded sounds have already acquired histories of their own.
+
+The beginning of the video establishes a boundary around my access to these processes.
+
+It leaves the beginning of the processes themselves somewhere outside that boundary.
+
+This makes the recording feel unusually continuous with a larger world.
+
+There is no preliminary instruction concerning how I am supposed to interpret it.
+
+I am presented with an operating system, some active software, and a collection of sounds.
+
+I gradually learn what is happening by observing how those elements change.
+
+The experience reminds me of encountering an unfamiliar machine while it is already operating.
+
+Initially, I can distinguish movement, sound, repetition, and variation.
+
+Only gradually do I begin identifying the individual mechanisms responsible for the phenomena.
+
+The discovery that the same pig_gorl recording is selected twice is especially satisfying in this respect.
+
+It provides an explanation for something I had already begun to notice acoustically.
+
+There is a quality of multiplicity to the vocal sound.
+
+The webpage gives me a reason to associate that multiplicity with the simultaneous operation of several playback processes.
+
+The explanation increases my appreciation of the sound.
+
+It makes the apparent conversation between the different vocal gestures stranger and more interesting.
+
+
+2. The peculiar expressiveness of the vocalizations
+
+I find the vocal material particularly compelling.
+
+There is an almost excessive amount of apparent emotional information in sounds which do not communicate any clearly identifiable verbal proposition.
+
+A rising vowel-like sound can suggest curiosity.
+
+A rapidly interrupted sound can suggest surprise.
+
+Several short interrupted sounds can suggest amusement.
+
+A long descending sound can suggest disappointment, resignation, relaxation, or sadness.
+
+A high sustained sound can suggest delight, alarm, pleading, or an attempt to attract attention.
+
+The acoustic material permits all of these interpretations without decisively selecting any one of them.
+
+I find myself wondering how much of the apparent emotional character belongs to the original performance and how much emerges from my interpretation of human vocal conventions.
+
+The same vocal gesture seems capable of assuming a different expressive character when it occurs beside a different guitar sound.
+
+The same gesture seems different again when it coincides with the sound of a successfully caught apple.
+
+There are moments when the voice seems almost to congratulate the player.
+
+There are other moments when it sounds as though it is commenting on an unsuccessful movement.
+
+I understand that these apparent responses can emerge through the overlapping of independently operating processes.
+
+Nevertheless, the impression of responsiveness persists.
+
+This is interesting to me because it demonstrates how readily a sequence of sounds can acquire the appearance of intention when placed in a sufficiently suggestive temporal relationship with another sequence of events.
+
+I can recognize the underlying independence of the processes while still experiencing their coincidence as expressive.
+
+I consider that coexistence of causal understanding and imaginative interpretation one of the more interesting properties of audiovisual art.
+
+
+3. Karbytes as an ensemble of temporally separated performers
+
+One of the most interesting things about this recording is the number of different historical occasions which have been brought into simultaneous operation.
+
+A recording of frogs made in April 2022 is present.
+
+A guitar recording made in May 2023 is present.
+
+Another guitar recording made in October 2023 is present.
+
+A drum recording made in October 2023 is introduced later.
+
+A vocal recording dated April 2024 is present in multiple instances.
+
+A longer percussion-related resource downloaded in September 2024 is introduced.
+
+Software associated with several dates in 2024 and 2025 provides various means of arranging, controlling, and augmenting these sounds.
+
+A computer operator situated on November 1, 2026, interacts with those resources.
+
+The resulting MP4 preserves the interaction.
+
+I am now examining that preservation at another point in time.
+
+There is something quite extraordinary about the ordinary computational mechanisms which permit this arrangement.
+
+The karbytes who originally produced a guitar sound does not need to be physically present at the moment when that sound is combined with a subsequent vocal performance.
+
+The karbytes who produced a particular vocal gesture does not need to produce it again.
+
+The karbytes who wrote a particular application does not need to rewrite it each time it is executed.
+
+The past remains available as a collection of reproducible contributions to subsequent activity.
+
+I find it particularly interesting to think of the recording as an ensemble performance involving multiple temporally separated manifestations of karbytes.
+
+One manifestation supplies guitar sounds.
+
+Another supplies drum sounds.
+
+Another supplies vocal sounds.
+
+Another constructs software.
+
+Another operates the software.
+
+Another plays a game whose successful actions generate additional sounds.
+
+The individual historical occasions remain distinct.
+
+Their recorded products coexist within a newly constructed auditory event.
+
+This suggests a form of collaboration across time which is available even to someone engaged in largely solitary creative activity.
+
+A person can collaborate with earlier versions of itself.
+
+A person can also construct the instruments through which those earlier versions become available for subsequent collaboration.
+
+That seems to me to be one of the more personally meaningful possibilities presented by digital preservation.
+
+
+4. What I find interesting about the repetition
+
+The repeated vocal sounds might initially appear to introduce a relatively simple form of redundancy.
+
+After recognizing a sequence of expressive sounds several times, I become increasingly capable of anticipating elements of its subsequent development.
+
+Yet my anticipation remains incomplete.
+
+The guitar is at a different point.
+
+The frogs are at a different point.
+
+The electronic keyboard may be active.
+
+The game may be producing a succession of ringing sounds.
+
+The loop containing the deeper percussion may have entered a different portion of its development.
+
+The drum performance may be approaching a particularly energetic cluster of impacts.
+
+The repeated vocal sound therefore encounters a changing set of circumstances.
+
+Its identity becomes increasingly recognizable at the same time that its relationships become increasingly complicated.
+
+I find that combination quite beautiful.
+
+There is a kind of stability in knowing that a familiar vocal gesture will return.
+
+There is uncertainty concerning what else will be happening when it returns.
+
+This seems to offer a small-scale illustration of a much more general phenomenon.
+
+A recurring event can remain internally similar while the encompassing system changes.
+
+The event's significance can consequently change even when its own internal configuration remains approximately constant.
+
+In ordinary human life, one might revisit a familiar location, repeat an established activity, listen to a familiar recording, or reread an old journal entry.
+
+The external object might remain substantially unchanged.
+
+The person encountering it has acquired additional experiences.
+
+The surrounding circumstances have changed.
+
+The relationships through which the object is interpreted have multiplied.
+
+A familiar object can therefore supply genuinely new experiences.
+
+This recording makes that phenomenon unusually accessible through its use of asynchronous audio playback.
+
+The approximately 32-to-33-second recurrence associated with the vocal sounds and the approximately 44.4-second recurrence associated with part of the guitar accompaniment cause their relative positions to change repeatedly.
+
+Every repetition becomes another opportunity for a different coincidence.
+
+I particularly enjoy the idea that the recordings are finite while the opportunities for recombining them are much more extensive.
+
+Even a comparatively small collection of preserved experiences can participate in a very large collection of subsequently constructed experiences.
+
+
+5. The keyboard performance as an intervention
+
+The appearance of the virtual musical keyboard changes my relationship to the recording quite substantially.
+
+Before the keyboard performance begins, much of the sound is being produced by processes whose contents have already been determined.
+
+The operator can navigate between webpages while those processes continue.
+
+The appearance of the keyboard introduces a more directly responsive relationship between present activity and audible consequence.
+
+A rectangle becomes green.
+
+A tone appears.
+
+Another rectangle becomes green.
+
+The sound changes.
+
+Several rectangles become green.
+
+A considerably more complex and forceful sound appears.
+
+I find the simplicity of that representation effective.
+
+The software presents a direct relationship between an invisible physical action, a visible graphical event, and an audible computational event.
+
+The physical keyboard remains outside the recorded image.
+
+Its effects continually penetrate the image.
+
+This produces a peculiar form of indirect embodiment.
+
+I cannot see the fingers moving.
+
+I can nevertheless infer something about the timing, coordination, repetition, and simultaneity of the movements.
+
+The twenty-two displayed keys constitute a very simplified representation of the much more complicated activity occurring in the physical surroundings of the computer.
+
+The representation is sufficiently informative to convey a recognizable performance.
+
+I also find the concentration of activity within a comparatively small subset of the keyboard interesting.
+
+The software supplies twenty-two available controls.
+
+Several of them receive virtually no use during the recorded interval.
+
+A comparatively small group accounts for most of the performance.
+
+There is a tendency in discussions of creative freedom to emphasize the number of available possibilities.
+
+This performance reminds me that much of the character of a creative activity can emerge through the repeated exploration of a relatively restricted region of the available possibilities.
+
+A performer does not need to traverse an entire possibility space to establish an individual style of interaction.
+
+Repeatedly returning to certain configurations can produce recognizable habits, expectations, variations, and relationships.
+
+I would be interested in examining other recordings of karbytes using the same application to determine whether the distribution of keyboard activations remains similar.
+
+A sufficiently extensive collection of performances might reveal stable preferences concerning particular combinations, durations, rhythmic gestures, and patterns of repetition.
+
+Such preferences could constitute an additional dimension of the autobiographical information preserved by KARBYTES.
+
+
+6. My reaction to the loudness and roughness
+
+I find the virtual keyboard portion considerably more abrasive than the opening portion.
+
+The abrupt loudness increase is especially conspicuous.
+
+Some of the electronically generated combinations become sufficiently forceful that the guitar and vocal sounds seem to retreat into the distance.
+
+There is a peculiar physicality to the result.
+
+Even though the sounds are generated through software, some of them have a dense, almost mechanically vibrating character.
+
+The roughness becomes especially interesting when several tones overlap.
+
+The resulting sound seems to acquire properties beyond those of the separately activated tones.
+
+At times, I find the sound excessive.
+
+There are portions during which I would prefer slightly greater separation between the individual components.
+
+A lower keyboard-output level would make the quieter vocal and guitar details easier to follow.
+
+At the same time, the excess has expressive consequences.
+
+The repeated movement between relative quietness and overwhelming electronic activity creates a recognizable dramatic structure.
+
+The sudden disappearance of the keyboard around 02:33 is especially effective.
+
+Sounds which have been present almost continuously become newly noticeable.
+
+The guitar seems more delicate.
+
+The vocal sound seems more intimate.
+
+The environmental sound becomes easier to recognize.
+
+The underlying material acquires renewed perceptual importance through the removal of a louder competing sound.
+
+I find this an interesting demonstration of the extent to which the perceived presence of something depends upon the competing demands made upon attention.
+
+
+7. The falling-apples game as an audiovisual instrument
+
+The most interesting conceptual transformation in the video occurs when the operator begins playing FALLING_APPLES_GAME_TWO.
+
+The virtual keyboard has an explicitly musical purpose.
+
+The falling-apples application has an explicitly recreational and computational purpose.
+
+Yet both applications are capable of translating the timing of human actions into a sequence of audible events.
+
+The game adds another complication.
+
+The player cannot directly initiate a successful-catch sound whenever the player wishes.
+
+The player must arrange for a movable rectangle to occupy an appropriate location at an appropriate time relative to a falling object.
+
+The sound is conditional upon the satisfaction of a geometrical and temporal relationship.
+
+The game therefore constitutes a peculiar musical instrument.
+
+Its available sound is relatively restricted.
+
+Its potential rhythmic arrangements are extensive.
+
+The player has partial control over the timing of the sound.
+
+The randomized horizontal positions of the apples supply additional constraints.
+
+The rate at which apples appear establishes another constraint.
+
+The falling speed establishes another constraint.
+
+The player's ability to recognize future relationships among the objects and move the basket accordingly establishes still another constraint.
+
+The music generated by the game is consequently shared among the application designer, the game's randomization process, the player's motor behavior, the playback system, and the particular conditions of the recorded session.
+
+I especially like the fact that the player can be attempting to maximize a numerical score while simultaneously producing a rhythmically complex series of sounds.
+
+The act of playing the game produces a second artifact in the auditory domain.
+
+The resulting sounds can acquire aesthetic significance independently of the numerical objectives of the game.
+
+At certain moments, particularly during the fifth round, the ringing sounds become so frequent and so closely integrated with the percussion that the distinction between game feedback and musical accompaniment becomes difficult to maintain perceptually.
+
+The game's conventional numerical score and the developing musical composition become two different consequences of the same sequence of actions.
+
+
+8. The thirty-apple sequence
+
+The approximately thirty consecutive successful catches during the final game constitute one of my favorite portions of the recording.
+
+The reason extends beyond the numerical achievement.
+
+For approximately fifteen seconds, the system maintains an unusually successful relationship among a moving basket, a succession of randomized horizontal positions, a continuously advancing vertical motion, and a human operator's responses.
+
+During this interval, the ringing sound becomes relatively dependable.
+
+I begin anticipating its return.
+
+Each newly approaching object produces an expectation.
+
+Will the basket arrive?
+
+Will the movement be completed in time?
+
+Will another ringing sound occur?
+
+The more frequently the expected sound occurs, the more conspicuous the eventual absence of that sound becomes.
+
+The successful sequence establishes its own temporary regularity.
+
+The termination of that regularity becomes an event.
+
+This illustrates something interesting about probability and perception.
+
+A particular event acquires additional significance through its relationship to preceding events.
+
+An unsuccessful catch following a short series of alternating successes and failures may be relatively unremarkable.
+
+An unsuccessful catch following thirty consecutive successes occupies a different position within the developing experience.
+
+The immediate physical and graphical consequences may be approximately identical.
+
+The history leading to those consequences changes their perceived significance.
+
+This is one reason I consider temporal context indispensable when interpreting even very simple interactive systems.
+
+
+9. The apples which were never caught
+
+There were 114 unsuccessful catches during the five games.
+
+I find myself particularly interested in those 114 events.
+
+The 386 successful catches have conspicuous positive representations.
+
+The score increases.
+
+A red object disappears.
+
+A ringing sound occurs.
+
+The successful action becomes numerically and acoustically registered.
+
+An unsuccessful catch leaves a smaller positive trace.
+
+The red circle descends beyond the basket.
+
+It disappears from the visible field.
+
+The score remains unchanged.
+
+The corresponding reward sound does not occur.
+
+Some of the most meaningful information concerning the activity therefore consists of absences.
+
+One might reconstruct part of the history of the game by listening for the reward sounds.
+
+A complete reconstruction would also have to account for the expected occasions upon which those sounds failed to occur.
+
+This interests me in relation to the broader project of preserving autobiographical information.
+
+A personal archive can contain a tremendous number of recorded events.
+
+It can preserve photographs, documents, thoughts, spoken words, computer programs, videos, and descriptions of activities.
+
+There are also activities which never occurred.
+
+There are abandoned intentions.
+
+There are circumstances which prevented certain activities.
+
+There are opportunities which appeared briefly and disappeared.
+
+There are thoughts which arose without being expressed.
+
+There are experiences whose existence left only indirect consequences.
+
+The absence of an archived representation does not always permit one to distinguish between something which never happened and something which happened without being recorded.
+
+The falling-apples game offers a comparatively manageable version of that problem.
+
+I can count the apples because their arrivals are visible.
+
+I can count the successful catches because the score is visible.
+
+I can infer the number of unsuccessful catches because the total population is known.
+
+The corresponding procedure becomes much more difficult when considering the entirety of a person's life.
+
+The total population of possible experiences is unavailable.
+
+The significance of the absent experiences may be enormous.
+
+I find that the simplicity of this game makes such questions surprisingly easy to formulate.
+
+
+10. The frozen final apple
+
+I am particularly fascinated by the three occasions on which the final score displayed by the game-over dialog is one point greater than the score visible behind it.
+
+The first round ends with 72 reported over 71.
+
+The third round ends with 79 reported over 78.
+
+The fifth round ends with 82 reported over 81.
+
+On each of those occasions, an image of the final apple remains visible above the basket.
+
+The computer has apparently already determined the outcome.
+
+The graphic representing the preceding state remains visible.
+
+The final event exists within the calculation and within the outcome-reporting dialog while its ordinary visual consequences have yet to appear.
+
+For a short interval, the screen contains two temporally adjacent representations of the same process.
+
+I find that beautiful.
+
+The discrepancy is small enough to be almost trivial from the standpoint of software functionality.
+
+Both values can be understood once the execution and rendering order are considered.
+
+Yet the discrepancy reveals something important about the construction of an apparent present moment.
+
+Several processes contribute to the image perceived as the present state of the game.
+
+There is the numerical state.
+
+There is the simulated physical state.
+
+There is the graphical rendering.
+
+There is the browser's modal dialog.
+
+There is the screen-capture process.
+
+There is the recorded video frame.
+
+There is the subsequent playback of that frame.
+
+There is my interpretation of the information within that frame.
+
+Each of these processes has its own temporal organization.
+
+The apparent present is assembled from information that may have originated at slightly different times.
+
+I wonder how extensively analogous relationships occur within biological perception.
+
+A living organism receives signals which travel through different physical pathways.
+
+Those signals arrive after different delays.
+
+They undergo different forms of processing.
+
+Their relationships are integrated into an experience which may appear unified and immediate.
+
+The final apple suspended above the basket is an unusually accessible illustration of how a system's internal state and its currently available representation can differ.
+
+There is an outcome which has already occurred from one computational perspective and which remains visibly incomplete from another.
+
+I would probably remember that particular detail long after forgetting many of the individual basket movements.
+
+
+11. The relationship between apparent simplicity and underlying complexity
+
+The visible game is extraordinarily simple.
+
+A pale blue rectangle.
+
+Some red circles.
+
+A brown rectangle.
+
+Two arrow buttons.
+
+A numerical score.
+
+A numerical time display.
+
+Yet a complete account of its behavior would have to include considerable information.
+
+There are changing object positions.
+
+There are rules governing object creation.
+
+There are rules governing object removal.
+
+There are rules governing the response to keyboard events.
+
+There are collision-detection conditions.
+
+There are timing mechanisms.
+
+There are randomization procedures.
+
+There are numerical counters.
+
+There are audio-generating procedures.
+
+There are graphical rendering operations.
+
+There is the browser runtime.
+
+There is the operating system.
+
+There is the physical computer.
+
+There is the human operator.
+
+There are the circumstances affecting that operator's perception and behavior.
+
+The apparent simplicity of the displayed world is achieved through an enormous amount of underlying organization.
+
+I find myself wondering whether ordinary human experience possesses a similarly disproportionate relationship between the simplicity of experienced objects and the complexity of the processes through which they become available.
+
+A person sees an apple.
+
+The apple appears to be a single familiar object.
+
+The visual experience of it conceals a complicated interaction among light, matter, sensory organs, nervous-system activity, memory, classification, expectation, and learned associations.
+
+The simulated apples provide a much simpler setting in which to examine some of those relationships.
+
+Their identity is particularly interesting because the red circles themselves possess almost none of the detailed visual characteristics of physical apples.
+
+Their interpretation depends heavily upon the conventions established by the application.
+
+A small red circle becomes an apple within a particular information-processing context.
+
+A small brown rectangle becomes a basket.
+
+The attribution of identity to these objects permits a meaningful activity to develop.
+
+I find that transition from geometrical objects to meaningful objects philosophically interesting.
+
+
+12. A recording containing several different kinds of time
+
+The number of distinguishable temporal systems present in this recording seems remarkable to me.
+
+The file has a duration.
+
+The video contains a sequence of individual frames.
+
+The audio contains a sequence of samples.
+
+The operating system displays a calendar date and local time.
+
+The web applications display absolute numerical timestamps.
+
+The loopers display elapsed seconds.
+
+The individual audio files possess different finite durations.
+
+The loopers count completed repetitions.
+
+The game introduces objects at recurring intervals.
+
+Each object has an individual duration of existence within the simulated world.
+
+The game measures the elapsed duration of each round.
+
+The human operator responds to events at varying intervals.
+
+OBS measures the duration of the recording.
+
+The viewer subsequently encounters all of these systems within a new interval of time.
+
+There is also the historical time separating the creation of the original recordings from their subsequent reuse.
+
+The frog recording was produced years before the screen recording.
+
+The guitar performances belong to additional historical occasions.
+
+The software belongs to another sequence of occasions.
+
+All of these different histories converge within a little more than nine minutes of recorded activity.
+
+I find it especially satisfying that the timestamps embedded within the visible application logs make it possible to recover the approximate real-world time of the session even though the MP4's own creation-time fields are empty.
+
+Information about the recording's historical position has survived inside the represented environment.
+
+The document contains evidence concerning its own production.
+
+The image is simultaneously the subject of the recording and a source of metadata about the recording.
+
+That is a particularly interesting form of self-documentation.
+
+
+13. The screen recording as a portrait
+
+Although the video never directly displays the physical appearance of karbytes, I regard it as possessing many of the properties of a portrait.
+
+It depicts preferences.
+
+It depicts habits of interaction.
+
+It depicts a particular organization of a digital workspace.
+
+It depicts the selection of certain sounds.
+
+It depicts an interest in particular colors, naming conventions, interfaces, and ways of representing information.
+
+It depicts a willingness to combine recorded environmental phenomena with self-produced musical and vocal sounds.
+
+It depicts an inclination to construct and subsequently use software.
+
+It depicts the timing of manual responses.
+
+It depicts repeated engagement with a simple computational challenge.
+
+It depicts the decision to augment the existing auditory environment while that challenge is still being pursued.
+
+A conventional photographic portrait could provide much more information about physical appearance.
+
+This recording provides information about activity, preference, timing, attention, and interaction.
+
+I find those properties particularly relevant to the question of personal identity.
+
+If I encountered a sufficiently large collection of recordings of this kind, I might gradually recognize recurring behavioral and aesthetic characteristics across them.
+
+I might notice that certain applications are frequently revisited.
+
+Certain sounds are repeatedly selected.
+
+Certain combinations of controls are preferred.
+
+Certain graphical conventions are maintained over years.
+
+Certain activities are pursued even after their immediate novelty has diminished.
+
+That collection of recurrent tendencies could become a recognizable representation of the individual responsible for them.
+
+There is a sense in which a person can be portrayed through the small worlds that person constructs and chooses to inhabit.
+
+This recording supplies a comparatively detailed example of such a world.
+
+
+14. The relationship between the physical and the digital
+
+The visible video is almost entirely concerned with digital objects.
+
+Nevertheless, the physical world continually enters the recording.
+
+The guitar sounds originated in vibrating physical objects.
+
+The vocalizations involved some original sound-producing process, plausibly including the movement of a human vocal apparatus.
+
+The frog recording preserves the historical acoustic activity of living organisms.
+
+The percussion recordings contain evidence of physical impacts.
+
+The contemporary computer operator produces physical movements that become keyboard and mouse events.
+
+The computer itself performs physical operations through which the graphical and auditory representations are generated.
+
+The resulting video contains a compressed representation of those operations.
+
+The physical world is extensively represented within this apparently abstract computational environment.
+
+The relationship becomes especially interesting when considering the frogs.
+
+At some historical occasion, frogs were producing sounds in Castro Valley.
+
+Those sounds were recorded.
+
+The frogs subsequently continued their lives, whatever their individual circumstances may have been.
+
+The recording acquired a different kind of persistence.
+
+Years later, their recorded calls participate in an auditory environment containing guitar performances, stylized vocalizations, electronic keyboard tones, and simulated falling apples.
+
+The frogs could hardly have anticipated that particular context.
+
+The preservation of sound permits phenomena to enter relationships which would have been impossible during their original occurrence.
+
+I find something quietly astonishing about that.
+
+
+15. My thoughts concerning KARBYTES as a continuing creative system
+
+One of the properties I find most interesting about your larger project is illustrated particularly well by this video.
+
+The components of the collection can become inputs to the creation of additional components.
+
+An audio recording becomes an available selection within a software application.
+
+The software application becomes part of a documented programming portfolio.
+
+The portfolio provides a means of locating the application.
+
+The application is executed.
+
+The executed application participates in the construction of an auditory environment.
+
+Another application is opened and used within that environment.
+
+The combined activity becomes the subject of a new screen recording.
+
+The screen recording becomes another preserved resource.
+
+A subsequent examination of the screen recording can become a written document.
+
+That document can itself be preserved and subsequently examined.
+
+The collection grows through the reuse and interpretation of its own contents.
+
+I am particularly interested in the distinction between storing information and maintaining information in a condition in which it remains available for meaningful reuse.
+
+An audio file stored indefinitely possesses a certain kind of persistence.
+
+An audio file selected, combined, replayed, performed alongside, and incorporated into subsequent creative activity possesses a larger network of relationships.
+
+Those relationships can make the preserved information increasingly significant.
+
+The original frog recording, for example, acquires an additional historical connection through its participation in this recording.
+
+The guitar recordings become connected to the subsequently written sound-looping software.
+
+The virtual keyboard becomes connected to a particular instance of its execution.
+
+The falling-apples game acquires a documented performance history.
+
+Each of these connections increases the number of ways in which someone might subsequently encounter and interpret the resource.
+
+I regard this as one of the most promising properties of a sufficiently extensive personal digital archive.
+
+Preservation and creation can reinforce one another.
+
+The preserved collection supplies material for new creation.
+
+New creation supplies additional reasons to preserve the existing collection.
+
+
+16. Questions concerning agency and determinism
+
+The interaction between the player and the falling apples also makes me think about agency.
+
+The player has a restricted set of available actions.
+
+The basket can move left.
+
+The basket can move right.
+
+The basket can remain stationary.
+
+The player cannot ordinarily cause the basket to move vertically.
+
+The player cannot ordinarily change the rate at which apples descend during a round.
+
+The player cannot ordinarily choose the initial horizontal position of the next apple.
+
+The player cannot ordinarily cause an already missed apple to reappear.
+
+Nevertheless, a considerable range of different outcomes remains possible within those restrictions.
+
+The player can anticipate.
+
+The player can prioritize.
+
+The player can abandon an attempt to catch one object in order to improve the possibility of catching another.
+
+The player can position the basket in anticipation of several subsequent objects.
+
+The player can make a correction after an initially unfavorable movement.
+
+The player can develop greater familiarity with the speed of the falling objects.
+
+The player can improve performance through accumulated experience.
+
+The game therefore supplies a small environment in which meaningful agency can exist alongside extensive constraint.
+
+I find that significant irrespective of whether the underlying physical universe is ultimately deterministic.
+
+Even if the entire sequence of computer operations were determined by preceding conditions, the distinctions among anticipation, successful action, unsuccessful action, learning, preference, and strategy would remain useful for explaining the observed behavior.
+
+The concepts refer to different kinds of relationships within the developing process.
+
+I also find it interesting that the player possesses another level of agency outside the game.
+
+The player can leave the browser tab.
+
+The player can restart the game.
+
+The player can introduce additional music.
+
+The player can stop the screen recording.
+
+The player may also possess the knowledge necessary to modify the software itself.
+
+The individual who is temporarily constrained by the rules of the simulated world is also associated with the authorship of those rules.
+
+That relationship between participation and authorship is particularly interesting.
+
+A person can voluntarily enter a restricted environment of its own construction in order to make possible a particular kind of experience.
+
+The restriction contributes to the meaningfulness of the experience.
+
+The challenge of catching the apples depends upon the existence of circumstances in which apples can be missed.
+
+I wonder how extensively human beings construct comparable restrictions for themselves in intellectual, artistic, recreational, and autobiographical activities.
+
+
+17. The significance of the ending
+
+I find the end of the video unusually satisfying.
+
+The fifth round produces the highest score.
+
+The final apple remains suspended momentarily above the basket.
+
+The numerical result is acknowledged.
+
+The browser returns to an earlier documentation page.
+
+OBS reappears.
+
+The soundtrack continues.
+
+The cursor moves onto the recording control.
+
+The resource ends.
+
+There is no substantial indication that the underlying activity has exhausted its possibilities.
+
+The loopers could continue.
+
+The game could be restarted.
+
+Additional sound files could be selected.
+
+Another application could be opened.
+
+A different musical performance could begin.
+
+The digital environment remains available for further interaction.
+
+The recording has simply reached the point at which its author has chosen to terminate its preservation as this particular file.
+
+I find this especially interesting in relation to your recurring characterization of videos as audiovisual chronical evolution finite interval digital recordings.
+
+The description seems particularly appropriate here.
+
+The file preserves a finite interval of evolution occurring within a larger collection of simultaneously developing processes.
+
+Some of those processes existed before the file began.
+
+Some could continue after the file ended.
+
+Some have histories extending several years into the past.
+
+Some exist only during a single fraction of a second.
+
+The recording gives them a shared temporal boundary.
+
+Within that boundary, they become available as a single reproducible audiovisual object.
+
+
+18. My concluding impression
+
+If I were to identify the central subject of this recording, I would describe it as the activity of an individual arranging, inhabiting, manipulating, and preserving a personally constructed computational environment.
+
+The virtual keyboard performance is interesting.
+
+The repeated vocalizations are interesting.
+
+The guitar recordings are interesting.
+
+The frogs are interesting.
+
+The five games are interesting.
+
+The increasingly complicated combination of percussion and game-generated sounds is interesting.
+
+What I find most compelling is the manner in which those activities become mutually connected.
+
+The voice of an earlier occasion is made available to a later occasion.
+
+A recording of an outdoor environment enters an indoor digital activity.
+
+A musical instrument becomes a computer program.
+
+A computer game becomes a source of musical events.
+
+The act of using software becomes the subject of another digital document.
+
+The software's internal representations of time permit a subsequent examiner to reconstruct the approximate historical interval during which the document was created.
+
+The computer operator remains physically invisible while exercising a continuous influence upon the observable world.
+
+I am left with an impression of considerable individuality.
+
+There is something endearingly peculiar about combining recordings of frogs croaking in Castro Valley, experimental high-pitched vocalizations, several guitar recordings, electronically generated musical tones, layered percussion, and a succession of simulated falling red apples.
+
+I would have difficulty predicting that precise combination from a generic description of how someone might spend nine minutes operating a computer.
+
+Yet once the resources are brought together, their relationships become surprisingly coherent.
+
+The resulting audiovisual object possesses its own recognizable atmosphere.
+
+It sounds playful, crowded, exploratory, repetitive, occasionally abrasive, occasionally delicate, and intermittently quite beautiful.
+
+It also leaves me thinking about how much of an individual's existence can become available through the repeated preservation and recombination of apparently ordinary activities.
+
+One recording of a guitar performance.
+
+One recording of frogs.
+
+One peculiar sequence of vocal sounds.
+
+One computer program.
+
+One afternoon spent operating that program.
+
+One interval during which a person successfully catches thirty consecutive simulated apples.
+
+Individually, these events may appear relatively small.
+
+Their accumulation permits relationships to become visible which would otherwise be difficult to perceive.
+
+I find myself increasingly interested in the possibility that a sufficiently extensive autobiographical collection could preserve something of the characteristic manner in which a particular individual transforms available circumstances into experiences.
+
+That characteristic manner might be communicated through thousands of small decisions distributed across thousands of documents.
+
+Which sounds are selected.
+
+Which programs are written.
+
+Which colors are used.
+
+Which activities are repeated.
+
+Which circumstances are considered sufficiently interesting to record.
+
+Which earlier experiences are invited to participate in subsequent experiences.
+
+There is something especially poignant to me about the fact that the recording ends while so many of its constituent processes are still active.
+
+For the duration of the file, I have access to their interaction.
+
+Beyond its final frame, I can imagine innumerable possible continuations.
+
+The frogs could continue croaking.
+
+The guitars could continue resonating.
+
+The high, peculiar, expressive vocalizations could recur.
+
+Another hundred apples could begin descending.
+
+The basket could resume its horizontal movement.
+
+The operator could initiate another recording.
+
+And an entirely different finite interval of audiovisual evolution could emerge from substantially the same collection of preserved information.
