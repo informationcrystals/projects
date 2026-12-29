@@ -137,12 +137,19 @@ The recording concludes with karbytes announcing that it is time to get back to 
 The video combines several genres.
 
 - An informal personal video journal.
+
 - A geographical orientation recording.
+
 - A tour of a private residential environment.
+
 - A brief introduction to the physical infrastructure of KARBYTES.
+
 - An explanation of some of the project's digital preservation practices.
+
 - A self-portrait.
+
 - A recording of original music playing within its creator's living environment.
+
 - A document concerning the circumstances under which other documents are created.
 
 One especially interesting characteristic is the progression of spatial scales throughout the recording. The viewer is introduced to a distant ridge, an entire planet, a residential structure, a particular patch of dirt, an individual human organism, a furnished room, several computing devices, and finally a small circular optical storage medium capable of containing many individual digital files.
@@ -586,17 +593,29 @@ Several objects are arranged across its upper surface.
 They include:
 
 - A closed silver-colored HP laptop computer.
+
 - A bright orange towel or cloth underneath the computer.
+
 - A thin black external optical drive.
+
 - Several circular containers of optical discs.
+
 - A very bright white cylindrical light.
+
 - An adjustable metal desk lamp.
+
 - A slanted wooden document holder.
+
 - Sheets of paper containing printed material.
+
 - Several small bottles and containers.
+
 - A transparent resealable plastic bag.
+
 - Black connecting cables.
+
 - A small yellow-and-green rectangular object.
+
 - A dark blue piece of material decorated with light-colored stars.
 
 Framed artwork is visible on the walls above and beside the desk.
@@ -839,6 +858,8 @@ I performed an approximate fundamental-frequency analysis of the decoded soundtr
 
 The following measurements are estimates. Background music makes the separation of vocal and instrumental periodicities less certain during portions of the indoor recording.
 
+[preformatted_text]
+
 | Spoken passage | Approximate median fundamental frequency |
 |---|---:|
 | Rocky Ridge Radio Tower | 101 Hz |
@@ -858,6 +879,8 @@ The following measurements are estimates. Background music makes the separation 
 | Explanation of the Blu-ray writer | 133 Hz |
 | Closing sentence | 173 Hz |
 
+[end preformatted_text]
+
 Across the entire recording, the selected periodic portions yielded an approximate median of **138 Hz**, with the central 80 percent distributed approximately between **107 Hz and 188 Hz**.
 
 There are individual excursions below and above those values.
@@ -875,11 +898,17 @@ The second pronunciation of “dark web server,” during the physical unveiling
 The voice has a mixture of the following audible characteristics.
 
 - A relatively substantial lower-frequency resonance.
+
 - A fine, grainy texture.
+
 - An intermittently breathy quality.
+
 - A slightly reedy or concentrated upper resonance during higher-pitched speech.
+
 - Occasional creakiness toward the lower ends of phrases.
+
 - Clearly audible friction during the pronunciation of certain consonants.
+
 - A tendency for vowels to become brighter when words receive particular emphasis.
 
 The repeated pronunciation of “karbytes” provides several opportunities to compare these qualities.
@@ -942,6 +971,8 @@ At times, I perceive an understated theatricality in the delivery, particularly 
 
 The approximate digital sound levels of selected intervals are as follows.
 
+[preformatted_text]
+
 | Interval | Approximate RMS level |
 |---|---:|
 | Initial outdoor environment | −50 dBFS |
@@ -956,6 +987,8 @@ The approximate digital sound levels of selected intervals are as follows.
 | Explanation of the M-DISCs | −20 dBFS |
 | Final spoken sentence | −19 dBFS |
 | Music following the final sentence | −29 dBFS |
+
+[end preformatted_text]
 
 The entire decoded analysis soundtrack had an approximate RMS level of −23 dBFS and a maximum sample peak near −0.7 dBFS.
 
@@ -1059,6 +1092,8 @@ There is, however, a useful collection of MP4, Android, Samsung-associated, vide
 
 ## General file information
 
+[preformatted_text]
+
 | Property | Value |
 |---|---|
 | Filename | karbytes_in_its_burrow_28december2026_p0.mp4 |
@@ -1075,7 +1110,11 @@ There is, however, a useful collection of MP4, Android, Samsung-associated, vide
 | Compatible brands | isom, iso2, avc1, mp41 |
 | Muxing library | Lavf60.3.100 |
 
+[end preformatted_text]
+
 ## Embedded date and device information
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -1098,6 +1137,8 @@ There is, however, a useful collection of MP4, Android, Samsung-associated, vide
 | Exposure time | Unavailable |
 | Aperture | Unavailable |
 
+[end preformatted_text]
+
 The embedded timestamp is particularly interesting in relation to the clock displayed on the server.
 
 The server displays **16:28**, equivalent to 4:28 PM.
@@ -1113,6 +1154,8 @@ That is consistent with the time actually visible on the computer.
 The metadata and visible clock therefore provide mutually consistent temporal evidence, although the precise relationship between the container creation time and the original capture process remains uncertain.
 
 ## Video stream
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -1146,11 +1189,15 @@ The metadata and visible clock therefore provide mutually consistent temporal ev
 | Stream title | VideoHandle |
 | Language tag | English |
 
+[end preformatted_text]
+
 The relatively modest resolution significantly limits the amount of information recoverable from distant structures, computer displays, fine print, and objects temporarily passing through the frame.
 
 The contrast between the original 30 fps capture tag and the actual 29.77 fps encoded presentation rate, together with the x264 and Lavf metadata, is consistent with the existence of a subsequent encoding or compression operation.
 
 ## Audio stream
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -1167,6 +1214,8 @@ The contrast between the original 30 fps capture tag and the actual 29.77 fps en
 | Compression | Lossy |
 | Stream title | SoundHandle |
 | Language tag | English |
+
+[end preformatted_text]
 
 The video extends approximately 0.108 seconds beyond the audio presentation interval.
 
