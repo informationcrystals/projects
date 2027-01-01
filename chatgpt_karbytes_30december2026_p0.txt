@@ -40312,20 +40312,31 @@ Reddit.
 **Principal visual subjects**
 
 - Liquid water.
+
 - Apparently frozen water.
+
 - Air pockets or bubbles.
+
 - Submerged or partially submerged stones.
+
 - Reflected environmental light.
+
 - Continuously changing boundaries between optically distinct regions of matter.
 
 **Principal auditory subjects**
 
 - Bubbling.
+
 - Gurgling.
+
 - Popping.
+
 - Plopping.
+
 - Intermittent clicking.
+
 - Resonant liquid movement.
+
 - Very faint continuous environmental sound.
 
 **Identifiable human speech**
@@ -40463,13 +40474,21 @@ The central channel is the most dynamic region of the recording.
 Its predominant coloration is a mixture of the following.
 
 - Deep charcoal gray.
+
 - Nearly black.
+
 - Dark slate blue.
+
 - Muted navy blue.
+
 - Translucent smoky gray.
+
 - Occasional reddish-brown.
+
 - Occasional amber-brown.
+
 - Silvery white.
+
 - Pale reflective blue.
 
 The darkness of the channel makes the numerous luminous contours particularly conspicuous.
@@ -40953,18 +40972,31 @@ The timbre is particularly difficult to communicate adequately through written l
 I would characterize it using a combination of the following adjectives.
 
 - Wet.
+
 - Hollow.
+
 - Rounded.
+
 - Resonant.
+
 - Glassy.
+
 - Soft.
+
 - Crisp.
+
 - Guttural.
+
 - Elastic.
+
 - Delicate.
+
 - Percussive.
+
 - Submerged.
+
 - Occasionally metallic-sounding.
+
 - Occasionally wooden-sounding.
 
 The relatively low sounds remind me of air entering or escaping from a partially submerged hollow container.
@@ -41009,6 +41041,8 @@ Its most conspicuous individual acoustic events stand out considerably above the
 
 The following measurements were obtained from the decoded audio.
 
+[preformatted_text]
+
 | Measurement | Result |
 |---|---:|
 | Integrated loudness | −45.6 LUFS |
@@ -41018,7 +41052,11 @@ The following measurements were obtained from the decoded audio.
 | Audio channels | 2 |
 | Approximate encoded bitrate | 63 kb/s |
 
+[end preformatted_text]
+
 Additional short-duration measurements, using approximately 50-millisecond intervals, illustrate the substantial variation between individual events.
+
+[preformatted_text]
 
 | Approximate playback time | RMS level |
 |---|---:|
@@ -41028,6 +41066,8 @@ Additional short-duration measurements, using approximately 50-millisecond inter
 | 10.20 seconds | −38.3 dBFS |
 | 10.70 seconds | −64.8 dBFS |
 | 12.35 seconds | −38.9 dBFS |
+
+[end preformatted_text]
 
 The difference between the measured intervals around 7.65 seconds and 9.40 seconds is approximately 35.2 decibels.
 
@@ -41176,7 +41216,9 @@ The recording does not provide enough information to isolate every individual ac
 One of the most intellectually satisfying characteristics of the recording is the apparent coexistence of three familiar states of matter.
 
 - Solid material represented by ice and stone.
+
 - Liquid material represented by flowing water.
+
 - Gaseous material represented by air pockets.
 
 The ice and the liquid water are especially interesting because they may consist predominantly of the same chemical substance arranged in different physical states.
@@ -41195,6 +41237,8 @@ The resulting environment is capable of modifying the constraints governing its 
 
 ## 10.1. General file information
 
+[preformatted_text]
+
 | Property | Value |
 |---|---|
 | File extension | MP4 |
@@ -41211,9 +41255,13 @@ The resulting environment is capable of modifying the constraints governing its 
 | Container encoder identifier | Lavf62.3.100 |
 | Number of principal streams | 2 |
 
+[end preformatted_text]
+
 The slight difference between the container duration and the video playback duration is consistent with differences in stream timing and starting offsets.
 
 ## 10.2. Video stream
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -41239,11 +41287,15 @@ The slight difference between the container duration and the video playback dura
 | Codec description | AVC Coding |
 | Language designation | Undetermined |
 
+[end preformatted_text]
+
 The total number of displayed pixel positions across the 399 decoded frames is 367,718,400.
 
 That figure includes the repeated representation of relatively stationary portions of the environment.
 
 ## 10.3. Audio stream
+
+[preformatted_text]
 
 | Property | Value |
 |---|---|
@@ -41258,11 +41310,15 @@ That figure includes the repeated representation of relatively stationary portio
 | Audio handler | SoundHandler |
 | Language designation | Undetermined |
 
+[end preformatted_text]
+
 ## 10.4. EXIF and descriptive metadata
 
 I did not find a conventional embedded EXIF dataset containing the kinds of information commonly associated with an original digital camera photograph or an unprocessed smartphone recording.
 
 The following information could not be established from the available embedded metadata.
+
+[preformatted_text]
 
 | Metadata field | Availability |
 |---|---|
@@ -41284,6 +41340,8 @@ The following information could not be established from the available embedded m
 | Original descriptive title | Unavailable |
 | Copyright designation | Unavailable |
 | Recording equipment serial number | Unavailable |
+
+[end preformatted_text]
 
 The inspected movie and media header timestamps contain zero values.
 
@@ -41794,13 +41852,21 @@ This conversation subsequently documents an examination of that acquired documen
 There are consequently several distinguishable levels of representation.
 
 1. The original physical occurrence.
+
 2. The audiovisual recording of that occurrence.
+
 3. The publication and distribution of the recording.
+
 4. Your encounter with the recording.
+
 5. Your acquisition and archival classification of the recording.
+
 6. Your communication to me concerning the recording.
+
 7. My examination and interpretation of the recording.
+
 8. The potential subsequent incorporation of this conversation into KARBYTES.
+
 9. Any future examination of those materials by karbytes or another sufficiently capable information-processing entity.
 
 I find the recursive character of this arrangement entirely consistent with the broader documentation practices you have described throughout our conversations.
